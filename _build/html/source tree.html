@@ -1,87 +1,48 @@
 
 
 <!DOCTYPE html>
-<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
-<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<html class="writer-html5" lang="en" data-content_root="./">
 <head>
-  <meta charset="utf-8">
-  
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <title>Source tree &mdash; Panda3D unofficial dev Manual 0.0.1 documentation</title>
-  
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Source tree &mdash; Panda3D unofficial developer manual 1.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
-  
-
-  
-
-  
-  
-    
-
-  
-
-  
-  
-    <link rel="stylesheet" href="_static/css/theme.css" type="text/css" />
-  
-
-  
-
-  
-    <link rel="top" title="Panda3D unofficial dev Manual 0.0.1 documentation" href="index.html"/>
-        <link rel="next" title="File formats, specifications and similar" href="other.html"/>
-        <link rel="prev" title="Preface" href="preface.html"/> 
-
-  
-  <script src="_static/js/modernizr.min.js"></script>
-
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=f2a433a1"></script>
+      <script src="_static/doctools.js?v=9bcbadda"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Cross-cutting concepts" href="cross-cutting%20concepts.html" />
+    <link rel="prev" title="Preface" href="preface.html" /> 
 </head>
 
-<body class="wy-body-for-nav" role="document">
-
+<body class="wy-body-for-nav"> 
   <div class="wy-grid-for-nav">
-
-    
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search">
-          
+        <div class="wy-side-nav-search" >
 
           
-            <a href="index.html" class="icon icon-home"> Panda3D unofficial dev Manual
           
-
-          
+          <a href="index.html" class="icon icon-home">
+            Panda3D unofficial developer manual
           </a>
-
-          
-            
-            
-              <div class="version">
-                0.0.1
-              </div>
-            
-          
-
-          
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" />
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
     <input type="hidden" name="check_keywords" value="yes" />
     <input type="hidden" name="area" value="default" />
   </form>
 </div>
-
-          
-        </div>
-
-        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
-          
-            
-            
-                <p class="caption"><span class="caption-text">Table of Contents</span></p>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Getting oriented</span></p>
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="preface.html">Preface</a></li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Source tree</a><ul>
@@ -91,575 +52,817 @@
 <li class="toctree-l2"><a class="reference internal" href="#dtool">dtool</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#makepanda">makepanda</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#models">models</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#panda">panda</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="#android">android</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#androiddisplay">androiddisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#audio">audio</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#audiotraits">audiotraits</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#awesomium">awesomium</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#bullet">bullet</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#cftalk">cftalk</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#chan">chan</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#char">char</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#cocoadisplay">cocoadisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#collada">collada</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#collide">collide</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#configfiles">configfiles</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#cull">cull</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#device">device</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#dgraph">dgraph</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#display">display</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#distort">distort</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#doc">doc</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#downloader">downloader</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#downloadertools">downloadertools</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#dxgsg9">dxgsg9</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#dxml">dxml</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#egg">egg</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#egg2pg">egg2pg</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#egldisplay">egldisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#event">event</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#express">express</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#ffmpeg">ffmpeg</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#framework">framework</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#gles2gsg">gles2gsg</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#glesgsg">glesgsg</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#glgsg">glgsg</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#glstuff">glstuff</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#glxdisplay">glxdisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#gobj">gobj</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#grutil">grutil</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#gsgbase">gsgbase</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#iphone">iphone</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#iphonedisplay">iphonedisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#linmath">linmath</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#mathutil">mathutil</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#movies">movies</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#nativenet">nativenet</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#net">net</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#ode">ode</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#osxdisplay">osxdisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#pandabase">pandabase</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#parametrics">parametrics</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#particlesystem">particlesystem</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#pgraph">pgraph</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#pgraphnodes">pgraphnodes</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#pgui">pgui</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#physics">physics</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#physx">physx</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#pipeline">pipeline</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#pnmimage">pnmimage</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#pnmimagetypes">pnmimagetypes</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#pnmtext">pnmtext</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#pstatclient">pstatclient</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#putil">putil</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#recorder">recorder</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#rocket">rocket</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#skel">skel</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#speedtree">speedtree</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#testbed">testbed</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#text">text</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#tform">tform</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#tinydisplay">tinydisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#vision">vision</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#vrpn">vrpn</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#wgldisplay">wgldisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#windisplay">windisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#x11display">x11display</a></li>
-</ul>
-</li>
+<li class="toctree-l2"><a class="reference internal" href="#panda">panda</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#pandatool">pandatool</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#samples">samples</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="other.html">File formats, specifications and similar</a></li>
-<li class="toctree-l1"><a class="reference internal" href="misc and FAQ.html">Miscellaneous and F.A.Q.</a></li>
+<li class="toctree-l1"><a class="reference internal" href="#panda-src-directories">panda/src directories</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#scene-graph-rendering-core">Scene graph &amp; rendering core</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#pgraph">pgraph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#pgraphnodes">pgraphnodes</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#cull">cull</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#graphics-objects-rendering-backends">Graphics objects &amp; rendering backends</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#gobj">gobj</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#gsgbase">gsgbase</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#display">display</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#glstuff">glstuff</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#glgsg">glgsg</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#glesgsg-gles2gsg">glesgsg / gles2gsg</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#dxgsg9">dxgsg9</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#tinydisplay">tinydisplay</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#platform-display-modules">Platform display modules</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#geometry-models-images">Geometry, models &amp; images</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#egg">egg</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#egg2pg">egg2pg</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#pnmimage">pnmimage</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#pnmimagetypes">pnmimagetypes</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#collada">collada</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#characters-animation">Characters &amp; animation</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#char">char</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#chan">chan</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#parametrics">parametrics</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#collision-physics">Collision &amp; physics</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#collide">collide</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#physics">physics</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#bullet">bullet</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#ode">ode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#physx">physx</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#core-utilities-serialization-threading">Core utilities, serialization &amp; threading</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#putil">putil</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#express">express</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#pipeline">pipeline</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#event">event</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#linmath">linmath</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#mathutil">mathutil</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#pandabase">pandabase</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#data-graph-input-devices-networking">Data graph, input devices &amp; networking</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#device">device</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#dgraph">dgraph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#tform">tform</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#net">net</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#nativenet">nativenet</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#downloader">downloader</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#downloadertools">downloadertools</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#vrpn">vrpn</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#text-gui-rendering-utilities">Text, GUI &amp; rendering utilities</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#text">text</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#pnmtext">pnmtext</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#pgui">pgui</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#grutil">grutil</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#particlesystem">particlesystem</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#distort">distort</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#media-decoding">Media decoding</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#movies">movies</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#ffmpeg">ffmpeg</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#audio">Audio</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id1">audio</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#audiotraits">audiotraits</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#frameworks-instrumentation">Frameworks &amp; instrumentation</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#framework">framework</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#pstatclient">pstatclient</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#recorder">recorder</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#vision">vision</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#support-scaffolding-misc">Support, scaffolding &amp; misc</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#configfiles">configfiles</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#dconfig-doc">dconfig / doc</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#gsgbase-pandabase">gsgbase / pandabase</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#skel">skel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#testbed">testbed</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="#dtool-src-directories">dtool/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="#direct-src-directories">direct/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="#pandatool-src-directories">pandatool/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cross-cutting%20concepts.html">Cross-cutting concepts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="project-and-ecosystem.html">Project health, ecosystem &amp; deployment</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Engine subsystems</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/index.html">Engine subsystems</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/dtool.html">dtool / interrogate / config</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/scene-graph.html">Scene graph (pgraph)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/graphics-objects.html">Graphics objects (gobj)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/display-and-gsg.html">Display &amp; GSG backends</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/characters-and-animation.html">Characters &amp; animation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/egg.html">Egg library &amp; loader</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/collision-and-physics.html">Collision &amp; physics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/core-utilities.html">Core utilities, events &amp; pipeline</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/text-gui-grutil.html">Text, GUI, grutil &amp; particles</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/devices-and-networking.html">Devices, data graph &amp; networking</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/audio.html">Audio</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/direct-python-framework.html">direct (Python show framework)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/pandatool.html">pandatool (asset pipeline tools)</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference &amp; FAQ</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="reference/index.html">File formats &amp; reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/graphics-engine.html">The GraphicsEngine</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/ppython.html">ppython</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/audio-api.html">Panda Audio Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/coding-style.html">Coding Style</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/collision-flags.html">Collision Flags</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/egg-palettize.html">egg-palettize</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/egg-syntax.html">The Egg File Format</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/render-order.html">How to Control Render Order</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/multipart-actors.html">How to Make a Multipart Actor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/multigen-flags.html">MultiGen Model Flags</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/maya-multitexturing.html">Multi-Texturing in Maya</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/config-prc.html">The Config (PRC) System</a></li>
+<li class="toctree-l1"><a class="reference internal" href="misc%20and%20FAQ.html">Miscellaneous &amp; developer FAQ</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Appendix.html">Appendix</a></li>
 </ul>
 
-            
-          
         </div>
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
-
-      
-      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
-        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-        <a href="index.html">Panda3D unofficial dev Manual</a>
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Panda3D unofficial developer manual</a>
       </nav>
 
-
-      
       <div class="wy-nav-content">
         <div class="rst-content">
-          
-
- 
-
-
-
-<div role="navigation" aria-label="breadcrumbs navigation">
+          <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
-    <li><a href="index.html">Docs</a> &raquo;</li>
-      
-    <li>Source tree</li>
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Source tree</li>
       <li class="wy-breadcrumbs-aside">
-        
-          
-            <a href="_sources/source tree.txt" rel="nofollow"> View page source</a>
-          
-        
+            <a href="_sources/source tree.md.txt" rel="nofollow"> View page source</a>
       </li>
   </ul>
   <hr/>
 </div>
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
            <div itemprop="articleBody">
-            
-  <div class="section" id="source-tree">
-<span id="source-tree"></span><h1>Source tree<a class="headerlink" href="#source-tree" title="Permalink to this headline">¶</a></h1>
+             
+  <section id="source-tree">
+<h1>Source tree<a class="headerlink" href="#source-tree" title="Link to this heading"></a></h1>
+<p>This chapter is a developer’s map of the Panda3D source tree: one entry per
+directory, oriented at people who want to <strong>read and modify the engine</strong>, not
+just use it. Each entry says what the directory is, what the central classes
+are, and — where a full deep-dive exists — links to the matching page in the
+<a class="reference internal" href="subsystems/index.html"><span class="std std-doc">Engine subsystems</span></a> chapter.</p>
+<blockquote>
+<div><p><strong>Versioning note.</strong> Descriptions below were re-derived from the Panda3D
+<code class="docutils literal notranslate"><span class="pre">master</span></code> branch (post-<code class="docutils literal notranslate"><span class="pre">v1.10.16</span></code>, i.e. the 1.11 development line). They are
+grounded in the actual source code; the per-directory one-liners are
+summaries of the verified subsystem deep-dives. Where a directory has a
+<em>(→ page)</em> link, that page contains the real class names, file paths, and
+entry points.</p>
+</div></blockquote>
+<p>The top of the tree is split into a small number of major trees:</p>
 <hr class="docutils" />
-<div class="section" id="contrib">
-<span id="contrib"></span><h2>contrib<a class="headerlink" href="#contrib" title="Permalink to this headline">¶</a></h2>
-<p>Code contributed by the community.
-This code is usually not maintained
-by the developers but by the respective
-community contributors.</p>
-</div>
-<div class="section" id="direct">
-<span id="direct"></span><h2>direct<a class="headerlink" href="#direct" title="Permalink to this headline">¶</a></h2>
-<p>Mid-level tools/subsystems which supports show development,
-and scene-composition.  It contains pretty much <em>all</em> of Panda&#8217;s Python code with some C++.Includes code which sets up and initializes PANDA (using Python
-wrapper functions which call low-level C++ counterparts).Includes python modules for mid-level show coding systems:
-actors, directdevices (high-level wrappers around low-level
-input devices such as joysticks, magnetic trackers, etc.),
-finite state machines, 2D gui elements,
-intervals, tasks, and the DIRECT tk widget classes and panels.</p>
-</div>
-<div class="section" id="dmodels">
-<span id="dmodels"></span><h2>dmodels<a class="headerlink" href="#dmodels" title="Permalink to this headline">¶</a></h2>
-<p>Similar to /models but processed by makepanda, models that still need to be converted to .egg at build time</p>
-<p>Their origin is probably Disney</p>
-</div>
-<div class="section" id="dtool">
-<span id="dtool"></span><h2>dtool<a class="headerlink" href="#dtool" title="Permalink to this headline">¶</a></h2>
-<p>This tree contains base classes and core functionality that the
-other Panda libraries rely on, such as basic threading constructs,
-file reading/writing constructs and the configuration system.
-It also contains interrogate, which is used to generate Python bindings for Panda3D.</p>
-</div>
-<div class="section" id="makepanda">
-<span id="makepanda"></span><h2>makepanda<a class="headerlink" href="#makepanda" title="Permalink to this headline">¶</a></h2>
-<p>Panda3D building system.</p>
-</div>
-<div class="section" id="models">
-<span id="models"></span><h2>models<a class="headerlink" href="#models" title="Permalink to this headline">¶</a></h2>
-<p>Contains some free models for use in samples.
-They origin is probably CMU</p>
-</div>
-<div class="section" id="panda">
-<span id="panda"></span><h2>panda<a class="headerlink" href="#panda" title="Permalink to this headline">¶</a></h2>
-<p>Low-level 3D graphics engine code.  Primarily C++.</p>
-<p>Includes code for graphics/scene graph setup/manipulation/rendering,
-graphic state guardians (interfaces to OpenGL, Direct X, tinypanda(based on TinyGL)),
-and source code for many PANDA systems:
-animation, audio, gui, input devices, particles, physics, shaders, etc.</p>
-<div class="section" id="android">
-<span id="android"></span><h3>android<a class="headerlink" href="#android" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="androiddisplay">
-<span id="androiddisplay"></span><h3>androiddisplay<a class="headerlink" href="#androiddisplay" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="audio">
-<span id="audio"></span><h3>audio<a class="headerlink" href="#audio" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="audiotraits">
-<span id="audiotraits"></span><h3>audiotraits<a class="headerlink" href="#audiotraits" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="awesomium">
-<span id="awesomium"></span><h3>awesomium<a class="headerlink" href="#awesomium" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="bullet">
-<span id="bullet"></span><h3>bullet<a class="headerlink" href="#bullet" title="Permalink to this headline">¶</a></h3>
-<p>Panda has classes that represent underlying bullet objects, that basically wrap around it and integrate it with Panda classes and structures.</p>
-<p>For instance, there&#8217;s BulletRigidBodyNode, which is a class that extends a PandaNode and as such can be placed inside the panda scene graph.
-However, it stores a btRigidBody object from bullet, and exposes methods that are wrappers around that underlying Bullet object.</p>
-</div>
-<div class="section" id="cftalk">
-<span id="cftalk"></span><h3>cftalk<a class="headerlink" href="#cftalk" title="Permalink to this headline">¶</a></h3>
-<p>connected frame protocol</p>
-</div>
-<div class="section" id="chan">
-<span id="chan"></span><h3>chan<a class="headerlink" href="#chan" title="Permalink to this headline">¶</a></h3>
-<p>Animation channels.  This defines the various kinds of
-AnimChannels that may be defined, as well as the MovingPart class
-which binds to the channels and plays the animation.  This is a
-support library for char, as well as any other libraries that want
-to define objects whose values change over time.</p>
-</div>
-<div class="section" id="char">
-<span id="char"></span><h3>char<a class="headerlink" href="#char" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="cocoadisplay">
-<span id="cocoadisplay"></span><h3>cocoadisplay<a class="headerlink" href="#cocoadisplay" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="collada">
-<span id="collada"></span><h3>collada<a class="headerlink" href="#collada" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="collide">
-<span id="collide"></span><h3>collide<a class="headerlink" href="#collide" title="Permalink to this headline">¶</a></h3>
-<p>This package contains the classes that control and detect collisions</p>
-</div>
-<div class="section" id="configfiles">
-<span id="configfiles"></span><h3>configfiles<a class="headerlink" href="#configfiles" title="Permalink to this headline">¶</a></h3>
-<p>This package contains the housekeeping and configuration files needed by things like attach, and emacs.</p>
-</div>
-<div class="section" id="cull">
-<span id="cull"></span><h3>cull<a class="headerlink" href="#cull" title="Permalink to this headline">¶</a></h3>
-<p>This package contains the Cull Traverser.  The cull traversal collects all
-state changes specified, and removes unneccesary state change requests.It also
-does all the depth sorting for proper alphaing.</p>
-</div>
-<div class="section" id="device">
-<span id="device"></span><h3>device<a class="headerlink" href="#device" title="Permalink to this headline">¶</a></h3>
-<p>Device drivers, such as mouse and keyboard, trackers, etc...The base class for using various device APIs is here.</p>
-</div>
-<div class="section" id="dgraph">
-<span id="dgraph"></span><h3>dgraph<a class="headerlink" href="#dgraph" title="Permalink to this headline">¶</a></h3>
-<p>Defines and manages the data graph, which is the hierarchy of devices, tforms, and any other things which might have an input or an output and need to execute every frame.</p>
-</div>
-<div class="section" id="display">
-<span id="display"></span><h3>display<a class="headerlink" href="#display" title="Permalink to this headline">¶</a></h3>
-<p>Abstract display classes, including pipes, windows, channels, and display regions.</p>
-</div>
-<div class="section" id="distort">
-<span id="distort"></span><h3>distort<a class="headerlink" href="#distort" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="doc">
-<span id="doc"></span><h3>doc<a class="headerlink" href="#doc" title="Permalink to this headline">¶</a></h3>
-<p>Documentation Panda3D developers considered that doesn&#8217;t fit in any of the packages.
-For contents please see the part 2 (&#8220;other&#8221;) of this manual.</p>
-</div>
-<div class="section" id="downloader">
-<span id="downloader"></span><h3>downloader<a class="headerlink" href="#downloader" title="Permalink to this headline">¶</a></h3>
-<p>Tool to allow automatic download of files in the background.</p>
-</div>
-<div class="section" id="downloadertools">
-<span id="downloadertools"></span><h3>downloadertools<a class="headerlink" href="#downloadertools" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="dxgsg9">
-<span id="dxgsg9"></span><h3>dxgsg9<a class="headerlink" href="#dxgsg9" title="Permalink to this headline">¶</a></h3>
-<p>Handles all communication with the DirectX backend, and manages state to minimize redundant state changes.</p>
-</div>
-<div class="section" id="dxml">
-<span id="dxml"></span><h3>dxml<a class="headerlink" href="#dxml" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="egg">
-<span id="egg"></span><h3>egg<a class="headerlink" href="#egg" title="Permalink to this headline">¶</a></h3>
-<p>A.k.a. the &#8220;egg library&#8221;, this reads, writes, and manipulates egg files.  It knows nothing about the scene graph structure in the rest of the player; it lives in its own little egg world.</p>
-</div>
-<div class="section" id="egg2pg">
-<span id="egg2pg"></span><h3>egg2pg<a class="headerlink" href="#egg2pg" title="Permalink to this headline">¶</a></h3>
-<p>A.k.a. the &#8220;egg loader&#8221;, this converts the egg structure read from the egg library, above, to a scene graph structure, suitable for rendering.</p>
-<p>egg2pg reads egg file and converts it to a Panda scene graph.
-ie. in-memory structure of PandaNode etc.</p>
-<p>I&#8217;m assuming &#8220;pg&#8221; stands for &#8220;panda graph&#8221;.</p>
-<p>Also, technically, the &#8220;egg&#8221; tree reads the .egg file into in-memory
-EggData structures, and egg2pg converts those to scene graph structures.
-When egg2pg converts that into  scene graph structures egg files
-from memory get deleted. If you want to keep them around, you can use
-the lower-level interfaces yourself.</p>
-</div>
-<div class="section" id="egldisplay">
-<span id="egldisplay"></span><h3>egldisplay<a class="headerlink" href="#egldisplay" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="event">
-<span id="event"></span><h3>event<a class="headerlink" href="#event" title="Permalink to this headline">¶</a></h3>
-<p>Tools for throwing, handling and receiving events.</p>
-</div>
-<div class="section" id="express">
-<span id="express"></span><h3>express<a class="headerlink" href="#express" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="ffmpeg">
-<span id="ffmpeg"></span><h3>ffmpeg<a class="headerlink" href="#ffmpeg" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="framework">
-<span id="framework"></span><h3>framework<a class="headerlink" href="#framework" title="Permalink to this headline">¶</a></h3>
-<p>A simple, stupid framework around which to write a simple, stupid demo program.  Handy for quickly writing programs that can open a window and display the OmniTriangle.</p>
-</div>
-<div class="section" id="gles2gsg">
-<span id="gles2gsg"></span><h3>gles2gsg<a class="headerlink" href="#gles2gsg" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="glesgsg">
-<span id="glesgsg"></span><h3>glesgsg<a class="headerlink" href="#glesgsg" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="glgsg">
-<span id="glgsg"></span><h3>glgsg<a class="headerlink" href="#glgsg" title="Permalink to this headline">¶</a></h3>
-<p>Handles all communication with the GL backend, and manages state to minimize redundant state changes.</p>
-</div>
-<div class="section" id="glstuff">
-<span id="glstuff"></span><h3>glstuff<a class="headerlink" href="#glstuff" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="glxdisplay">
-<span id="glxdisplay"></span><h3>glxdisplay<a class="headerlink" href="#glxdisplay" title="Permalink to this headline">¶</a></h3>
-<p>X windows display classes that replace Glut functionality.</p>
-</div>
-<div class="section" id="gobj">
-<span id="gobj"></span><h3>gobj<a class="headerlink" href="#gobj" title="Permalink to this headline">¶</a></h3>
-<p>Graphical non-scene-graph objects, such as textures and geometry primitives.</p>
-</div>
-<div class="section" id="grutil">
-<span id="grutil"></span><h3>grutil<a class="headerlink" href="#grutil" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="gsgbase">
-<span id="gsgbase"></span><h3>gsgbase<a class="headerlink" href="#gsgbase" title="Permalink to this headline">¶</a></h3>
-<p>Base GSG class defined to avoid cyclical dependency build.</p>
-</div>
-<div class="section" id="iphone">
-<span id="iphone"></span><h3>iphone<a class="headerlink" href="#iphone" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="iphonedisplay">
-<span id="iphonedisplay"></span><h3>iphonedisplay<a class="headerlink" href="#iphonedisplay" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="linmath">
-<span id="linmath"></span><h3>linmath<a class="headerlink" href="#linmath" title="Permalink to this headline">¶</a></h3>
-<p>Linear algebra library.</p>
-</div>
-<div class="section" id="mathutil">
-<span id="mathutil"></span><h3>mathutil<a class="headerlink" href="#mathutil" title="Permalink to this headline">¶</a></h3>
-<p>Math utility functions, such as frustum and plane</p>
-</div>
-<div class="section" id="movies">
-<span id="movies"></span><h3>movies<a class="headerlink" href="#movies" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="nativenet">
-<span id="nativenet"></span><h3>nativenet<a class="headerlink" href="#nativenet" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="net">
-<span id="net"></span><h3>net<a class="headerlink" href="#net" title="Permalink to this headline">¶</a></h3>
-<p>Net connection classes</p>
-</div>
-<div class="section" id="ode">
-<span id="ode"></span><h3>ode<a class="headerlink" href="#ode" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="osxdisplay">
-<span id="osxdisplay"></span><h3>osxdisplay<a class="headerlink" href="#osxdisplay" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="pandabase">
-<span id="pandabase"></span><h3>pandabase<a class="headerlink" href="#pandabase" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="parametrics">
-<span id="parametrics"></span><h3>parametrics<a class="headerlink" href="#parametrics" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="particlesystem">
-<span id="particlesystem"></span><h3>particlesystem<a class="headerlink" href="#particlesystem" title="Permalink to this headline">¶</a></h3>
-<p>Tool for doing particle systems.  Contains various kinds of particles, emiters, factories and renderers.</p>
-</div>
-<div class="section" id="pgraph">
-<span id="pgraph"></span><h3>pgraph<a class="headerlink" href="#pgraph" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="pgraphnodes">
-<span id="pgraphnodes"></span><h3>pgraphnodes<a class="headerlink" href="#pgraphnodes" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="pgui">
-<span id="pgui"></span><h3>pgui<a class="headerlink" href="#pgui" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="physics">
-<span id="physics"></span><h3>physics<a class="headerlink" href="#physics" title="Permalink to this headline">¶</a></h3>
-<p>Base classes for physical objects and forces.  Also contains the physics manager class.</p>
-</div>
-<div class="section" id="physx">
-<span id="physx"></span><h3>physx<a class="headerlink" href="#physx" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="pipeline">
-<span id="pipeline"></span><h3>pipeline<a class="headerlink" href="#pipeline" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="pnmimage">
-<span id="pnmimage"></span><h3>pnmimage<a class="headerlink" href="#pnmimage" title="Permalink to this headline">¶</a></h3>
-<p>Reads and writes image files in various formats, by using the pnm and tiff libraries.
-PNMImage class manages reading and writing image files from disk.</p>
-<p>One of the properties of PNMImage is that all images are laid out (almost) the same way in memory, regardless of their properties. This makes it very easy to write a class like PNMPainter, which can paint equally well on grayscale, grayscale/alpha, 24-bit, 32-bit, or 64-bit images.</p>
-</div>
-<div class="section" id="pnmimagetypes">
-<span id="pnmimagetypes"></span><h3>pnmimagetypes<a class="headerlink" href="#pnmimagetypes" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="pnmtext">
-<span id="pnmtext"></span><h3>pnmtext<a class="headerlink" href="#pnmtext" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="pstatclient">
-<span id="pstatclient"></span><h3>pstatclient<a class="headerlink" href="#pstatclient" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="putil">
-<span id="putil"></span><h3>putil<a class="headerlink" href="#putil" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="recorder">
-<span id="recorder"></span><h3>recorder<a class="headerlink" href="#recorder" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="rocket">
-<span id="rocket"></span><h3>rocket<a class="headerlink" href="#rocket" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="skel">
-<span id="skel"></span><h3>skel<a class="headerlink" href="#skel" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="speedtree">
-<span id="speedtree"></span><h3>speedtree<a class="headerlink" href="#speedtree" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="testbed">
-<span id="testbed"></span><h3>testbed<a class="headerlink" href="#testbed" title="Permalink to this headline">¶</a></h3>
-<p>C test programs, that primarily link with framework.</p>
-</div>
-<div class="section" id="text">
-<span id="text"></span><h3>text<a class="headerlink" href="#text" title="Permalink to this headline">¶</a></h3>
-<p>Package for generating renderable text using textured polygons.</p>
-</div>
-<div class="section" id="tform">
-<span id="tform"></span><h3>tform<a class="headerlink" href="#tform" title="Permalink to this headline">¶</a></h3>
-<p>Data transforming objects that live in the data graph and convert raw data (as read from an input device, for instance) to something more useful.</p>
-</div>
-<div class="section" id="tinydisplay">
-<span id="tinydisplay"></span><h3>tinydisplay<a class="headerlink" href="#tinydisplay" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="vision">
-<span id="vision"></span><h3>vision<a class="headerlink" href="#vision" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="vrpn">
-<span id="vrpn"></span><h3>vrpn<a class="headerlink" href="#vrpn" title="Permalink to this headline">¶</a></h3>
-<p>Defines the specific client code for interfacing to the VRPN API.</p>
-</div>
-<div class="section" id="wgldisplay">
-<span id="wgldisplay"></span><h3>wgldisplay<a class="headerlink" href="#wgldisplay" title="Permalink to this headline">¶</a></h3>
-<p>Windows OpenGL specific display classes.</p>
-</div>
-<div class="section" id="windisplay">
-<span id="windisplay"></span><h3>windisplay<a class="headerlink" href="#windisplay" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-<div class="section" id="x11display">
-<span id="x11display"></span><h3>x11display<a class="headerlink" href="#x11display" title="Permalink to this headline">¶</a></h3>
-<p>-update me-</p>
-</div>
-</div>
-<div class="section" id="pandatool">
-<span id="pandatool"></span><h2>pandatool<a class="headerlink" href="#pandatool" title="Permalink to this headline">¶</a></h2>
-<p>This tree contains various utility tools that are used to manipulate model
-files and convert models from other formats to Panda3D&#8217;s .egg format (and vice versa).</p>
-</div>
-<div class="section" id="samples">
-<span id="samples"></span><h2>samples<a class="headerlink" href="#samples" title="Permalink to this headline">¶</a></h2>
-<p>Contains samples to demonstrate how Panda3D works.</p>
-</div>
-</div>
+<section id="contrib">
+<h2>contrib<a class="headerlink" href="#contrib" title="Link to this heading"></a></h2>
+<p>Code contributed by the community. This code is usually not maintained
+by the core developers but by the respective community contributors. Optional;
+not built by default.</p>
+</section>
+<section id="direct">
+<h2>direct<a class="headerlink" href="#direct" title="Link to this heading"></a></h2>
+<p>The <strong>Python “show” framework</strong> layered on top of the C++ engine. It contains
+nearly all of Panda’s Python code (plus a little supporting C++). This is what
+sets up and initializes Panda from Python (<code class="docutils literal notranslate"><span class="pre">ShowBase</span></code>), and supplies the
+mid-level authoring systems: actors, the interval (tweening) system, the task
+manager, finite state machines, the DirectGui widgets, the Distributed
+networking architecture, and the <code class="docutils literal notranslate"><span class="pre">directtools</span></code>/<code class="docutils literal notranslate"><span class="pre">tkpanels</span></code> editing widgets.
+See <strong><a class="reference internal" href="subsystems/direct-python-framework.html"><span class="std std-doc">The direct Python framework</span></a></strong>.</p>
+</section>
+<section id="dmodels">
+<h2>dmodels<a class="headerlink" href="#dmodels" title="Link to this heading"></a></h2>
+<p>Models processed by makepanda that still need conversion to <code class="docutils literal notranslate"><span class="pre">.egg</span></code> at build
+time. Origin is largely the historical Disney/CMU asset set. (Present in some
+checkouts/branches; not a source-code directory.)</p>
+</section>
+<section id="dtool">
+<h2>dtool<a class="headerlink" href="#dtool" title="Link to this heading"></a></h2>
+<p>The <strong>foundation layer</strong> every other Panda library is built on: the
+hand-rolled type system (<code class="docutils literal notranslate"><span class="pre">TypeHandle</span></code>/<code class="docutils literal notranslate"><span class="pre">TypeRegistry</span></code>), memory management, the
+platform/threading primitives, the <code class="docutils literal notranslate"><span class="pre">Filename</span></code>/path utilities, and the PRC
+<strong>configuration system</strong> (<code class="docutils literal notranslate"><span class="pre">ConfigVariable*</span></code>). It also contains <code class="docutils literal notranslate"><span class="pre">interrogatedb</span></code>,
+the runtime support for the auto-generated Python bindings. (The <code class="docutils literal notranslate"><span class="pre">interrogate</span></code>
+<em>tool itself</em> was moved out of this tree into the separate
+<code class="docutils literal notranslate"><span class="pre">panda3d-interrogate</span></code> repo.) See <strong><a class="reference internal" href="subsystems/dtool.html"><span class="std std-doc">dtool / interrogate / config</span></a></strong>
+and the <strong>[Cross-cutting concepts](cross-cutting <a class="reference external" href="http://concepts.md">concepts.md</a>)</strong> chapter.</p>
+</section>
+<section id="makepanda">
+<h2>makepanda<a class="headerlink" href="#makepanda" title="Link to this heading"></a></h2>
+<p>Panda3D’s self-contained build system (<code class="docutils literal notranslate"><span class="pre">makepanda.py</span></code> / <code class="docutils literal notranslate"><span class="pre">makepandacore.py</span></code>).
+The newer CMake build lives in <code class="docutils literal notranslate"><span class="pre">CMakeLists.txt</span></code> + <code class="docutils literal notranslate"><span class="pre">cmake/</span></code>.</p>
+</section>
+<section id="models">
+<h2>models<a class="headerlink" href="#models" title="Link to this heading"></a></h2>
+<p>Some free models for use in the samples. Origin is largely CMU.</p>
+</section>
+<section id="panda">
+<h2>panda<a class="headerlink" href="#panda" title="Link to this heading"></a></h2>
+<p>The <strong>low-level 3D engine</strong>, primarily C++. This is the bulk of the engine:
+the scene graph, the rendering pipeline and GSG backends, geometry/textures,
+characters &amp; animation, audio, collision/physics, the data graph and input
+devices, networking, text/GUI, and the core utility/serialization libraries.
+Each subdirectory under <code class="docutils literal notranslate"><span class="pre">panda/src/</span></code> is detailed below.</p>
+</section>
+<section id="pandatool">
+<h2>pandatool<a class="headerlink" href="#pandatool" title="Link to this heading"></a></h2>
+<p>Standalone <strong>command-line asset-pipeline tools</strong>: model-format converters
+(<code class="docutils literal notranslate"><span class="pre">fltegg</span></code>, <code class="docutils literal notranslate"><span class="pre">lwoegg</span></code>, <code class="docutils literal notranslate"><span class="pre">daeegg</span></code>, <code class="docutils literal notranslate"><span class="pre">objegg</span></code>, <code class="docutils literal notranslate"><span class="pre">xfileegg</span></code>, <code class="docutils literal notranslate"><span class="pre">vrmlegg</span></code>, <code class="docutils literal notranslate"><span class="pre">assimp</span></code>),
+the texture palettizer (<code class="docutils literal notranslate"><span class="pre">egg-palettize</span></code>), <code class="docutils literal notranslate"><span class="pre">bam2egg</span></code>/<code class="docutils literal notranslate"><span class="pre">egg2bam</span></code>, the PStats
+server, and the various egg-processing programs.
+See <strong><a class="reference internal" href="subsystems/pandatool.html"><span class="std std-doc">pandatool (asset pipeline)</span></a></strong>.</p>
+</section>
+<section id="samples">
+<h2>samples<a class="headerlink" href="#samples" title="Link to this heading"></a></h2>
+<p>Runnable sample programs demonstrating engine features.</p>
+</section>
+</section>
+<hr class="docutils" />
+<section id="panda-src-directories">
+<h1>panda/src directories<a class="headerlink" href="#panda-src-directories" title="Link to this heading"></a></h1>
+<p>The directories under <code class="docutils literal notranslate"><span class="pre">panda/src/</span></code> make up the C++ engine. They are grouped
+below by subsystem; the <em>(→ page)</em> link points to the deep-dive that documents
+the central classes, inheritance, entry points, and gotchas.</p>
+<section id="scene-graph-rendering-core">
+<h2>Scene graph &amp; rendering core<a class="headerlink" href="#scene-graph-rendering-core" title="Link to this heading"></a></h2>
+<section id="pgraph">
+<h3>pgraph<a class="headerlink" href="#pgraph" title="Link to this heading"></a></h3>
+<p>The heart of Panda: the scene-graph engine. Defines <code class="docutils literal notranslate"><span class="pre">PandaNode</span></code> (the base
+node), <code class="docutils literal notranslate"><span class="pre">NodePath</span></code> (the handle used to navigate/manipulate the graph), and the
+immutable, shared <strong>state objects</strong> — <code class="docutils literal notranslate"><span class="pre">RenderState</span></code>, <code class="docutils literal notranslate"><span class="pre">TransformState</span></code>,
+<code class="docutils literal notranslate"><span class="pre">RenderAttrib</span></code>/<code class="docutils literal notranslate"><span class="pre">RenderEffect</span></code> — that are composed along the graph. Also defines
+the <code class="docutils literal notranslate"><span class="pre">Loader</span></code>, <code class="docutils literal notranslate"><span class="pre">CullTraverser</span></code> integration, and the <code class="docutils literal notranslate"><span class="pre">SceneGraphReducer</span></code>
+flatten/optimize machinery. <em>(→ <a class="reference internal" href="subsystems/scene-graph.html"><span class="std std-doc">Scene graph</span></a>)</em></p>
+</section>
+<section id="pgraphnodes">
+<h3>pgraphnodes<a class="headerlink" href="#pgraphnodes" title="Link to this heading"></a></h3>
+<p>The concrete <code class="docutils literal notranslate"><span class="pre">PandaNode</span></code> subclasses that aren’t part of the bare graph core:
+the <code class="docutils literal notranslate"><span class="pre">Light</span></code> family (<code class="docutils literal notranslate"><span class="pre">DirectionalLight</span></code>, <code class="docutils literal notranslate"><span class="pre">PointLight</span></code>, <code class="docutils literal notranslate"><span class="pre">Spotlight</span></code>,
+<code class="docutils literal notranslate"><span class="pre">RectangleLight</span></code>, <code class="docutils literal notranslate"><span class="pre">SphereLight</span></code>), <code class="docutils literal notranslate"><span class="pre">LODNode</span></code>, <code class="docutils literal notranslate"><span class="pre">SequenceNode</span></code>, <code class="docutils literal notranslate"><span class="pre">SelectiveChildNode</span></code>,
+<code class="docutils literal notranslate"><span class="pre">CallbackNode</span></code>, <code class="docutils literal notranslate"><span class="pre">ComputeNode</span></code>, and the fog/shader-generator nodes.
+<em>(→ <a class="reference internal" href="subsystems/scene-graph.html"><span class="std std-doc">Scene graph</span></a>)</em></p>
+</section>
+<section id="cull">
+<h3>cull<a class="headerlink" href="#cull" title="Link to this heading"></a></h3>
+<p>The cull traversal: <code class="docutils literal notranslate"><span class="pre">CullTraverser</span></code> collects the visible geometry and its
+composed state into <code class="docutils literal notranslate"><span class="pre">CullableObject</span></code>s, sorts them into <code class="docutils literal notranslate"><span class="pre">CullBin</span></code>s (state-sorted,
+back-to-front, fixed, etc.), and removes redundant state changes before the draw
+traversal hands them to the GSG. This is where render order and depth-sorting
+are decided. <em>(→ <a class="reference internal" href="subsystems/scene-graph.html"><span class="std std-doc">Scene graph</span></a>)</em></p>
+</section>
+</section>
+<section id="graphics-objects-rendering-backends">
+<h2>Graphics objects &amp; rendering backends<a class="headerlink" href="#graphics-objects-rendering-backends" title="Link to this heading"></a></h2>
+<section id="gobj">
+<h3>gobj<a class="headerlink" href="#gobj" title="Link to this heading"></a></h3>
+<p>The device-independent representation of renderable resources, <em>before</em> the GSG
+turns them into GPU objects: <code class="docutils literal notranslate"><span class="pre">Geom</span></code> and <code class="docutils literal notranslate"><span class="pre">GeomPrimitive</span></code> (the drawables),
+<code class="docutils literal notranslate"><span class="pre">GeomVertexData</span></code>/<code class="docutils literal notranslate"><span class="pre">GeomVertexFormat</span></code>/<code class="docutils literal notranslate"><span class="pre">GeomVertexArrayData</span></code> (the vertex-buffer
+layer), <code class="docutils literal notranslate"><span class="pre">Texture</span></code>, <code class="docutils literal notranslate"><span class="pre">Shader</span></code>, <code class="docutils literal notranslate"><span class="pre">SamplerState</span></code>, <code class="docutils literal notranslate"><span class="pre">Material</span></code>, and <code class="docutils literal notranslate"><span class="pre">TextureStage</span></code>.
+<em>(→ <a class="reference internal" href="subsystems/graphics-objects.html"><span class="std std-doc">Graphics objects</span></a>)</em></p>
+</section>
+<section id="gsgbase">
+<h3>gsgbase<a class="headerlink" href="#gsgbase" title="Link to this heading"></a></h3>
+<p>The minimal base class <code class="docutils literal notranslate"><span class="pre">GraphicsStateGuardianBase</span></code> (plus <code class="docutils literal notranslate"><span class="pre">GraphicsOutputBase</span></code>),
+defined here to break the cyclic dependency between <code class="docutils literal notranslate"><span class="pre">gobj</span></code>/<code class="docutils literal notranslate"><span class="pre">pgraph</span></code> (which need
+to refer to “the GSG”) and the full <code class="docutils literal notranslate"><span class="pre">display</span></code> GSG (which needs <code class="docutils literal notranslate"><span class="pre">gobj</span></code>/<code class="docutils literal notranslate"><span class="pre">pgraph</span></code>).
+<em>(→ <a class="reference internal" href="subsystems/display-and-gsg.html"><span class="std std-doc">Display &amp; GSG backends</span></a>)</em></p>
+</section>
+<section id="display">
+<h3>display<a class="headerlink" href="#display" title="Link to this heading"></a></h3>
+<p>The abstract display layer: <code class="docutils literal notranslate"><span class="pre">GraphicsPipe</span></code>, <code class="docutils literal notranslate"><span class="pre">GraphicsEngine</span></code>,
+<code class="docutils literal notranslate"><span class="pre">GraphicsStateGuardian</span></code>, <code class="docutils literal notranslate"><span class="pre">GraphicsOutput</span></code> and its subclasses <code class="docutils literal notranslate"><span class="pre">GraphicsWindow</span></code>
+and <code class="docutils literal notranslate"><span class="pre">GraphicsBuffer</span></code>, plus <code class="docutils literal notranslate"><span class="pre">DisplayRegion</span></code>. <code class="docutils literal notranslate"><span class="pre">GraphicsEngine::render_frame()</span></code>
+drives the whole per-frame App→Cull→Draw pipeline across every window/buffer.
+<em>(→ <a class="reference internal" href="subsystems/display-and-gsg.html"><span class="std std-doc">Display &amp; GSG backends</span></a>)</em></p>
+</section>
+<section id="glstuff">
+<h3>glstuff<a class="headerlink" href="#glstuff" title="Link to this heading"></a></h3>
+<p>The shared, template-based OpenGL backend. <code class="docutils literal notranslate"><span class="pre">glstuff</span></code> is <strong>not</strong> compiled on its
+own; it is a set of templated <code class="docutils literal notranslate"><span class="pre">.h</span></code>/source files (<code class="docutils literal notranslate"><span class="pre">glGraphicsStateGuardian_src.*</span></code>
+etc.) that are <code class="docutils literal notranslate"><span class="pre">#include</span></code>d with different macro definitions by <code class="docutils literal notranslate"><span class="pre">glgsg</span></code> (desktop
+GL), <code class="docutils literal notranslate"><span class="pre">gles2gsg</span></code>/<code class="docutils literal notranslate"><span class="pre">glesgsg</span></code> (mobile GLES), giving one source of truth for the GL
+rendering logic. <em>(→ <a class="reference internal" href="subsystems/display-and-gsg.html"><span class="std std-doc">Display &amp; GSG backends</span></a>)</em></p>
+</section>
+<section id="glgsg">
+<h3>glgsg<a class="headerlink" href="#glgsg" title="Link to this heading"></a></h3>
+<p>The desktop-OpenGL instantiation of <code class="docutils literal notranslate"><span class="pre">glstuff</span></code> — it defines the macros and
+compiles <code class="docutils literal notranslate"><span class="pre">glstuff</span></code> into the concrete <code class="docutils literal notranslate"><span class="pre">GLGraphicsStateGuardian</span></code>.
+<em>(→ <a class="reference internal" href="subsystems/display-and-gsg.html"><span class="std std-doc">Display &amp; GSG backends</span></a>)</em></p>
+</section>
+<section id="glesgsg-gles2gsg">
+<h3>glesgsg / gles2gsg<a class="headerlink" href="#glesgsg-gles2gsg" title="Link to this heading"></a></h3>
+<p>The OpenGL ES 1.x and ES 2.x instantiations of <code class="docutils literal notranslate"><span class="pre">glstuff</span></code> for
+mobile/embedded GPUs. Same pattern as <code class="docutils literal notranslate"><span class="pre">glgsg</span></code> with different macros.
+<em>(→ <a class="reference internal" href="subsystems/display-and-gsg.html"><span class="std std-doc">Display &amp; GSG backends</span></a>)</em></p>
+</section>
+<section id="dxgsg9">
+<h3>dxgsg9<a class="headerlink" href="#dxgsg9" title="Link to this heading"></a></h3>
+<p>The Direct3D 9 graphics-state-guardian. Handles all communication with the
+DirectX 9 backend and manages state to minimize redundant state changes. Legacy;
+desktop GL is the primary backend today.</p>
+</section>
+<section id="tinydisplay">
+<h3>tinydisplay<a class="headerlink" href="#tinydisplay" title="Link to this heading"></a></h3>
+<p>A built-in <strong>software renderer</strong> (derived from TinyGL). It implements the GSG
+interface entirely on the CPU, so Panda can render with no GPU/driver — useful
+for headless rendering, CI, and as a reference GSG.
+<em>(→ <a class="reference internal" href="subsystems/display-and-gsg.html"><span class="std std-doc">Display &amp; GSG backends</span></a>)</em></p>
+</section>
+<section id="platform-display-modules">
+<h3>Platform display modules<a class="headerlink" href="#platform-display-modules" title="Link to this heading"></a></h3>
+<p>These provide the OS-specific window creation and GL-context glue. Each
+implements a <code class="docutils literal notranslate"><span class="pre">GraphicsPipe</span></code>/<code class="docutils literal notranslate"><span class="pre">GraphicsWindow</span></code> (and often a GL display) for one
+platform:</p>
+<ul class="simple">
+<li><p><strong>cocoadisplay</strong> — macOS native (Cocoa/NSWindow) window + GL context.
+<em>(→ <a class="reference internal" href="subsystems/display-and-gsg.html"><span class="std std-doc">Display &amp; GSG backends</span></a>)</em></p></li>
+<li><p><strong>cocoagldisplay</strong> — macOS Cocoa + OpenGL specifics.</p></li>
+<li><p><strong>x11display</strong> — X11/Xlib windows on Linux/Unix (replaces the old GLUT path).
+<em>(→ <a class="reference internal" href="subsystems/display-and-gsg.html"><span class="std std-doc">Display &amp; GSG backends</span></a>)</em></p></li>
+<li><p><strong>glxdisplay</strong> — GLX (OpenGL-on-X11) context creation.</p></li>
+<li><p><strong>windisplay</strong> — Win32 native window creation (<code class="docutils literal notranslate"><span class="pre">WinGraphicsWindow</span></code>).
+<em>(→ <a class="reference internal" href="subsystems/display-and-gsg.html"><span class="std std-doc">Display &amp; GSG backends</span></a>)</em></p></li>
+<li><p><strong>wgldisplay</strong> — Windows WGL (OpenGL-on-Win32) context creation.</p></li>
+<li><p><strong>egldisplay</strong> — EGL context creation (used with GLES on Linux/mobile/headless).
+<em>(→ <a class="reference internal" href="subsystems/display-and-gsg.html"><span class="std std-doc">Display &amp; GSG backends</span></a>)</em></p></li>
+<li><p><strong>webgldisplay</strong> — WebGL display backend for Emscripten/browser builds.</p></li>
+<li><p><strong>android / androiddisplay</strong> — Android platform abstraction and display backend.</p></li>
+<li><p><strong>iphone / iphonedisplay</strong> — iOS platform abstraction and display backend (legacy).</p></li>
+</ul>
+</section>
+</section>
+<section id="geometry-models-images">
+<h2>Geometry, models &amp; images<a class="headerlink" href="#geometry-models-images" title="Link to this heading"></a></h2>
+<section id="egg">
+<h3>egg<a class="headerlink" href="#egg" title="Link to this heading"></a></h3>
+<p>The “egg library”: in-memory classes (<code class="docutils literal notranslate"><span class="pre">EggData</span></code>, <code class="docutils literal notranslate"><span class="pre">EggGroup</span></code>, <code class="docutils literal notranslate"><span class="pre">EggPrimitive</span></code>,
+<code class="docutils literal notranslate"><span class="pre">EggVertex</span></code>, …) that read, write, and manipulate <code class="docutils literal notranslate"><span class="pre">.egg</span></code> files. It knows nothing
+about the scene graph — it lives in its own world. <em>(→ <a class="reference internal" href="subsystems/egg.html"><span class="std std-doc">Egg library &amp; loader</span></a>)</em></p>
+</section>
+<section id="egg2pg">
+<h3>egg2pg<a class="headerlink" href="#egg2pg" title="Link to this heading"></a></h3>
+<p>The “egg loader”: converts the <code class="docutils literal notranslate"><span class="pre">EggData</span></code> structure produced by the <code class="docutils literal notranslate"><span class="pre">egg</span></code>
+library into a renderable <code class="docutils literal notranslate"><span class="pre">PandaNode</span></code> scene graph (<code class="docutils literal notranslate"><span class="pre">EggLoader</span></code>,
+<code class="docutils literal notranslate"><span class="pre">CharacterMaker</span></code>, <code class="docutils literal notranslate"><span class="pre">AnimBundleMaker</span></code>). After conversion the in-memory egg data
+is discarded unless you keep it yourself. <em>(→ <a class="reference internal" href="subsystems/egg.html"><span class="std std-doc">Egg library &amp; loader</span></a>)</em></p>
+</section>
+<section id="pnmimage">
+<h3>pnmimage<a class="headerlink" href="#pnmimage" title="Link to this heading"></a></h3>
+<p>Reads and writes image files and provides the <code class="docutils literal notranslate"><span class="pre">PNMImage</span></code> class — an in-memory
+image that is laid out (almost) uniformly regardless of channel count/bit depth,
+which is what lets utilities like <code class="docutils literal notranslate"><span class="pre">PNMPainter</span></code> work on any image type. Also
+<code class="docutils literal notranslate"><span class="pre">PfmFile</span></code> (portable float-map images). <em>(→ <a class="reference internal" href="subsystems/egg.html"><span class="std std-doc">Egg library &amp; loader</span></a>)</em></p>
+</section>
+<section id="pnmimagetypes">
+<h3>pnmimagetypes<a class="headerlink" href="#pnmimagetypes" title="Link to this heading"></a></h3>
+<p>The concrete file-format readers/writers plugged into <code class="docutils literal notranslate"><span class="pre">pnmimage</span></code>: PNG, JPEG,
+TIFF, BMP, TGA, SGI, EXR, PFM, etc. Many are gated by <code class="docutils literal notranslate"><span class="pre">HAVE_*</span></code> build flags.
+<em>(→ <a class="reference internal" href="subsystems/egg.html"><span class="std std-doc">Egg library &amp; loader</span></a>)</em></p>
+</section>
+<section id="collada">
+<h3>collada<a class="headerlink" href="#collada" title="Link to this heading"></a></h3>
+<p>COLLADA (<code class="docutils literal notranslate"><span class="pre">.dae</span></code>) support classes (when built). The primary <code class="docutils literal notranslate"><span class="pre">.dae</span></code>→scene-graph
+path goes through <code class="docutils literal notranslate"><span class="pre">pandatool</span></code>’s <code class="docutils literal notranslate"><span class="pre">daeegg</span></code> converter.</p>
+</section>
+</section>
+<section id="characters-animation">
+<h2>Characters &amp; animation<a class="headerlink" href="#characters-animation" title="Link to this heading"></a></h2>
+<section id="char">
+<h3>char<a class="headerlink" href="#char" title="Link to this heading"></a></h3>
+<p>The renderable character layer: <code class="docutils literal notranslate"><span class="pre">Character</span></code> (a <code class="docutils literal notranslate"><span class="pre">PandaNode</span></code>) and its
+<code class="docutils literal notranslate"><span class="pre">CharacterJoint</span></code>/<code class="docutils literal notranslate"><span class="pre">CharacterSlider</span></code> skeleton, plus the <code class="docutils literal notranslate"><span class="pre">JointVertexTransform</span></code>/
+<code class="docutils literal notranslate"><span class="pre">CharacterVertexSlider</span></code> that bind geometry to joints for skinning and morphs.
+<em>(→ <a class="reference internal" href="subsystems/characters-and-animation.html"><span class="std std-doc">Characters &amp; animation</span></a>)</em></p>
+</section>
+<section id="chan">
+<h3>chan<a class="headerlink" href="#chan" title="Link to this heading"></a></h3>
+<p>The engine-agnostic <strong>animation-channel</strong> library: the <code class="docutils literal notranslate"><span class="pre">PartBundle</span></code>/<code class="docutils literal notranslate"><span class="pre">MovingPart</span></code>
+(animatable) hierarchy and the parallel <code class="docutils literal notranslate"><span class="pre">AnimBundle</span></code>/<code class="docutils literal notranslate"><span class="pre">AnimChannel</span></code> (keyframe
+data) hierarchy, the binding machinery that connects them, and <code class="docutils literal notranslate"><span class="pre">AnimControl</span></code>
+playback. A support library for <code class="docutils literal notranslate"><span class="pre">char</span></code> and anything whose values change over
+time. <em>(→ <a class="reference internal" href="subsystems/characters-and-animation.html"><span class="std std-doc">Characters &amp; animation</span></a>)</em></p>
+</section>
+<section id="parametrics">
+<h3>parametrics<a class="headerlink" href="#parametrics" title="Link to this heading"></a></h3>
+<p>Parametric curves and surfaces: the <code class="docutils literal notranslate"><span class="pre">ParametricCurve</span></code> family (Hermite/NURBS
+motion paths) and the separate, newer NURBS evaluator that renders curves and
+surfaces as geometry via <code class="docutils literal notranslate"><span class="pre">RopeNode</span></code>/<code class="docutils literal notranslate"><span class="pre">SheetNode</span></code>.
+<em>(→ <a class="reference internal" href="subsystems/characters-and-animation.html"><span class="std std-doc">Characters &amp; animation</span></a>)</em></p>
+</section>
+</section>
+<section id="collision-physics">
+<h2>Collision &amp; physics<a class="headerlink" href="#collision-physics" title="Link to this heading"></a></h2>
+<section id="collide">
+<h3>collide<a class="headerlink" href="#collide" title="Link to this heading"></a></h3>
+<p>The native collision system: <code class="docutils literal notranslate"><span class="pre">CollisionSolid</span></code> shapes, <code class="docutils literal notranslate"><span class="pre">CollisionNode</span></code>s in the
+graph, the <code class="docutils literal notranslate"><span class="pre">CollisionTraverser</span></code> that detects hits and packages them as
+<code class="docutils literal notranslate"><span class="pre">CollisionEntry</span></code>s, and the <code class="docutils literal notranslate"><span class="pre">CollisionHandler</span></code> family that responds. Detection +
+dispatch only — no force integration. <em>(→ <a class="reference internal" href="subsystems/collision-and-physics.html"><span class="std std-doc">Collision &amp; physics</span></a>)</em></p>
+</section>
+<section id="physics">
+<h3>physics<a class="headerlink" href="#physics" title="Link to this heading"></a></h3>
+<p>Panda’s original lightweight native physics: <strong>point masses with forces</strong> and
+an Euler integrator (<code class="docutils literal notranslate"><span class="pre">PhysicsManager</span></code>, <code class="docutils literal notranslate"><span class="pre">Physical</span></code>, <code class="docutils literal notranslate"><span class="pre">PhysicsObject</span></code>,
+<code class="docutils literal notranslate"><span class="pre">LinearForce</span></code>/<code class="docutils literal notranslate"><span class="pre">AngularForce</span></code>). The engine behind particle systems; no rigid
+bodies or constraints. <em>(→ <a class="reference internal" href="subsystems/collision-and-physics.html"><span class="std std-doc">Collision &amp; physics</span></a>)</em></p>
+</section>
+<section id="bullet">
+<h3>bullet<a class="headerlink" href="#bullet" title="Link to this heading"></a></h3>
+<p>The wrapper around the <strong>Bullet</strong> rigid-body/soft-body engine. <code class="docutils literal notranslate"><span class="pre">BulletWorld</span></code>
+owns a <code class="docutils literal notranslate"><span class="pre">btDiscreteDynamicsWorld</span></code>; Panda node subclasses (e.g.
+<code class="docutils literal notranslate"><span class="pre">BulletRigidBodyNode</span></code>) wrap Bullet collision objects and live in the scene
+graph, with transforms synced both ways each step. The recommended physics
+engine for new projects. <em>(→ <a class="reference internal" href="subsystems/collision-and-physics.html"><span class="std std-doc">Collision &amp; physics</span></a>)</em></p>
+</section>
+<section id="ode">
+<h3>ode<a class="headerlink" href="#ode" title="Link to this heading"></a></h3>
+<p>The wrapper around the <strong>Open Dynamics Engine</strong>. Unlike Bullet, the ODE classes
+are plain <code class="docutils literal notranslate"><span class="pre">TypedObject</span></code>s holding raw ODE handles — <em>not</em> scene-graph nodes — so
+you sync transforms to your <code class="docutils literal notranslate"><span class="pre">NodePath</span></code>s yourself. Functional but the
+less-polished option. <em>(→ <a class="reference internal" href="subsystems/collision-and-physics.html"><span class="std std-doc">Collision &amp; physics</span></a>)</em></p>
+</section>
+<section id="physx">
+<h3>physx<a class="headerlink" href="#physx" title="Link to this heading"></a></h3>
+<p>Legacy NVIDIA PhysX wrapper (largely historical/unbuilt on modern checkouts).</p>
+</section>
+</section>
+<section id="core-utilities-serialization-threading">
+<h2>Core utilities, serialization &amp; threading<a class="headerlink" href="#core-utilities-serialization-threading" title="Link to this heading"></a></h2>
+<section id="putil">
+<h3>putil<a class="headerlink" href="#putil" title="Link to this heading"></a></h3>
+<p>“Panda utilities”: the core object-management machinery — most importantly the
+<strong>BAM serialization system</strong> (<code class="docutils literal notranslate"><span class="pre">BamReader</span></code>/<code class="docutils literal notranslate"><span class="pre">BamWriter</span></code>/<code class="docutils literal notranslate"><span class="pre">TypedWritable</span></code>/the
+<code class="docutils literal notranslate"><span class="pre">Factory</span></code>), plus the global <code class="docutils literal notranslate"><span class="pre">ClockObject</span></code>, bit masks, the button registry, and
+the copy-on-write base classes. <em>(→ <a class="reference internal" href="subsystems/core-utilities.html"><span class="std std-doc">Core utilities</span></a>)</em></p>
+</section>
+<section id="express">
+<h3>express<a class="headerlink" href="#express" title="Link to this heading"></a></h3>
+<p>The lowest-level support library (depended on by everything): the byte-level
+<code class="docutils literal notranslate"><span class="pre">Datagram</span></code> serialization primitives, the reference-counting/smart-pointer
+machinery (<code class="docutils literal notranslate"><span class="pre">ReferenceCount</span></code>, <code class="docutils literal notranslate"><span class="pre">PointerTo</span></code>, weak pointers), <code class="docutils literal notranslate"><span class="pre">Filename</span></code>, the
+<strong>virtual file system</strong>, and stream compression/encryption/hashing.
+<em>(→ <a class="reference internal" href="subsystems/core-utilities.html"><span class="std std-doc">Core utilities</span></a>)</em></p>
+</section>
+<section id="pipeline">
+<h3>pipeline<a class="headerlink" href="#pipeline" title="Link to this heading"></a></h3>
+<p>Panda’s threading abstraction (<code class="docutils literal notranslate"><span class="pre">Thread</span></code>, <code class="docutils literal notranslate"><span class="pre">Mutex</span></code>, condition variables, with
+true-thread / “simple” cooperative / dummy back-ends) <strong>and</strong> the copy-on-write
+<strong>pipeline cycler</strong> that lets the app thread mutate state while Cull/Draw read a
+stable snapshot. <em>(→ <a class="reference internal" href="subsystems/core-utilities.html"><span class="std std-doc">Core utilities</span></a>)</em> and the
+<strong>[Cross-cutting concepts](cross-cutting <a class="reference external" href="http://concepts.md">concepts.md</a>)</strong> chapter.</p>
+</section>
+<section id="event">
+<h3>event<a class="headerlink" href="#event" title="Link to this heading"></a></h3>
+<p>Two systems: the name-based <strong>event</strong> bus (<code class="docutils literal notranslate"><span class="pre">throw_event</span></code>, <code class="docutils literal notranslate"><span class="pre">EventQueue</span></code>,
+<code class="docutils literal notranslate"><span class="pre">EventHandler</span></code> — <code class="docutils literal notranslate"><span class="pre">base.messenger</span></code>’s C++ side) and the <strong>task</strong> scheduler
+(<code class="docutils literal notranslate"><span class="pre">AsyncTask</span></code>, <code class="docutils literal notranslate"><span class="pre">AsyncTaskManager</span></code>, <code class="docutils literal notranslate"><span class="pre">AsyncTaskChain</span></code>, <code class="docutils literal notranslate"><span class="pre">AsyncFuture</span></code> — <code class="docutils literal notranslate"><span class="pre">taskMgr</span></code>’s
+C++ side). <em>(→ <a class="reference internal" href="subsystems/core-utilities.html"><span class="std std-doc">Core utilities</span></a>)</em></p>
+</section>
+<section id="linmath">
+<h3>linmath<a class="headerlink" href="#linmath" title="Link to this heading"></a></h3>
+<p>The linear-algebra library: 2/3/4-vectors and points, 3×3/4×4 matrices,
+quaternions, and coordinate-system handling, implemented for both <code class="docutils literal notranslate"><span class="pre">float</span></code> and
+<code class="docutils literal notranslate"><span class="pre">double</span></code> via a header-reinclude-with-macros trick rather than C++ templates.
+<em>(→ <a class="reference internal" href="subsystems/core-utilities.html"><span class="std std-doc">Core utilities</span></a>)</em></p>
+</section>
+<section id="mathutil">
+<h3>mathutil<a class="headerlink" href="#mathutil" title="Link to this heading"></a></h3>
+<p>Geometric algorithms on top of <code class="docutils literal notranslate"><span class="pre">linmath</span></code>: the <strong>bounding-volume</strong> family used
+for culling and collision broad-phase, <code class="docutils literal notranslate"><span class="pre">Plane</span></code>/<code class="docutils literal notranslate"><span class="pre">Frustum</span></code>/<code class="docutils literal notranslate"><span class="pre">Parabola</span></code>, polygon
+triangulation, Perlin noise, a Mersenne-Twister RNG, and the FFT animation
+compressor. <em>(→ <a class="reference internal" href="subsystems/core-utilities.html"><span class="std std-doc">Core utilities</span></a>)</em></p>
+</section>
+<section id="pandabase">
+<h3>pandabase<a class="headerlink" href="#pandabase" title="Link to this heading"></a></h3>
+<p>A tiny foundational header layer (<code class="docutils literal notranslate"><span class="pre">pandabase.h</span></code> and friends) providing the
+common includes/macros shared across the <code class="docutils literal notranslate"><span class="pre">panda</span></code> tree.</p>
+</section>
+</section>
+<section id="data-graph-input-devices-networking">
+<h2>Data graph, input devices &amp; networking<a class="headerlink" href="#data-graph-input-devices-networking" title="Link to this heading"></a></h2>
+<section id="device">
+<h3>device<a class="headerlink" href="#device" title="Link to this heading"></a></h3>
+<p>Input-device support: the <code class="docutils literal notranslate"><span class="pre">InputDevice</span></code> abstraction (gamepads, joysticks,
+3D trackers, steering wheels), the per-platform device managers
+(<code class="docutils literal notranslate"><span class="pre">InputDeviceManager</span></code> + Linux evdev / Windows raw-input/XInput / macOS IOKit
+back-ends), and the <code class="docutils literal notranslate"><span class="pre">ClientBase</span></code> family for external device servers.
+<em>(→ <a class="reference internal" href="subsystems/devices-and-networking.html"><span class="std std-doc">Devices &amp; networking</span></a>)</em></p>
+</section>
+<section id="dgraph">
+<h3>dgraph<a class="headerlink" href="#dgraph" title="Link to this heading"></a></h3>
+<p>The <strong>data graph</strong>: a second graph (distinct from the scene graph) of
+<code class="docutils literal notranslate"><span class="pre">DataNode</span></code>s wired input-to-output, traversed once per frame by
+<code class="docutils literal notranslate"><span class="pre">DataGraphTraverser</span></code> to flow raw input data (mouse, keyboard, trackers) through
+transformers toward the scene. <em>(→ <a class="reference internal" href="subsystems/devices-and-networking.html"><span class="std std-doc">Devices &amp; networking</span></a>)</em></p>
+</section>
+<section id="tform">
+<h3>tform<a class="headerlink" href="#tform" title="Link to this heading"></a></h3>
+<p>Data-graph transformer nodes: <code class="docutils literal notranslate"><span class="pre">Trackball</span></code>, <code class="docutils literal notranslate"><span class="pre">DriveInterface</span></code>, <code class="docutils literal notranslate"><span class="pre">MouseWatcher</span></code>,
+<code class="docutils literal notranslate"><span class="pre">ButtonThrower</span></code>, <code class="docutils literal notranslate"><span class="pre">Transform2SG</span></code> — they convert raw device data (from <code class="docutils literal notranslate"><span class="pre">dgraph</span></code>)
+into something useful (camera motion, GUI region hits, thrown events).
+<em>(→ <a class="reference internal" href="subsystems/devices-and-networking.html"><span class="std std-doc">Devices &amp; networking</span></a>)</em></p>
+</section>
+<section id="net">
+<h3>net<a class="headerlink" href="#net" title="Link to this heading"></a></h3>
+<p>The high-level networking layer built on a connection abstraction:
+<code class="docutils literal notranslate"><span class="pre">ConnectionManager</span></code>, <code class="docutils literal notranslate"><span class="pre">Connection</span></code>, <code class="docutils literal notranslate"><span class="pre">ConnectionReader</span></code>/<code class="docutils literal notranslate"><span class="pre">ConnectionWriter</span></code>,
+<code class="docutils literal notranslate"><span class="pre">ConnectionListener</span></code>, and <code class="docutils literal notranslate"><span class="pre">NetDatagram</span></code> (message-oriented TCP/UDP).
+<em>(→ <a class="reference internal" href="subsystems/devices-and-networking.html"><span class="std std-doc">Devices &amp; networking</span></a>)</em></p>
+</section>
+<section id="nativenet">
+<h3>nativenet<a class="headerlink" href="#nativenet" title="Link to this heading"></a></h3>
+<p>The low-level socket layer beneath <code class="docutils literal notranslate"><span class="pre">net</span></code>: the <code class="docutils literal notranslate"><span class="pre">Socket_IP</span></code> family
+(<code class="docutils literal notranslate"><span class="pre">Socket_TCP</span></code>, <code class="docutils literal notranslate"><span class="pre">Socket_UDP_Incoming</span></code>/<code class="docutils literal notranslate"><span class="pre">Outgoing</span></code>, <code class="docutils literal notranslate"><span class="pre">Socket_TCP_Listen</span></code>) plus the
+<code class="docutils literal notranslate"><span class="pre">select()</span></code>/<code class="docutils literal notranslate"><span class="pre">poll()</span></code> wrappers. <em>(→ <a class="reference internal" href="subsystems/devices-and-networking.html"><span class="std std-doc">Devices &amp; networking</span></a>)</em></p>
+</section>
+<section id="downloader">
+<h3>downloader<a class="headerlink" href="#downloader" title="Link to this heading"></a></h3>
+<p>Asynchronous HTTP and file transfer: <code class="docutils literal notranslate"><span class="pre">HTTPClient</span></code>/<code class="docutils literal notranslate"><span class="pre">HTTPChannel</span></code>, the
+<code class="docutils literal notranslate"><span class="pre">VirtualFileMountHTTP</span></code> (mount a URL into the VFS), the multifile patcher/
+extractor/decompressor, and <code class="docutils literal notranslate"><span class="pre">URLSpec</span></code>. Used by the runtime model downloader
+and the SSL-backed networking. <em>(→ <a class="reference internal" href="subsystems/devices-and-networking.html"><span class="std std-doc">Devices &amp; networking</span></a>)</em></p>
+</section>
+<section id="downloadertools">
+<h3>downloadertools<a class="headerlink" href="#downloadertools" title="Link to this heading"></a></h3>
+<p>Small command-line utilities built on <code class="docutils literal notranslate"><span class="pre">downloader</span></code> (e.g. <code class="docutils literal notranslate"><span class="pre">pdecrypt</span></code>/<code class="docutils literal notranslate"><span class="pre">pencrypt</span></code>,
+multifile helpers).</p>
+</section>
+<section id="vrpn">
+<h3>vrpn<a class="headerlink" href="#vrpn" title="Link to this heading"></a></h3>
+<p>The client glue for the <strong>VRPN</strong> library (Virtual-Reality Peripheral Network):
+<code class="docutils literal notranslate"><span class="pre">VrpnClient</span></code> + <code class="docutils literal notranslate"><span class="pre">Vrpn{Tracker,Button,Analog,Dial}Device</span></code> for reading networked
+VR trackers/buttons into the data graph. <em>(→ <a class="reference internal" href="subsystems/devices-and-networking.html"><span class="std std-doc">Devices &amp; networking</span></a>)</em></p>
+</section>
+</section>
+<section id="text-gui-rendering-utilities">
+<h2>Text, GUI &amp; rendering utilities<a class="headerlink" href="#text-gui-rendering-utilities" title="Link to this heading"></a></h2>
+<section id="text">
+<h3>text<a class="headerlink" href="#text" title="Link to this heading"></a></h3>
+<p>Renderable text: <code class="docutils literal notranslate"><span class="pre">TextNode</span></code>, dynamic FreeType fonts (<code class="docutils literal notranslate"><span class="pre">DynamicTextFont</span></code> +
+<code class="docutils literal notranslate"><span class="pre">DynamicTextPage</span></code> glyph atlas), static egg fonts (<code class="docutils literal notranslate"><span class="pre">StaticTextFont</span></code>), the
+<code class="docutils literal notranslate"><span class="pre">TextAssembler</span></code> line-layout engine, and optional HarfBuzz shaping.
+<em>(→ <a class="reference internal" href="subsystems/text-gui-grutil.html"><span class="std std-doc">Text, GUI, grutil &amp; particles</span></a>)</em></p>
+</section>
+<section id="pnmtext">
+<h3>pnmtext<a class="headerlink" href="#pnmtext" title="Link to this heading"></a></h3>
+<p>The lower-level FreeType wrapper (<code class="docutils literal notranslate"><span class="pre">FreetypeFont</span></code>/<code class="docutils literal notranslate"><span class="pre">FreetypeFace</span></code>,
+<code class="docutils literal notranslate"><span class="pre">PNMTextMaker</span></code>) that rasterizes glyphs into <code class="docutils literal notranslate"><span class="pre">PNMImage</span></code>s — shared by <code class="docutils literal notranslate"><span class="pre">text</span></code> and
+by font tools. <em>(→ <a class="reference internal" href="subsystems/text-gui-grutil.html"><span class="std std-doc">Text, GUI, grutil &amp; particles</span></a>)</em></p>
+</section>
+<section id="pgui">
+<h3>pgui<a class="headerlink" href="#pgui" title="Link to this heading"></a></h3>
+<p>The <strong>C++ GUI widget layer</strong> that DirectGui sits on: <code class="docutils literal notranslate"><span class="pre">PGItem</span></code> (the base
+interactive node), <code class="docutils literal notranslate"><span class="pre">PGButton</span></code>, <code class="docutils literal notranslate"><span class="pre">PGEntry</span></code>, <code class="docutils literal notranslate"><span class="pre">PGSliderBar</span></code>, <code class="docutils literal notranslate"><span class="pre">PGScrollFrame</span></code>,
+<code class="docutils literal notranslate"><span class="pre">PGVirtualFrame</span></code>, and the <code class="docutils literal notranslate"><span class="pre">PGTop</span></code>/<code class="docutils literal notranslate"><span class="pre">PGMouseWatcher*</span></code> plumbing.
+<em>(→ <a class="reference internal" href="subsystems/text-gui-grutil.html"><span class="std std-doc">Text, GUI, grutil &amp; particles</span></a>)</em></p>
+</section>
+<section id="grutil">
+<h3>grutil<a class="headerlink" href="#grutil" title="Link to this heading"></a></h3>
+<p>“Graphics utilities”: assorted renderable helpers — <code class="docutils literal notranslate"><span class="pre">MeshDrawer</span></code>/<code class="docutils literal notranslate"><span class="pre">MeshDrawer2D</span></code>,
+<code class="docutils literal notranslate"><span class="pre">GeoMipTerrain</span></code>, <code class="docutils literal notranslate"><span class="pre">ShaderTerrainMesh</span></code>, <code class="docutils literal notranslate"><span class="pre">MovieTexture</span></code> (video-on-a-texture),
+<code class="docutils literal notranslate"><span class="pre">CardMaker</span></code>, <code class="docutils literal notranslate"><span class="pre">LineSegs</span></code>, <code class="docutils literal notranslate"><span class="pre">FrameRateMeter</span></code>, <code class="docutils literal notranslate"><span class="pre">RigidBodyCombiner</span></code>, <code class="docutils literal notranslate"><span class="pre">FisheyeMaker</span></code>.
+<em>(→ <a class="reference internal" href="subsystems/text-gui-grutil.html"><span class="std std-doc">Text, GUI, grutil &amp; particles</span></a>)</em></p>
+</section>
+<section id="particlesystem">
+<h3>particlesystem<a class="headerlink" href="#particlesystem" title="Link to this heading"></a></h3>
+<p>The C++ particle engine (built on <code class="docutils literal notranslate"><span class="pre">physics</span></code>): <code class="docutils literal notranslate"><span class="pre">ParticleSystem</span></code> plus the
+emitter/factory/renderer families that control how particles spawn, behave, and
+draw. (The Python wrapper is in <code class="docutils literal notranslate"><span class="pre">direct/src/particles</span></code>.)
+<em>(→ <a class="reference internal" href="subsystems/text-gui-grutil.html"><span class="std std-doc">Text, GUI, grutil &amp; particles</span></a>)</em></p>
+</section>
+<section id="distort">
+<h3>distort<a class="headerlink" href="#distort" title="Link to this heading"></a></h3>
+<p>Non-linear projection / lens-distortion effects: <code class="docutils literal notranslate"><span class="pre">FisheyeLens</span></code>,
+<code class="docutils literal notranslate"><span class="pre">CylindricalLens</span></code>, <code class="docutils literal notranslate"><span class="pre">OSphereLens</span></code>/<code class="docutils literal notranslate"><span class="pre">PSphereLens</span></code>, <code class="docutils literal notranslate"><span class="pre">NonlinearImager</span></code>, and
+<code class="docutils literal notranslate"><span class="pre">ProjectionScreen</span></code> (for dome/multi-projector rendering).
+<em>(→ <a class="reference internal" href="subsystems/text-gui-grutil.html"><span class="std std-doc">Text, GUI, grutil &amp; particles</span></a>)</em></p>
+</section>
+</section>
+<section id="media-decoding">
+<h2>Media decoding<a class="headerlink" href="#media-decoding" title="Link to this heading"></a></h2>
+<section id="movies">
+<h3>movies<a class="headerlink" href="#movies" title="Link to this heading"></a></h3>
+<p>The codec-abstraction / raw-media-streaming layer: <code class="docutils literal notranslate"><span class="pre">MovieAudio</span></code>/
+<code class="docutils literal notranslate"><span class="pre">MovieAudioCursor</span></code> and <code class="docutils literal notranslate"><span class="pre">MovieVideo</span></code>/<code class="docutils literal notranslate"><span class="pre">MovieVideoCursor</span></code> turn files into decoded
+PCM samples and video frames. In-tree decoders cover WAV/Vorbis/Opus/FLAC; the
+audio backends and <code class="docutils literal notranslate"><span class="pre">MovieTexture</span></code> consume the cursors. <em>(→ <a class="reference internal" href="subsystems/audio.html"><span class="std std-doc">Audio</span></a>)</em></p>
+</section>
+<section id="ffmpeg">
+<h3>ffmpeg<a class="headerlink" href="#ffmpeg" title="Link to this heading"></a></h3>
+<p>The optional FFmpeg-backed <code class="docutils literal notranslate"><span class="pre">movies</span></code> decoder. It registers itself as the
+catch-all (<code class="docutils literal notranslate"><span class="pre">*</span></code>) audio/video type, which is why formats the in-tree decoders
+don’t handle (MP3/AAC/MP4/…) still play. <em>(→ <a class="reference internal" href="subsystems/audio.html"><span class="std std-doc">Audio</span></a>)</em></p>
+</section>
+</section>
+<section id="audio">
+<h2>Audio<a class="headerlink" href="#audio" title="Link to this heading"></a></h2>
+<section id="id1">
+<h3>audio<a class="headerlink" href="#id1" title="Link to this heading"></a></h3>
+<p>The backend-agnostic audio abstraction: <code class="docutils literal notranslate"><span class="pre">AudioManager</span></code> (factory + mixer/3D
+listener) and <code class="docutils literal notranslate"><span class="pre">AudioSound</span></code> (a playable handle), the always-available <code class="docutils literal notranslate"><span class="pre">Null*</span></code>
+fallback, the runtime backend-selection loader, and <code class="docutils literal notranslate"><span class="pre">FilterProperties</span></code> (DSP
+chain description). <em>(→ <a class="reference internal" href="subsystems/audio.html"><span class="std std-doc">Audio</span></a>)</em></p>
+</section>
+<section id="audiotraits">
+<h3>audiotraits<a class="headerlink" href="#audiotraits" title="Link to this heading"></a></h3>
+<p>The two concrete audio backends, each a separately-loadable library:
+<strong>OpenAL</strong> (the default, open-source) and <strong>FMOD</strong> (proprietary). Selected at
+runtime by the <code class="docutils literal notranslate"><span class="pre">audio-library-name</span></code> config var. <em>(→ <a class="reference internal" href="subsystems/audio.html"><span class="std std-doc">Audio</span></a>)</em></p>
+</section>
+</section>
+<section id="frameworks-instrumentation">
+<h2>Frameworks &amp; instrumentation<a class="headerlink" href="#frameworks-instrumentation" title="Link to this heading"></a></h2>
+<section id="framework">
+<h3>framework<a class="headerlink" href="#framework" title="Link to this heading"></a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">PandaFramework</span></code>/<code class="docutils literal notranslate"><span class="pre">WindowFramework</span></code>: a minimal C++ harness for opening a window
+and displaying geometry without the Python <code class="docutils literal notranslate"><span class="pre">direct</span></code> layer. Handy for C++-only
+demos and as the base of the <code class="docutils literal notranslate"><span class="pre">pandatool</span></code> viewers.</p>
+</section>
+<section id="pstatclient">
+<h3>pstatclient<a class="headerlink" href="#pstatclient" title="Link to this heading"></a></h3>
+<p>The <strong>PStats</strong> client instrumentation: the <code class="docutils literal notranslate"><span class="pre">PStatClient</span></code>, <code class="docutils literal notranslate"><span class="pre">PStatCollector</span></code>, and
+<code class="docutils literal notranslate"><span class="pre">PStatTimer</span></code> macros sprinkled through the engine that report per-frame timing to
+the external PStats server (<code class="docutils literal notranslate"><span class="pre">pandatool/src/pstatserver</span></code>). The first place to
+look when adding performance counters.</p>
+</section>
+<section id="recorder">
+<h3>recorder<a class="headerlink" href="#recorder" title="Link to this heading"></a></h3>
+<p>The session recorder: <code class="docutils literal notranslate"><span class="pre">RecorderController</span></code> + recorder classes
+(<code class="docutils literal notranslate"><span class="pre">MouseRecorder</span></code>, …) that capture input/event streams to a file for
+deterministic playback and regression testing.</p>
+</section>
+<section id="vision">
+<h3>vision<a class="headerlink" href="#vision" title="Link to this heading"></a></h3>
+<p>Computer-vision/AR support: webcam capture (<code class="docutils literal notranslate"><span class="pre">WebcamVideo</span></code>) and AR-marker
+tracking (ARToolKit/OpenCV-backed), exposed as <code class="docutils literal notranslate"><span class="pre">MovieVideo</span></code> sources.</p>
+</section>
+</section>
+<section id="support-scaffolding-misc">
+<h2>Support, scaffolding &amp; misc<a class="headerlink" href="#support-scaffolding-misc" title="Link to this heading"></a></h2>
+<section id="configfiles">
+<h3>configfiles<a class="headerlink" href="#configfiles" title="Link to this heading"></a></h3>
+<p>Default <code class="docutils literal notranslate"><span class="pre">.prc</span></code> configuration files and housekeeping files shipped with Panda.</p>
+</section>
+<section id="dconfig-doc">
+<h3>dconfig / doc<a class="headerlink" href="#dconfig-doc" title="Link to this heading"></a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">doc/</span></code> holds developer documentation notes that don’t fit a single package
+(surfaced in the <a class="reference internal" href="reference/index.html"><span class="std std-doc">File formats &amp; reference</span></a> part of this manual).</p>
+</section>
+<section id="gsgbase-pandabase">
+<h3>gsgbase / pandabase<a class="headerlink" href="#gsgbase-pandabase" title="Link to this heading"></a></h3>
+<p>Tiny dependency-breaking base layers (see above under their subsystem groups).</p>
+</section>
+<section id="skel">
+<h3>skel<a class="headerlink" href="#skel" title="Link to this heading"></a></h3>
+<p>A minimal <strong>skeleton package</strong> — a copy-paste template showing the canonical
+file layout (<code class="docutils literal notranslate"><span class="pre">config_*.cxx</span></code>, a class with <code class="docutils literal notranslate"><span class="pre">.h</span></code>/<code class="docutils literal notranslate"><span class="pre">.cxx</span></code>/<code class="docutils literal notranslate"><span class="pre">.I</span></code>, <code class="docutils literal notranslate"><span class="pre">CMakeLists.txt</span></code>)
+for adding a brand-new C++ subsystem.</p>
+</section>
+<section id="testbed">
+<h3>testbed<a class="headerlink" href="#testbed" title="Link to this heading"></a></h3>
+<p>Small C++ test programs that link against <code class="docutils literal notranslate"><span class="pre">framework</span></code>.</p>
+</section>
+</section>
+</section>
+<hr class="docutils" />
+<section id="dtool-src-directories">
+<h1>dtool/src directories<a class="headerlink" href="#dtool-src-directories" title="Link to this heading"></a></h1>
+<p>See <strong><a class="reference internal" href="subsystems/dtool.html"><span class="std std-doc">dtool / interrogate / config</span></a></strong> for the full deep-dive.</p>
+<ul class="simple">
+<li><p><strong>dtoolbase</strong> — the absolute base: <code class="docutils literal notranslate"><span class="pre">TypeHandle</span></code>/<code class="docutils literal notranslate"><span class="pre">TypeRegistry</span></code> (the RTTI
+system), <code class="docutils literal notranslate"><span class="pre">MemoryHook</span></code>/allocators, atomics and the platform/threading macros.</p></li>
+<li><p><strong>dtoolutil</strong> — <code class="docutils literal notranslate"><span class="pre">Filename</span></code>, <code class="docutils literal notranslate"><span class="pre">DSearchPath</span></code>, <code class="docutils literal notranslate"><span class="pre">ExecutionEnvironment</span></code>,
+<code class="docutils literal notranslate"><span class="pre">PandaSystem</span></code>, the buffered file streams and Unicode/text encoders.</p></li>
+<li><p><strong>prc</strong> — the PRC <strong>configuration system</strong>: <code class="docutils literal notranslate"><span class="pre">ConfigVariable*</span></code>,
+<code class="docutils literal notranslate"><span class="pre">ConfigDeclaration</span></code>/<code class="docutils literal notranslate"><span class="pre">ConfigPage</span></code>/<code class="docutils literal notranslate"><span class="pre">ConfigPageManager</span></code>, and PRC signing keys.</p></li>
+<li><p><strong>dconfig</strong> — the older <code class="docutils literal notranslate"><span class="pre">DConfig</span></code>/<code class="docutils literal notranslate"><span class="pre">DToolConfigure</span></code> configuration macros that
+predate (and bridge to) <code class="docutils literal notranslate"><span class="pre">prc</span></code>.</p></li>
+<li><p><strong>interrogatedb</strong> — the <strong>runtime</strong> support for the generated Python bindings
+(<code class="docutils literal notranslate"><span class="pre">Dtool_PyTypedObject</span></code>, the <code class="docutils literal notranslate"><span class="pre">interrogate_request</span></code> query API). The
+binding-<em>generator</em> tool now lives in the separate <code class="docutils literal notranslate"><span class="pre">panda3d-interrogate</span></code> repo.</p></li>
+<li><p><strong>prckeys</strong> — the PRC signing-key tooling (<code class="docutils literal notranslate"><span class="pre">make-prc-key</span></code>).</p></li>
+<li><p><strong>parser-inc</strong> — stub headers fed to the interrogate parser so it can parse
+system headers it shouldn’t actually expand.</p></li>
+</ul>
+</section>
+<hr class="docutils" />
+<section id="direct-src-directories">
+<h1>direct/src directories<a class="headerlink" href="#direct-src-directories" title="Link to this heading"></a></h1>
+<p>See <strong><a class="reference internal" href="subsystems/direct-python-framework.html"><span class="std std-doc">The direct Python framework</span></a></strong> for the deep-dive.</p>
+<ul class="simple">
+<li><p><strong>showbase</strong> — <code class="docutils literal notranslate"><span class="pre">ShowBase</span></code> (the app bootstrap), <code class="docutils literal notranslate"><span class="pre">DirectObject</span></code>, the global
+<code class="docutils literal notranslate"><span class="pre">messenger</span></code>/<code class="docutils literal notranslate"><span class="pre">taskMgr</span></code>, <code class="docutils literal notranslate"><span class="pre">Loader</span></code>, <code class="docutils literal notranslate"><span class="pre">Audio3DManager</span></code>.</p></li>
+<li><p><strong>actor</strong> — <code class="docutils literal notranslate"><span class="pre">Actor</span></code>, the Python wrapper over the C++ <code class="docutils literal notranslate"><span class="pre">Character</span></code>.</p></li>
+<li><p><strong>interval</strong> — the tweening system: <code class="docutils literal notranslate"><span class="pre">LerpInterval</span></code>, <code class="docutils literal notranslate"><span class="pre">Sequence</span></code>/<code class="docutils literal notranslate"><span class="pre">Parallel</span></code>,
+<code class="docutils literal notranslate"><span class="pre">MetaInterval</span></code> (Python over the C++ <code class="docutils literal notranslate"><span class="pre">CInterval</span></code> family).</p></li>
+<li><p><strong>task</strong> — the Python <code class="docutils literal notranslate"><span class="pre">Task</span></code>/<code class="docutils literal notranslate"><span class="pre">taskMgr</span></code> surface over the C++ <code class="docutils literal notranslate"><span class="pre">AsyncTask</span></code> system.</p></li>
+<li><p><strong>fsm</strong> — <code class="docutils literal notranslate"><span class="pre">FSM</span></code> and the legacy <code class="docutils literal notranslate"><span class="pre">ClassicFSM</span></code> finite-state-machine helpers.</p></li>
+<li><p><strong>gui</strong> — <strong>DirectGui</strong>: <code class="docutils literal notranslate"><span class="pre">DirectFrame</span></code>/<code class="docutils literal notranslate"><span class="pre">DirectButton</span></code>/… built on the C++ <code class="docutils literal notranslate"><span class="pre">pgui</span></code>.</p></li>
+<li><p><strong>distributed</strong> — the <strong>Distributed</strong> networking architecture (the Disney
+“DC” object-replication system); <code class="docutils literal notranslate"><span class="pre">dcparser</span></code>/<code class="docutils literal notranslate"><span class="pre">dcparse</span></code> are the C++ <code class="docutils literal notranslate"><span class="pre">.dc</span></code>-file parser.</p></li>
+<li><p><strong>stdpy</strong> — drop-in replacements for parts of the Python stdlib
+(<code class="docutils literal notranslate"><span class="pre">threading</span></code>, <code class="docutils literal notranslate"><span class="pre">file</span></code>) that cooperate with Panda’s VFS/threads.</p></li>
+<li><p><strong>directnotify</strong> — the <code class="docutils literal notranslate"><span class="pre">directNotify</span></code> category-based logging system.</p></li>
+<li><p><strong>controls</strong> — character-controller walkers (<code class="docutils literal notranslate"><span class="pre">GravityWalker</span></code>,
+<code class="docutils literal notranslate"><span class="pre">NonPhysicsWalker</span></code>, …) and <code class="docutils literal notranslate"><span class="pre">InputState</span></code>.</p></li>
+<li><p><strong>directtools / directdevices / leveleditor / motiontrail / filter /
+showutil / tkpanels / tkwidgets / wxwidgets</strong> — in-engine editing widgets,
+device wrappers, the (legacy) level editor, post-process filters, and the
+Tk/wx GUI bindings used by the tools.</p></li>
+<li><p><strong>cluster</strong> — multi-machine display clustering (sync rendering across PCs).</p></li>
+<li><p><strong>deadrec</strong> — dead-reckoning smoothing for networked/distributed objects.</p></li>
+<li><p><strong>dist / directscripts / extensions_native</strong> — packaging (<code class="docutils literal notranslate"><span class="pre">build_apps</span></code>/
+deployment), helper scripts, and native Python extension hooks.</p></li>
+</ul>
+</section>
+<hr class="docutils" />
+<section id="pandatool-src-directories">
+<h1>pandatool/src directories<a class="headerlink" href="#pandatool-src-directories" title="Link to this heading"></a></h1>
+<p>See <strong><a class="reference internal" href="subsystems/pandatool.html"><span class="std std-doc">pandatool (asset pipeline)</span></a></strong> for the deep-dive.</p>
+<ul class="simple">
+<li><p><strong>pandatoolbase / progbase / eggbase / imagebase</strong> — the framework base
+classes shared by every tool (<code class="docutils literal notranslate"><span class="pre">ProgramBase</span></code>, <code class="docutils literal notranslate"><span class="pre">EggToSomething</span></code>, …).</p></li>
+<li><p><strong>egg-palettize / palettizer</strong> — the texture-atlas (“palette”) packer driven
+by <code class="docutils literal notranslate"><span class="pre">.txa</span></code> scripts.</p></li>
+<li><p><strong>converter / ptloader</strong> — the converter base and the runtime model-loader
+plugin that loads non-egg formats at load time.</p></li>
+<li><p><strong>bam</strong> — <code class="docutils literal notranslate"><span class="pre">bam2egg</span></code>/<code class="docutils literal notranslate"><span class="pre">egg2bam</span></code> and BAM inspection tools.</p></li>
+<li><p><strong>Format → egg converters</strong>: <strong>fltegg/fltprogs</strong> (MultiGen FLT),
+<strong>lwoegg/lwoprogs</strong> (LightWave), <strong>daeegg/daeprogs</strong> (COLLADA),
+<strong>objegg/objprogs</strong> (Wavefront OBJ), <strong>xfileegg/xfileprogs</strong> (DirectX <code class="docutils literal notranslate"><span class="pre">.x</span></code>),
+<strong>vrmlegg/vrmlprogs</strong> (VRML), <strong>dxfegg/dxfprogs</strong> (DXF), <strong>assimp</strong>
+(everything Assimp supports: glTF, FBX, …).</p></li>
+<li><p><strong>Egg programs</strong>: <strong>eggprogs / eggcharbase / egg-mkfont / egg-optchar /
+egg-qtess</strong> — egg manipulation, font generation, character optimization,
+tessellation.</p></li>
+<li><p><strong>PStats server</strong>: <strong>pstatserver</strong> plus the platform viewers <strong>gtk-stats /
+win-stats / mac-stats / text-stats</strong>.</p></li>
+<li><p><strong>Image / misc</strong>: <strong>imageprogs / pfmprogs / miscprogs</strong> and <strong>deploy-stub</strong>
+(the executable stub used by <code class="docutils literal notranslate"><span class="pre">build_apps</span></code> deployment).</p></li>
+</ul>
+<hr class="docutils" />
+<blockquote>
+<div><p>For the foundational patterns that recur across all of these subsystems —
+the type system, reference counting, BAM serialization, the threaded
+pipeline cycler, and interrogate bindings — see the
+<strong>[Cross-cutting concepts](cross-cutting <a class="reference external" href="http://concepts.md">concepts.md</a>)</strong> chapter.</p>
+</div></blockquote>
+</section>
 
 
            </div>
           </div>
-          <footer>
-  
-    <div class="rst-footer-buttons" role="navigation" aria-label="footer navigation">
-      
-        <a href="other.html" class="btn btn-neutral float-right" title="File formats, specifications and similar" accesskey="n">Next <span class="fa fa-arrow-circle-right"></span></a>
-      
-      
-        <a href="preface.html" class="btn btn-neutral" title="Preface" accesskey="p"><span class="fa fa-arrow-circle-left"></span> Previous</a>
-      
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="preface.html" class="btn btn-neutral float-left" title="Preface" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="cross-cutting%20concepts.html" class="btn btn-neutral float-right" title="Cross-cutting concepts" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
-  
 
   <hr/>
 
   <div role="contentinfo">
-    <p>
-        &copy; Copyright 2016, Public Domain.
-
-    </p>
+    <p>&#169; Copyright Public Domain (Unlicense).</p>
   </div>
-  Built with <a href="http://sphinx-doc.org/">Sphinx</a> using a <a href="https://github.com/snide/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>. 
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
 
 </footer>
-
         </div>
       </div>
-
     </section>
-
   </div>
-  
-
-
-  
-
-    <script type="text/javascript">
-        var DOCUMENTATION_OPTIONS = {
-            URL_ROOT:'./',
-            VERSION:'0.0.1',
-            COLLAPSE_INDEX:false,
-            FILE_SUFFIX:'.html',
-            HAS_SOURCE:  true
-        };
-    </script>
-      <script type="text/javascript" src="_static/jquery.js"></script>
-      <script type="text/javascript" src="_static/underscore.js"></script>
-      <script type="text/javascript" src="_static/doctools.js"></script>
-
-  
-
-  
-  
-    <script type="text/javascript" src="_static/js/theme.js"></script>
-  
-
-  
-  
-  <script type="text/javascript">
+  <script>
       jQuery(function () {
-          SphinxRtdTheme.StickyNav.enable();
+          SphinxRtdTheme.Navigation.enable(true);
       });
-  </script>
-   
+  </script> 
 
 </body>
 </html>

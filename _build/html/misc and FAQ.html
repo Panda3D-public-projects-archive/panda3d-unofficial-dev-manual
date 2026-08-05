@@ -1,208 +1,465 @@
 
 
 <!DOCTYPE html>
-<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
-<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<html class="writer-html5" lang="en" data-content_root="./">
 <head>
-  <meta charset="utf-8">
-  
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <title>Miscellaneous and F.A.Q. &mdash; Panda3D unofficial dev Manual 0.0.1 documentation</title>
-  
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Miscellaneous &amp; developer FAQ &mdash; Panda3D unofficial developer manual 1.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
-  
-
-  
-
-  
-  
-    
-
-  
-
-  
-  
-    <link rel="stylesheet" href="_static/css/theme.css" type="text/css" />
-  
-
-  
-
-  
-    <link rel="top" title="Panda3D unofficial dev Manual 0.0.1 documentation" href="index.html"/>
-        <link rel="next" title="Appendix" href="Appendix.html"/>
-        <link rel="prev" title="File formats, specifications and similar" href="other.html"/> 
-
-  
-  <script src="_static/js/modernizr.min.js"></script>
-
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=f2a433a1"></script>
+      <script src="_static/doctools.js?v=9bcbadda"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Appendix" href="Appendix.html" />
+    <link rel="prev" title="The Config (PRC) System" href="reference/config-prc.html" /> 
 </head>
 
-<body class="wy-body-for-nav" role="document">
-
+<body class="wy-body-for-nav"> 
   <div class="wy-grid-for-nav">
-
-    
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search">
-          
+        <div class="wy-side-nav-search" >
 
           
-            <a href="index.html" class="icon icon-home"> Panda3D unofficial dev Manual
           
-
-          
+          <a href="index.html" class="icon icon-home">
+            Panda3D unofficial developer manual
           </a>
-
-          
-            
-            
-              <div class="version">
-                0.0.1
-              </div>
-            
-          
-
-          
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" />
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
     <input type="hidden" name="check_keywords" value="yes" />
     <input type="hidden" name="area" value="default" />
   </form>
 </div>
-
-          
-        </div>
-
-        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
-          
-            
-            
-                <p class="caption"><span class="caption-text">Table of Contents</span></p>
-<ul class="current">
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Getting oriented</span></p>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="preface.html">Preface</a></li>
-<li class="toctree-l1"><a class="reference internal" href="source tree.html">Source tree</a></li>
-<li class="toctree-l1"><a class="reference internal" href="other.html">File formats, specifications and similar</a></li>
-<li class="toctree-l1 current"><a class="current reference internal" href="#">Miscellaneous and F.A.Q.</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source%20tree.html">Source tree</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source%20tree.html#panda-src-directories">panda/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source%20tree.html#dtool-src-directories">dtool/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source%20tree.html#direct-src-directories">direct/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source%20tree.html#pandatool-src-directories">pandatool/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cross-cutting%20concepts.html">Cross-cutting concepts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="project-and-ecosystem.html">Project health, ecosystem &amp; deployment</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Engine subsystems</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/index.html">Engine subsystems</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/dtool.html">dtool / interrogate / config</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/scene-graph.html">Scene graph (pgraph)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/graphics-objects.html">Graphics objects (gobj)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/display-and-gsg.html">Display &amp; GSG backends</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/characters-and-animation.html">Characters &amp; animation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/egg.html">Egg library &amp; loader</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/collision-and-physics.html">Collision &amp; physics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/core-utilities.html">Core utilities, events &amp; pipeline</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/text-gui-grutil.html">Text, GUI, grutil &amp; particles</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/devices-and-networking.html">Devices, data graph &amp; networking</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/audio.html">Audio</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/direct-python-framework.html">direct (Python show framework)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/pandatool.html">pandatool (asset pipeline tools)</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference &amp; FAQ</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="reference/index.html">File formats &amp; reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/graphics-engine.html">The GraphicsEngine</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/ppython.html">ppython</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/audio-api.html">Panda Audio Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/coding-style.html">Coding Style</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/collision-flags.html">Collision Flags</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/egg-palettize.html">egg-palettize</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/egg-syntax.html">The Egg File Format</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/render-order.html">How to Control Render Order</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/multipart-actors.html">How to Make a Multipart Actor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/multigen-flags.html">MultiGen Model Flags</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/maya-multitexturing.html">Multi-Texturing in Maya</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/config-prc.html">The Config (PRC) System</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Miscellaneous &amp; developer FAQ</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#building-setup">Building &amp; setup</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#how-do-i-build-panda3d-from-source">How do I build Panda3D from source?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#how-do-i-do-a-debug-or-optimize-n-build">How do I do a debug or <code class="docutils literal notranslate"><span class="pre">optimize=N</span></code> build?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#how-do-i-build-with-or-without-a-subsystem-e-g-no-python-no-fmod">How do I build with or without a subsystem (e.g. <code class="docutils literal notranslate"><span class="pre">--no-python</span></code>, no FMOD)?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#where-do-build-outputs-go">Where do build outputs go?</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#the-c-python-binding-layer">The C++/Python binding layer</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#where-is-interrogate-the-binding-generator">Where is <code class="docutils literal notranslate"><span class="pre">interrogate</span></code>, the binding generator?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#how-do-i-expose-a-new-c-method-to-python">How do I expose a new C++ method to Python?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#why-are-there-both-camelcase-and-snake-case-names-e-g-setpos-and-set-pos">Why are there both <code class="docutils literal notranslate"><span class="pre">camelCase</span></code> and <code class="docutils literal notranslate"><span class="pre">snake_case</span></code> names (e.g. <code class="docutils literal notranslate"><span class="pre">setPos</span></code> and <code class="docutils literal notranslate"><span class="pre">set_pos</span></code>)?</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#working-in-the-code">Working in the code</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#how-do-i-add-a-new-config-variable">How do I add a new config variable?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#how-do-i-make-a-class-serializable-to-bam">How do I make a class serializable to <code class="docutils literal notranslate"><span class="pre">.bam</span></code>?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#how-does-pandas-type-system-dcast-work">How does Panda’s type system / <code class="docutils literal notranslate"><span class="pre">DCAST</span></code> work?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#how-do-i-add-a-whole-new-subsystem">How do I add a whole new subsystem?</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#debugging-the-engine">Debugging the engine</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#how-do-i-turn-on-notify-debug-output-for-a-category">How do I turn on notify/debug output for a category?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#what-is-pstats-and-how-do-i-add-a-timer">What is PStats and how do I add a timer?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#where-do-assertions-come-from-the-c-asserts-that-surface-in-python">Where do assertions come from (the C++ asserts that surface in Python)?</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#navigating-the-source">Navigating the source</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#where-does-x-live">Where does <em>X</em> live?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#how-is-the-source-tree-organized-at-the-top-level">How is the source tree organized at the top level?</a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="Appendix.html">Appendix</a></li>
 </ul>
 
-            
-          
         </div>
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
-
-      
-      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
-        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-        <a href="index.html">Panda3D unofficial dev Manual</a>
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Panda3D unofficial developer manual</a>
       </nav>
 
-
-      
       <div class="wy-nav-content">
         <div class="rst-content">
-          
-
- 
-
-
-
-<div role="navigation" aria-label="breadcrumbs navigation">
+          <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
-    <li><a href="index.html">Docs</a> &raquo;</li>
-      
-    <li>Miscellaneous and F.A.Q.</li>
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Miscellaneous &amp; developer FAQ</li>
       <li class="wy-breadcrumbs-aside">
-        
-          
-            <a href="_sources/misc and FAQ.txt" rel="nofollow"> View page source</a>
-          
-        
+            <a href="_sources/misc and FAQ.md.txt" rel="nofollow"> View page source</a>
       </li>
   </ul>
   <hr/>
 </div>
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
            <div itemprop="articleBody">
-            
-  <div class="section" id="miscellaneous-and-f-a-q">
-<span id="miscellaneous-and-f-a-q"></span><h1>Miscellaneous and F.A.Q.<a class="headerlink" href="#miscellaneous-and-f-a-q" title="Permalink to this headline">¶</a></h1>
-<p>lorem ipsum</p>
+             
+  <section id="miscellaneous-developer-faq">
+<h1>Miscellaneous &amp; developer FAQ<a class="headerlink" href="#miscellaneous-developer-faq" title="Link to this heading"></a></h1>
+<p>Answers to the questions a <em>new engine contributor</em> actually asks — how to
+build, where things live, how the C++/Python layer is wired, and how to debug
+the engine itself. This is <strong>not</strong> a game-making FAQ; for that, see the
+<a class="reference external" href="https://docs.panda3d.org/">official user manual</a>. Almost every answer links to
+a deeper page — start with [Cross-cutting concepts](cross-cutting <a class="reference external" href="http://concepts.md">concepts.md</a>)
+and the [Source tree](source <a class="reference external" href="http://tree.md">tree.md</a>) map.</p>
+<section id="building-setup">
+<h2>Building &amp; setup<a class="headerlink" href="#building-setup" title="Link to this heading"></a></h2>
+<section id="how-do-i-build-panda3d-from-source">
+<h3>How do I build Panda3D from source?<a class="headerlink" href="#how-do-i-build-panda3d-from-source" title="Link to this heading"></a></h3>
+<p>There are two build systems in the tree, and they are not equivalent:</p>
+<ul>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">makepanda</span></code></strong> (<code class="docutils literal notranslate"><span class="pre">makepanda/makepanda.py</span></code>) — the canonical, fully supported
+build. It is a hand-written Python build driver (no make/CMake), produces a
+self-contained <code class="docutils literal notranslate"><span class="pre">built/</span></code> directory, and is what the official binaries and
+wheels are made with. The simplest invocation is:</p>
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>makepanda/makepanda.py<span class="w"> </span>--everything<span class="w"> </span>--installer
+</pre></div>
 </div>
+<p><code class="docutils literal notranslate"><span class="pre">--everything</span></code> enables every third-party package it can find; <code class="docutils literal notranslate"><span class="pre">--nothing</span></code>
+disables them all (then add <code class="docutils literal notranslate"><span class="pre">--use-PKG</span></code> for the ones you want).</p>
+</li>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">CMakeLists.txt</span></code></strong> (top-level + <code class="docutils literal notranslate"><span class="pre">cmake/</span></code>) — a newer, community-driven CMake
+build. It works and is increasingly used, but is not yet the build the
+project ships releases with. Out-of-source builds are enforced
+(<code class="docutils literal notranslate"><span class="pre">CMAKE_DISABLE_IN_SOURCE_BUILD</span></code>), and the default build type is <code class="docutils literal notranslate"><span class="pre">Standard</span></code>
+(see the optimize question below).</p></li>
+</ul>
+<p>When in doubt, use <code class="docutils literal notranslate"><span class="pre">makepanda</span></code> — it is the one the build/CI docs and the
+<a class="reference external" href="https://docs.panda3d.org/1.10/python/introduction/installation-windows">official “building from source” guide</a>
+assume. See <a class="reference internal" href="project-and-ecosystem.html"><span class="std std-doc">Project health, ecosystem &amp; deployment</span></a>
+for the build/packaging footguns.</p>
+</section>
+<section id="how-do-i-do-a-debug-or-optimize-n-build">
+<h3>How do I do a debug or <code class="docutils literal notranslate"><span class="pre">optimize=N</span></code> build?<a class="headerlink" href="#how-do-i-do-a-debug-or-optimize-n-build" title="Link to this heading"></a></h3>
+<p>With makepanda, optimization level is a single flag, <code class="docutils literal notranslate"><span class="pre">--optimize</span> <span class="pre">X</span></code>, where
+<code class="docutils literal notranslate"><span class="pre">X</span></code> is <code class="docutils literal notranslate"><span class="pre">1</span></code>..<code class="docutils literal notranslate"><span class="pre">4</span></code> (default <code class="docutils literal notranslate"><span class="pre">3</span></code>):</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Level</p></th>
+<th class="head"><p>Meaning</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">1</span></code></p></td>
+<td><p>Full debug: assertions on, <code class="docutils literal notranslate"><span class="pre">NDEBUG</span></code> off, no inlining, <code class="docutils literal notranslate"><span class="pre">_DEBUG</span></code>.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2</span></code></p></td>
+<td><p>Development: assertions on, some optimization.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">3</span></code></p></td>
+<td><p><strong>Default.</strong> Release-ish: optimized, assertions still compiled in.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">4</span></code></p></td>
+<td><p>Production: assertions and Notify spam compiled <em>out</em>, max optimization.</p></td>
+</tr>
+</tbody>
+</table>
+<p>So a debugging build is <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">makepanda/makepanda.py</span> <span class="pre">--everything</span> <span class="pre">--optimize</span> <span class="pre">1</span></code>.
+Under CMake the equivalent is the build type: <code class="docutils literal notranslate"><span class="pre">Debug</span></code>, <code class="docutils literal notranslate"><span class="pre">Standard</span></code> (the default,
+≈ optimize 3) and <code class="docutils literal notranslate"><span class="pre">Release</span></code> (≈ optimize 4), set via
+<code class="docutils literal notranslate"><span class="pre">-DCMAKE_BUILD_TYPE=Debug</span></code>.</p>
+<blockquote>
+<div><p><strong>Why “assertions compiled out” matters:</strong> at <code class="docutils literal notranslate"><span class="pre">--optimize</span> <span class="pre">4</span></code> the <code class="docutils literal notranslate"><span class="pre">nassertr</span></code> /
+<code class="docutils literal notranslate"><span class="pre">nassertv</span></code> macros expand to nothing, so a build that “works” at <code class="docutils literal notranslate"><span class="pre">-O4</span></code> may be
+silently skipping validation that fires at <code class="docutils literal notranslate"><span class="pre">-O1</span></code>. When chasing a heisenbug,
+always reproduce at <code class="docutils literal notranslate"><span class="pre">--optimize</span> <span class="pre">1</span></code> first.</p>
+</div></blockquote>
+</section>
+<section id="how-do-i-build-with-or-without-a-subsystem-e-g-no-python-no-fmod">
+<h3>How do I build with or without a subsystem (e.g. <code class="docutils literal notranslate"><span class="pre">--no-python</span></code>, no FMOD)?<a class="headerlink" href="#how-do-i-build-with-or-without-a-subsystem-e-g-no-python-no-fmod" title="Link to this heading"></a></h3>
+<p>makepanda exposes one <code class="docutils literal notranslate"><span class="pre">--use-PKG</span></code> / <code class="docutils literal notranslate"><span class="pre">--no-PKG</span></code> pair <strong>per third-party package</strong>
+(run <code class="docutils literal notranslate"><span class="pre">makepanda</span> <span class="pre">--help</span></code> to see the live list — it is generated from the
+<code class="docutils literal notranslate"><span class="pre">PkgListSet([...])</span></code> call near the top of <code class="docutils literal notranslate"><span class="pre">makepanda/makepanda.py</span></code>). Common ones:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">--no-python</span></code> — build the C++ engine with <strong>no</strong> Python bindings at all.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">--no-fmodex</span></code> / <code class="docutils literal notranslate"><span class="pre">--use-openal</span></code> — pick your audio backend (see <a class="reference internal" href="subsystems/audio.html"><span class="std std-doc">Audio</span></a>).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">--no-bullet</span></code>, <code class="docutils literal notranslate"><span class="pre">--no-ode</span></code>, <code class="docutils literal notranslate"><span class="pre">--no-egg</span></code>, <code class="docutils literal notranslate"><span class="pre">--no-assimp</span></code>, <code class="docutils literal notranslate"><span class="pre">--no-gles2</span></code>, …</p></li>
+</ul>
+<p>CMake uses the inverse convention: per-package <code class="docutils literal notranslate"><span class="pre">HAVE_&lt;PKG&gt;</span></code> options
+(<code class="docutils literal notranslate"><span class="pre">cmake/macros/PackageConfig.cmake</span></code>) plus the top-level <code class="docutils literal notranslate"><span class="pre">BUILD_DTOOL</span></code>,
+<code class="docutils literal notranslate"><span class="pre">BUILD_PANDA</span></code>, <code class="docutils literal notranslate"><span class="pre">BUILD_DIRECT</span></code>, <code class="docutils literal notranslate"><span class="pre">BUILD_PANDATOOL</span></code>, <code class="docutils literal notranslate"><span class="pre">BUILD_CONTRIB</span></code> toggles.</p>
+</section>
+<section id="where-do-build-outputs-go">
+<h3>Where do build outputs go?<a class="headerlink" href="#where-do-build-outputs-go" title="Link to this heading"></a></h3>
+<p>makepanda writes everything into a <code class="docutils literal notranslate"><span class="pre">built/</span></code> directory at the repo root
+(override with <code class="docutils literal notranslate"><span class="pre">--outputdir</span> <span class="pre">X</span></code>): <code class="docutils literal notranslate"><span class="pre">built/bin</span></code>, <code class="docutils literal notranslate"><span class="pre">built/lib</span></code>, <code class="docutils literal notranslate"><span class="pre">built/include</span></code>,
+<code class="docutils literal notranslate"><span class="pre">built/panda3d</span></code> (the importable Python package), and <code class="docutils literal notranslate"><span class="pre">built/models</span></code>. Nothing is
+written into the source tree. CMake builds into your chosen out-of-source build
+directory and install prefix.</p>
+</section>
+</section>
+<section id="the-c-python-binding-layer">
+<h2>The C++/Python binding layer<a class="headerlink" href="#the-c-python-binding-layer" title="Link to this heading"></a></h2>
+<section id="where-is-interrogate-the-binding-generator">
+<h3>Where is <code class="docutils literal notranslate"><span class="pre">interrogate</span></code>, the binding generator?<a class="headerlink" href="#where-is-interrogate-the-binding-generator" title="Link to this heading"></a></h3>
+<p>The <strong>interrogate program itself was moved out</strong> of the main repository into the
+separate <strong><a class="reference external" href="https://github.com/panda3d/panda3d-interrogate"><code class="docutils literal notranslate"><span class="pre">panda3d-interrogate</span></code></a></strong>
+repo. What remains in this tree is the <em>runtime</em> support that the generated
+bindings link against: <strong><code class="docutils literal notranslate"><span class="pre">dtool/src/interrogatedb</span></code></strong> (e.g. <code class="docutils literal notranslate"><span class="pre">py_panda.h</span></code>,
+<code class="docutils literal notranslate"><span class="pre">interrogate_request.h</span></code>). So if you are debugging <em>how a binding behaves at
+runtime</em>, look in <code class="docutils literal notranslate"><span class="pre">interrogatedb</span></code>; if you are changing <em>how bindings are
+generated</em>, that is the other repo. The conceptual model — how interrogate
+scans headers and emits wrappers — is covered in
+[Cross-cutting concepts §5](cross-cutting <a class="reference external" href="http://concepts.md">concepts.md</a>) and the
+<a class="reference internal" href="subsystems/dtool.html"><span class="std std-doc">dtool subsystem page</span></a>.</p>
+</section>
+<section id="how-do-i-expose-a-new-c-method-to-python">
+<h3>How do I expose a new C++ method to Python?<a class="headerlink" href="#how-do-i-expose-a-new-c-method-to-python" title="Link to this heading"></a></h3>
+<p>Put the method under a <strong><code class="docutils literal notranslate"><span class="pre">PUBLISHED:</span></code></strong> access specifier in the class header
+(it behaves like <code class="docutils literal notranslate"><span class="pre">public:</span></code> to C++ but additionally tells interrogate to wrap
+it). Interrogate then generates the Python wrapper automatically at build time —
+you do not hand-write any binding glue. See <code class="docutils literal notranslate"><span class="pre">panda/src/skel/typedSkel.h</span></code> for a
+minimal example, and [Cross-cutting concepts §5](cross-cutting <a class="reference external" href="http://concepts.md">concepts.md</a>) for
+how <code class="docutils literal notranslate"><span class="pre">PUBLISHED:</span></code> flows through interrogate.</p>
+</section>
+<section id="why-are-there-both-camelcase-and-snake-case-names-e-g-setpos-and-set-pos">
+<h3>Why are there both <code class="docutils literal notranslate"><span class="pre">camelCase</span></code> and <code class="docutils literal notranslate"><span class="pre">snake_case</span></code> names (e.g. <code class="docutils literal notranslate"><span class="pre">setPos</span></code> and <code class="docutils literal notranslate"><span class="pre">set_pos</span></code>)?<a class="headerlink" href="#why-are-there-both-camelcase-and-snake-case-names-e-g-setpos-and-set-pos" title="Link to this heading"></a></h3>
+<p>Panda’s C++ API is <code class="docutils literal notranslate"><span class="pre">snake_case</span></code>. Interrogate generates <strong>both</strong> a <code class="docutils literal notranslate"><span class="pre">snake_case</span></code>
+and a legacy <code class="docutils literal notranslate"><span class="pre">camelCase</span></code> Python name for every published method, so <code class="docutils literal notranslate"><span class="pre">set_pos</span></code>
+and <code class="docutils literal notranslate"><span class="pre">setPos</span></code> resolve to the same wrapper. New code should use <code class="docutils literal notranslate"><span class="pre">snake_case</span></code>;
+the <code class="docutils literal notranslate"><span class="pre">camelCase</span></code> aliases exist for backward compatibility with old tutorials and
+code. This is an interrogate feature, not duplicated source — details in
+[Cross-cutting concepts §5](cross-cutting <a class="reference external" href="http://concepts.md">concepts.md</a>).</p>
+</section>
+</section>
+<section id="working-in-the-code">
+<h2>Working in the code<a class="headerlink" href="#working-in-the-code" title="Link to this heading"></a></h2>
+<section id="how-do-i-add-a-new-config-variable">
+<h3>How do I add a new config variable?<a class="headerlink" href="#how-do-i-add-a-new-config-variable" title="Link to this heading"></a></h3>
+<p>Declare a <code class="docutils literal notranslate"><span class="pre">ConfigVariableBool</span></code> / <code class="docutils literal notranslate"><span class="pre">Int</span></code> / <code class="docutils literal notranslate"><span class="pre">Double</span></code> / <code class="docutils literal notranslate"><span class="pre">String</span></code> / <code class="docutils literal notranslate"><span class="pre">Filename</span></code> /
+<code class="docutils literal notranslate"><span class="pre">Enum</span></code> object, conventionally in the owning module’s <code class="docutils literal notranslate"><span class="pre">config_&lt;module&gt;.cxx</span></code>
+(e.g. <code class="docutils literal notranslate"><span class="pre">panda/src/display/config_display.cxx</span></code>). The constructor takes the PRC
+name, a default, and a doc string:</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="n">ConfigVariableBool</span><span class="w"> </span><span class="n">my_feature</span>
+<span class="w">  </span><span class="p">(</span><span class="s">&quot;my-feature&quot;</span><span class="p">,</span><span class="w"> </span><span class="nb">false</span><span class="p">,</span>
+<span class="w">   </span><span class="n">PRC_DESC</span><span class="p">(</span><span class="s">&quot;Enables my experimental feature.&quot;</span><span class="p">));</span>
+</pre></div>
+</div>
+<p>The variable is then readable from C++ and overridable from any <code class="docutils literal notranslate"><span class="pre">.prc</span></code> file or
+<code class="docutils literal notranslate"><span class="pre">--override</span></code> build flag. See the <a class="reference internal" href="subsystems/dtool.html"><span class="std std-doc">dtool subsystem page</span></a> for
+the PRC system, and the <a class="reference internal" href="reference/config-prc.html"><span class="std std-doc">config-prc reference</span></a> for the
+existing variables.</p>
+</section>
+<section id="how-do-i-make-a-class-serializable-to-bam">
+<h3>How do I make a class serializable to <code class="docutils literal notranslate"><span class="pre">.bam</span></code>?<a class="headerlink" href="#how-do-i-make-a-class-serializable-to-bam" title="Link to this heading"></a></h3>
+<p>Implement the <code class="docutils literal notranslate"><span class="pre">TypedWritable</span></code> BAM protocol and register a factory:</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">register_with_read_factory()</span></code> — registers your type with <code class="docutils literal notranslate"><span class="pre">BamReader</span></code>
+(call it once, usually from the module’s <code class="docutils literal notranslate"><span class="pre">init_lib*()</span></code>).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">write_datagram(BamWriter</span> <span class="pre">*,</span> <span class="pre">Datagram</span> <span class="pre">&amp;)</span></code> — serialize your fields (chain up
+to the base class first).</p></li>
+<li><p>a static <code class="docutils literal notranslate"><span class="pre">make_from_bam(...)</span></code> factory plus <code class="docutils literal notranslate"><span class="pre">fillin(DatagramIterator</span> <span class="pre">&amp;,</span> <span class="pre">BamReader</span> <span class="pre">*)</span></code> — deserialize.</p></li>
+</ol>
+<p><code class="docutils literal notranslate"><span class="pre">panda/src/pgraph/pandaNode.cxx</span></code> is a canonical, real-world example
+(<code class="docutils literal notranslate"><span class="pre">PandaNode::register_with_read_factory</span></code>, <code class="docutils literal notranslate"><span class="pre">::write_datagram</span></code>, <code class="docutils literal notranslate"><span class="pre">::fillin</span></code>). The
+full protocol, plus BAM versioning rules, is in
+[Cross-cutting concepts §3](cross-cutting <a class="reference external" href="http://concepts.md">concepts.md</a>).</p>
+</section>
+<section id="how-does-pandas-type-system-dcast-work">
+<h3>How does Panda’s type system / <code class="docutils literal notranslate"><span class="pre">DCAST</span></code> work?<a class="headerlink" href="#how-does-pandas-type-system-dcast-work" title="Link to this heading"></a></h3>
+<p>Panda has a <strong>hand-rolled RTTI</strong> system (<code class="docutils literal notranslate"><span class="pre">TypeHandle</span></code> + <code class="docutils literal notranslate"><span class="pre">TypedObject</span></code>) instead
+of relying on C++ <code class="docutils literal notranslate"><span class="pre">dynamic_cast</span></code>, because it predates reliable cross-DLL RTTI
+and needs to interoperate with BAM and interrogate. <code class="docutils literal notranslate"><span class="pre">DCAST(Type,</span> <span class="pre">ptr)</span></code> (defined
+in <code class="docutils literal notranslate"><span class="pre">panda/src/express/dcast.h</span></code>) is the safe downcast: it checks the
+<code class="docutils literal notranslate"><span class="pre">TypeHandle</span></code> and returns <code class="docutils literal notranslate"><span class="pre">nullptr</span></code> (or asserts) on mismatch. Every engine class
+calls <code class="docutils literal notranslate"><span class="pre">register_type(...)</span></code> in an <code class="docutils literal notranslate"><span class="pre">init_type()</span></code> method. See
+[Cross-cutting concepts §1](cross-cutting <a class="reference external" href="http://concepts.md">concepts.md</a>).</p>
+</section>
+<section id="how-do-i-add-a-whole-new-subsystem">
+<h3>How do I add a whole new subsystem?<a class="headerlink" href="#how-do-i-add-a-whole-new-subsystem" title="Link to this heading"></a></h3>
+<p>Copy the <strong><code class="docutils literal notranslate"><span class="pre">panda/src/skel</span></code></strong> skeleton directory. It is a deliberately minimal,
+working module that demonstrates the full boilerplate a Panda subsystem needs:
+<code class="docutils literal notranslate"><span class="pre">config_skel.cxx</span></code> (config + init), <code class="docutils literal notranslate"><span class="pre">typedSkel</span></code> (a <code class="docutils literal notranslate"><span class="pre">TypedObject</span></code> with RTTI,
+<code class="docutils literal notranslate"><span class="pre">PUBLISHED:</span></code> methods, and <code class="docutils literal notranslate"><span class="pre">init_type</span></code>), <code class="docutils literal notranslate"><span class="pre">basicSkel</span></code>, and a <code class="docutils literal notranslate"><span class="pre">composite</span></code> source
+file. Rename it, wire it into the build (<code class="docutils literal notranslate"><span class="pre">makepanda</span></code> package list / CMake), and
+you have a correctly-registered subsystem to grow from.</p>
+</section>
+</section>
+<section id="debugging-the-engine">
+<h2>Debugging the engine<a class="headerlink" href="#debugging-the-engine" title="Link to this heading"></a></h2>
+<section id="how-do-i-turn-on-notify-debug-output-for-a-category">
+<h3>How do I turn on notify/debug output for a category?<a class="headerlink" href="#how-do-i-turn-on-notify-debug-output-for-a-category" title="Link to this heading"></a></h3>
+<p>Every subsystem has a Notify <em>category</em> (e.g. <code class="docutils literal notranslate"><span class="pre">display</span></code>, <code class="docutils literal notranslate"><span class="pre">gobj</span></code>, <code class="docutils literal notranslate"><span class="pre">loader</span></code>,
+<code class="docutils literal notranslate"><span class="pre">pgraph</span></code>). Set its severity with a PRC variable:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">notify</span><span class="o">-</span><span class="n">level</span><span class="o">-</span><span class="n">display</span> <span class="n">debug</span>
+<span class="n">notify</span><span class="o">-</span><span class="n">level</span><span class="o">-</span><span class="n">gobj</span> <span class="n">spam</span>
+</pre></div>
+</div>
+<p>Levels are <code class="docutils literal notranslate"><span class="pre">spam</span></code>, <code class="docutils literal notranslate"><span class="pre">debug</span></code>, <code class="docutils literal notranslate"><span class="pre">info</span></code>, <code class="docutils literal notranslate"><span class="pre">warning</span></code>, <code class="docutils literal notranslate"><span class="pre">error</span></code>, <code class="docutils literal notranslate"><span class="pre">fatal</span></code>. The mechanism
+lives in <code class="docutils literal notranslate"><span class="pre">dtool/src/prc/notifyCategory.*</span></code> and <code class="docutils literal notranslate"><span class="pre">notify.cxx</span></code>. There is also a
+global <code class="docutils literal notranslate"><span class="pre">notify-level</span></code> fallback. At <code class="docutils literal notranslate"><span class="pre">--optimize</span> <span class="pre">4</span></code>, <code class="docutils literal notranslate"><span class="pre">spam</span></code>/<code class="docutils literal notranslate"><span class="pre">debug</span></code> calls are
+compiled out entirely.</p>
+</section>
+<section id="what-is-pstats-and-how-do-i-add-a-timer">
+<h3>What is PStats and how do I add a timer?<a class="headerlink" href="#what-is-pstats-and-how-do-i-add-a-timer" title="Link to this heading"></a></h3>
+<p><strong>PStats</strong> is Panda’s built-in real-time performance profiler — a separate GUI
+client (<code class="docutils literal notranslate"><span class="pre">pstats</span></code>) connects over a socket to your instrumented app and graphs
+per-frame timings. Turn it on with <code class="docutils literal notranslate"><span class="pre">want-pstats</span> <span class="pre">true</span></code>. To time a region of your
+own code, add a <code class="docutils literal notranslate"><span class="pre">PStatCollector</span></code> (declared in
+<code class="docutils literal notranslate"><span class="pre">panda/src/pstatclient/pStatCollector.h</span></code>):</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="n">PStatCollector</span><span class="w"> </span><span class="n">my_collector</span><span class="p">(</span><span class="s">&quot;App:My subsystem:My phase&quot;</span><span class="p">);</span>
+<span class="n">PStatTimer</span><span class="w"> </span><span class="nf">timer</span><span class="p">(</span><span class="n">my_collector</span><span class="p">);</span><span class="w">   </span><span class="c1">// times the enclosing scope</span>
+</pre></div>
+</div>
+<p>The colon-delimited name builds the collector hierarchy shown in the GUI. See
+<a class="reference internal" href="subsystems/core-utilities.html"><span class="std std-doc">Core utilities</span></a> for the surrounding profiling
+infrastructure.</p>
+</section>
+<section id="where-do-assertions-come-from-the-c-asserts-that-surface-in-python">
+<h3>Where do assertions come from (the C++ asserts that surface in Python)?<a class="headerlink" href="#where-do-assertions-come-from-the-c-asserts-that-surface-in-python" title="Link to this heading"></a></h3>
+<p>The engine validates with the <code class="docutils literal notranslate"><span class="pre">nassertr</span></code> / <code class="docutils literal notranslate"><span class="pre">nassertv</span></code> family of macros (not raw
+<code class="docutils literal notranslate"><span class="pre">assert</span></code>). On failure they route through Notify, print a message with file and
+line, and — depending on the <code class="docutils literal notranslate"><span class="pre">assert-abort</span></code> config var (default <code class="docutils literal notranslate"><span class="pre">false</span></code>,
+declared in <code class="docutils literal notranslate"><span class="pre">dtool/src/prc/config_prc.cxx</span></code>) — either abort the process or
+continue after raising. In Python, a tripped C++ assertion typically surfaces as
+an <code class="docutils literal notranslate"><span class="pre">AssertionError</span></code>. Because these are compiled out at <code class="docutils literal notranslate"><span class="pre">--optimize</span> <span class="pre">4</span></code>, reproduce
+assertion-related bugs at a lower optimization level.</p>
+</section>
+</section>
+<section id="navigating-the-source">
+<h2>Navigating the source<a class="headerlink" href="#navigating-the-source" title="Link to this heading"></a></h2>
+<section id="where-does-x-live">
+<h3>Where does <em>X</em> live?<a class="headerlink" href="#where-does-x-live" title="Link to this heading"></a></h3>
+<p>Start with the [Source tree](source <a class="reference external" href="http://tree.md">tree.md</a>) chapter — it gives a one-line
+description of <strong>every</strong> directory under <code class="docutils literal notranslate"><span class="pre">dtool/</span></code>, <code class="docutils literal notranslate"><span class="pre">panda/src/</span></code>, <code class="docutils literal notranslate"><span class="pre">direct/src/</span></code>,
+and <code class="docutils literal notranslate"><span class="pre">pandatool/src/</span></code>. For the major clusters, jump straight to the matching
+<a class="reference internal" href="subsystems/index.html"><span class="std std-doc">subsystem deep-dive</span></a>:</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>If you’re touching…</p></th>
+<th class="head"><p>Read</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>The type system, PRC config, interrogate runtime</p></td>
+<td><p><a class="reference internal" href="subsystems/dtool.html"><span class="std std-doc">dtool</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Nodes, <code class="docutils literal notranslate"><span class="pre">NodePath</span></code>, render state, culling</p></td>
+<td><p><a class="reference internal" href="subsystems/scene-graph.html"><span class="std std-doc">Scene graph</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>Geoms, vertex data, textures, shaders</p></td>
+<td><p><a class="reference internal" href="subsystems/graphics-objects.html"><span class="std std-doc">Graphics objects</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>The GSG / OpenGL backend / windowing</p></td>
+<td><p><a class="reference internal" href="subsystems/display-and-gsg.html"><span class="std std-doc">Display &amp; GSG</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>Characters, joints, animation</p></td>
+<td><p><a class="reference internal" href="subsystems/characters-and-animation.html"><span class="std std-doc">Characters &amp; animation</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>The <code class="docutils literal notranslate"><span class="pre">.egg</span></code> library and loader</p></td>
+<td><p><a class="reference internal" href="subsystems/egg.html"><span class="std std-doc">Egg</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>Collisions, Bullet, ODE, particles-physics</p></td>
+<td><p><a class="reference internal" href="subsystems/collision-and-physics.html"><span class="std std-doc">Collision &amp; physics</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Tasks, events, the pipeline, math</p></td>
+<td><p><a class="reference internal" href="subsystems/core-utilities.html"><span class="std std-doc">Core utilities</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>Audio backends and movie decoding</p></td>
+<td><p><a class="reference internal" href="subsystems/audio.html"><span class="std std-doc">Audio</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">ShowBase</span></code>, <code class="docutils literal notranslate"><span class="pre">Actor</span></code>, intervals, FSMs (Python)</p></td>
+<td><p><a class="reference internal" href="subsystems/direct-python-framework.html"><span class="std std-doc">direct framework</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>Asset converters / palettizer / bam tools</p></td>
+<td><p><a class="reference internal" href="subsystems/pandatool.html"><span class="std std-doc">pandatool</span></a></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="how-is-the-source-tree-organized-at-the-top-level">
+<h3>How is the source tree organized at the top level?<a class="headerlink" href="#how-is-the-source-tree-organized-at-the-top-level" title="Link to this heading"></a></h3>
+<p>Four sibling trees, built in dependency order: <strong><code class="docutils literal notranslate"><span class="pre">dtool</span></code></strong> (foundation: type
+system, config, low-level utilities — no scene graph), <strong><code class="docutils literal notranslate"><span class="pre">panda</span></code></strong> (the engine
+proper, under <code class="docutils literal notranslate"><span class="pre">panda/src/</span></code>), <strong><code class="docutils literal notranslate"><span class="pre">direct</span></code></strong> (the Python-side framework layered on
+top), and <strong><code class="docutils literal notranslate"><span class="pre">pandatool</span></code></strong> (offline asset-pipeline tools). <code class="docutils literal notranslate"><span class="pre">makepanda</span></code> and
+<code class="docutils literal notranslate"><span class="pre">cmake</span></code> drive the build; <code class="docutils literal notranslate"><span class="pre">contrib</span></code>, <code class="docutils literal notranslate"><span class="pre">samples</span></code>, <code class="docutils literal notranslate"><span class="pre">models</span></code>, and <code class="docutils literal notranslate"><span class="pre">tests</span></code> round out
+the repo. Full map in the [Source tree](source <a class="reference external" href="http://tree.md">tree.md</a>) chapter.</p>
+</section>
+</section>
+</section>
 
 
            </div>
           </div>
-          <footer>
-  
-    <div class="rst-footer-buttons" role="navigation" aria-label="footer navigation">
-      
-        <a href="Appendix.html" class="btn btn-neutral float-right" title="Appendix" accesskey="n">Next <span class="fa fa-arrow-circle-right"></span></a>
-      
-      
-        <a href="other.html" class="btn btn-neutral" title="File formats, specifications and similar" accesskey="p"><span class="fa fa-arrow-circle-left"></span> Previous</a>
-      
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="reference/config-prc.html" class="btn btn-neutral float-left" title="The Config (PRC) System" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="Appendix.html" class="btn btn-neutral float-right" title="Appendix" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
-  
 
   <hr/>
 
   <div role="contentinfo">
-    <p>
-        &copy; Copyright 2016, Public Domain.
-
-    </p>
+    <p>&#169; Copyright Public Domain (Unlicense).</p>
   </div>
-  Built with <a href="http://sphinx-doc.org/">Sphinx</a> using a <a href="https://github.com/snide/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>. 
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
 
 </footer>
-
         </div>
       </div>
-
     </section>
-
   </div>
-  
-
-
-  
-
-    <script type="text/javascript">
-        var DOCUMENTATION_OPTIONS = {
-            URL_ROOT:'./',
-            VERSION:'0.0.1',
-            COLLAPSE_INDEX:false,
-            FILE_SUFFIX:'.html',
-            HAS_SOURCE:  true
-        };
-    </script>
-      <script type="text/javascript" src="_static/jquery.js"></script>
-      <script type="text/javascript" src="_static/underscore.js"></script>
-      <script type="text/javascript" src="_static/doctools.js"></script>
-
-  
-
-  
-  
-    <script type="text/javascript" src="_static/js/theme.js"></script>
-  
-
-  
-  
-  <script type="text/javascript">
+  <script>
       jQuery(function () {
-          SphinxRtdTheme.StickyNav.enable();
+          SphinxRtdTheme.Navigation.enable(true);
       });
-  </script>
-   
+  </script> 
 
 </body>
 </html>

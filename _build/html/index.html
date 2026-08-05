@@ -1,377 +1,446 @@
 
 
 <!DOCTYPE html>
-<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
-<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<html class="writer-html5" lang="en" data-content_root="./">
 <head>
-  <meta charset="utf-8">
-  
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <title>Welcome to unofficial Panda3D developer Manual! &mdash; Panda3D unofficial dev Manual 0.0.1 documentation</title>
-  
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome to the Panda3D Engine Developer Manual (Unofficial)! &mdash; Panda3D Engine Developer Manual (Unofficial) 1.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
-  
-
-  
-
-  
-  
-    
-
-  
-
-  
-  
-    <link rel="stylesheet" href="_static/css/theme.css" type="text/css" />
-  
-
-  
-
-  
-    <link rel="top" title="Panda3D unofficial dev Manual 0.0.1 documentation" href="#"/>
-        <link rel="next" title="Preface" href="preface.html"/> 
-
-  
-  <script src="_static/js/modernizr.min.js"></script>
-
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=f2a433a1"></script>
+      <script src="_static/doctools.js?v=9bcbadda"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Preface" href="preface.html" /> 
 </head>
 
-<body class="wy-body-for-nav" role="document">
-
+<body class="wy-body-for-nav"> 
   <div class="wy-grid-for-nav">
-
-    
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search">
-          
+        <div class="wy-side-nav-search" >
 
           
-            <a href="#" class="icon icon-home"> Panda3D unofficial dev Manual
           
-
-          
+          <a href="#" class="icon icon-home">
+            Panda3D Engine Developer Manual (Unofficial)
           </a>
-
-          
-            
-            
-              <div class="version">
-                0.0.1
-              </div>
-            
-          
-
-          
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" />
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
     <input type="hidden" name="check_keywords" value="yes" />
     <input type="hidden" name="area" value="default" />
   </form>
 </div>
-
-          
-        </div>
-
-        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
-          
-            
-            
-                <p class="caption"><span class="caption-text">Table of Contents</span></p>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Getting oriented</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="preface.html">Preface</a></li>
-<li class="toctree-l1"><a class="reference internal" href="source tree.html">Source tree</a></li>
-<li class="toctree-l1"><a class="reference internal" href="other.html">File formats, specifications and similar</a></li>
-<li class="toctree-l1"><a class="reference internal" href="misc and FAQ.html">Miscellaneous and F.A.Q.</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html">Source tree</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#panda-src-directories">panda/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#dtool-src-directories">dtool/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#direct-src-directories">direct/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#pandatool-src-directories">pandatool/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cross-cutting-concepts.html">Cross-cutting concepts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="project-and-ecosystem.html">Project health, ecosystem &amp; deployment</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Engine subsystems</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/index.html">Engine subsystems</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/dtool.html">dtool / interrogate / config</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/scene-graph.html">Scene graph (pgraph)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/graphics-objects.html">Graphics objects (gobj)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/display-and-gsg.html">Display &amp; GSG backends</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/characters-and-animation.html">Characters &amp; animation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/egg.html">Egg library &amp; loader</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/collision-and-physics.html">Collision &amp; physics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/core-utilities.html">Core utilities, events &amp; pipeline</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/text-gui-grutil.html">Text, GUI, grutil &amp; particles</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/devices-and-networking.html">Devices, data graph &amp; networking</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/audio.html">Audio</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/direct-python-framework.html">direct (Python show framework)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/pandatool.html">pandatool (asset pipeline tools)</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference &amp; FAQ</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="reference/index.html">File formats &amp; reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/graphics-engine.html">The GraphicsEngine</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/ppython.html">ppython</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/audio-api.html">Panda Audio Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/coding-style.html">Coding Style</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/collision-flags.html">Collision Flags</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/egg-palettize.html">egg-palettize</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/egg-syntax.html">The Egg File Format</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/render-order.html">How to Control Render Order</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/multipart-actors.html">How to Make a Multipart Actor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/multigen-flags.html">MultiGen Model Flags</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/maya-multitexturing.html">Multi-Texturing in Maya</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/config-prc.html">The Config (PRC) System</a></li>
+<li class="toctree-l1"><a class="reference internal" href="misc-and-faq.html">Miscellaneous &amp; developer FAQ</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Appendix.html">Appendix</a></li>
 </ul>
 
-            
-          
         </div>
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
-
-      
-      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
-        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-        <a href="#">Panda3D unofficial dev Manual</a>
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="#">Panda3D Engine Developer Manual (Unofficial)</a>
       </nav>
 
-
-      
       <div class="wy-nav-content">
         <div class="rst-content">
-          
-
- 
-
-
-
-<div role="navigation" aria-label="breadcrumbs navigation">
+          <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
-    <li><a href="#">Docs</a> &raquo;</li>
-      
-    <li>Welcome to unofficial Panda3D developer Manual!</li>
+      <li><a href="#" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Welcome to the Panda3D Engine Developer Manual (Unofficial)!</li>
       <li class="wy-breadcrumbs-aside">
-        
-          
-            <a href="_sources/index.txt" rel="nofollow"> View page source</a>
-          
-        
+            <a href="_sources/index.rst.txt" rel="nofollow"> View page source</a>
       </li>
   </ul>
   <hr/>
 </div>
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
            <div itemprop="articleBody">
-            
-  <div class="section" id="welcome-to-unofficial-panda3d-developer-manual">
-<h1>Welcome to unofficial Panda3D developer Manual!<a class="headerlink" href="#welcome-to-unofficial-panda3d-developer-manual" title="Permalink to this headline">¶</a></h1>
-<p>Contents:</p>
+             
+  <section id="welcome-to-the-panda3d-engine-developer-manual-unofficial">
+<h1>Welcome to the Panda3D Engine Developer Manual (Unofficial)!<a class="headerlink" href="#welcome-to-the-panda3d-engine-developer-manual-unofficial" title="Link to this heading"></a></h1>
+<p>A developer-oriented manual for understanding and modifying the Panda3D engine
+internals. See the <a class="reference internal" href="preface.html"><span class="doc">Preface</span></a> for how it is organized.</p>
 <div class="toctree-wrapper compound" id="mastertoc">
-<p class="caption"><span class="caption-text">Table of Contents</span><a class="headerlink" href="#mastertoc" title="Permalink to this toctree">¶</a></p>
+<p class="caption" role="heading"><span class="caption-text">Getting oriented</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="preface.html">Preface</a></li>
-<li class="toctree-l1"><a class="reference internal" href="source tree.html">Source tree</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="source tree.html#contrib">contrib</a></li>
-<li class="toctree-l2"><a class="reference internal" href="source tree.html#direct">direct</a></li>
-<li class="toctree-l2"><a class="reference internal" href="source tree.html#dmodels">dmodels</a></li>
-<li class="toctree-l2"><a class="reference internal" href="source tree.html#dtool">dtool</a></li>
-<li class="toctree-l2"><a class="reference internal" href="source tree.html#makepanda">makepanda</a></li>
-<li class="toctree-l2"><a class="reference internal" href="source tree.html#models">models</a></li>
-<li class="toctree-l2"><a class="reference internal" href="source tree.html#panda">panda</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#android">android</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#androiddisplay">androiddisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#audio">audio</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#audiotraits">audiotraits</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#awesomium">awesomium</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#bullet">bullet</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#cftalk">cftalk</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#chan">chan</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#char">char</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#cocoadisplay">cocoadisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#collada">collada</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#collide">collide</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#configfiles">configfiles</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#cull">cull</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#device">device</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#dgraph">dgraph</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#display">display</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#distort">distort</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#doc">doc</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#downloader">downloader</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#downloadertools">downloadertools</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#dxgsg9">dxgsg9</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#dxml">dxml</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#egg">egg</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#egg2pg">egg2pg</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#egldisplay">egldisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#event">event</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#express">express</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#ffmpeg">ffmpeg</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#framework">framework</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#gles2gsg">gles2gsg</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#glesgsg">glesgsg</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#glgsg">glgsg</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#glstuff">glstuff</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#glxdisplay">glxdisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#gobj">gobj</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#grutil">grutil</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#gsgbase">gsgbase</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#iphone">iphone</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#iphonedisplay">iphonedisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#linmath">linmath</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#mathutil">mathutil</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#movies">movies</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#nativenet">nativenet</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#net">net</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#ode">ode</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#osxdisplay">osxdisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#pandabase">pandabase</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#parametrics">parametrics</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#particlesystem">particlesystem</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#pgraph">pgraph</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#pgraphnodes">pgraphnodes</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#pgui">pgui</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#physics">physics</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#physx">physx</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#pipeline">pipeline</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#pnmimage">pnmimage</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#pnmimagetypes">pnmimagetypes</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#pnmtext">pnmtext</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#pstatclient">pstatclient</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#putil">putil</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#recorder">recorder</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#rocket">rocket</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#skel">skel</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#speedtree">speedtree</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#testbed">testbed</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#text">text</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#tform">tform</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#tinydisplay">tinydisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#vision">vision</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#vrpn">vrpn</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#wgldisplay">wgldisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#windisplay">windisplay</a></li>
-<li class="toctree-l3"><a class="reference internal" href="source tree.html#x11display">x11display</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html">Source tree</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#contrib">contrib</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#direct">direct</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#dmodels">dmodels</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#dtool">dtool</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#makepanda">makepanda</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#models">models</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#panda">panda</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#pandatool">pandatool</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#samples">samples</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="source tree.html#pandatool">pandatool</a></li>
-<li class="toctree-l2"><a class="reference internal" href="source tree.html#samples">samples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#panda-src-directories">panda/src directories</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#scene-graph-rendering-core">Scene graph &amp; rendering core</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#graphics-objects-rendering-backends">Graphics objects &amp; rendering backends</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#geometry-models-images">Geometry, models &amp; images</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#characters-animation">Characters &amp; animation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#collision-physics">Collision &amp; physics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#core-utilities-serialization-threading">Core utilities, serialization &amp; threading</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#data-graph-input-devices-networking">Data graph, input devices &amp; networking</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#text-gui-rendering-utilities">Text, GUI &amp; rendering utilities</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#media-decoding">Media decoding</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#audio">Audio</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#frameworks-instrumentation">Frameworks &amp; instrumentation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source-tree.html#support-scaffolding-misc">Support, scaffolding &amp; misc</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="other.html">File formats, specifications and similar</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="other.html#the-graphicsengine">The GraphicsEngine</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="other.html#graphicspipe">GraphicsPipe</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#graphicswindow-and-graphicsbuffer">GraphicsWindow and GraphicsBuffer</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#graphicsstateguardian">GraphicsStateGuardian</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#renderinga-frame">Renderinga frame</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#using-a-graphicsengine-to-create-windows-and-buffers">Using a GraphicsEngine to create windows and buffers</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#sharinggraphics-contexts">Sharinggraphics contexts</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#closingwindows">Closingwindows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#dtool-src-directories">dtool/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#direct-src-directories">direct/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#pandatool-src-directories">pandatool/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cross-cutting-concepts.html">Cross-cutting concepts</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="cross-cutting-concepts.html#typehandle-rtti-pandas-hand-rolled-type-system">1. TypeHandle / RTTI — Panda’s hand-rolled type system</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cross-cutting-concepts.html#reference-counting-pointerto-intrusive-memory-management">2. Reference counting &amp; PointerTo<T> — intrusive memory management</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cross-cutting-concepts.html#datagram-bamreader-bamwriter-bam-serialization-versioning">3. Datagram / BamReader / BamWriter — <code class="docutils literal notranslate"><span class="pre">.bam</span></code> serialization &amp; versioning</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cross-cutting-concepts.html#pipelinecycler-copy-on-write-the-threaded-render-pipeline">4. PipelineCycler / Copy-on-Write — the threaded render pipeline</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cross-cutting-concepts.html#interrogate-automatic-python-binding-generation">5. Interrogate — automatic Python binding generation</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="other.html#ppython">ppython</a></li>
-<li class="toctree-l2"><a class="reference internal" href="other.html#panda-audio-documenation">Panda Audio Documenation</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="other.html#audiomanagerand-audiosound">AudioManagerand AudioSound</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#exampleusage">ExampleUsage</a></li>
+<li class="toctree-l1"><a class="reference internal" href="project-and-ecosystem.html">Project health, ecosystem &amp; deployment</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="project-and-ecosystem.html#bus-factor-one-part-time-maintainer-carries-the-project">Bus factor: one part-time maintainer carries the project</a></li>
+<li class="toctree-l2"><a class="reference internal" href="project-and-ecosystem.html#institutional-withdrawal-disney-cmu-community">Institutional withdrawal (Disney → CMU → community)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="project-and-ecosystem.html#recurring-is-panda3d-dead-perception">Recurring “Is Panda3D dead?” perception</a></li>
+<li class="toctree-l2"><a class="reference internal" href="project-and-ecosystem.html#misleading-active-developers-cmu-and-disney-in-the-manual">Misleading “Active developers: CMU and Disney” in the manual</a></li>
+<li class="toctree-l2"><a class="reference internal" href="project-and-ecosystem.html#small-community-vs-mainstream-engines-users-weigh-switching-to-godot">Small community vs. mainstream engines; users weigh switching to Godot</a></li>
+<li class="toctree-l2"><a class="reference internal" href="project-and-ecosystem.html#maintainers-own-tech-debt-admissions-old-and-crufty-needs-a-rewrite">Maintainers’ own tech-debt admissions: “old and crufty,” “needs a rewrite”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="project-and-ecosystem.html#no-first-party-visual-level-scene-shader-editor">No first-party visual / level / scene / shader editor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="project-and-ecosystem.html#pr-review-bottleneck">PR-review bottleneck</a></li>
+<li class="toctree-l2"><a class="reference internal" href="project-and-ecosystem.html#documentation-learning-curve">Documentation &amp; learning curve</a></li>
+<li class="toctree-l2"><a class="reference internal" href="project-and-ecosystem.html#build-installation">Build &amp; installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="project-and-ecosystem.html#deployment-packaging">Deployment &amp; packaging</a></li>
+<li class="toctree-l2"><a class="reference internal" href="project-and-ecosystem.html#severity-status-summary">Severity &amp; status summary</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="other.html#codingstyle">Codingstyle</a></li>
-<li class="toctree-l2"><a class="reference internal" href="other.html#collisionflags">COLLISIONFLAGS</a></li>
-<li class="toctree-l2"><a class="reference internal" href="other.html#eggpalettize">eggpalettize</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="other.html#howto-use-egg-palettize">HOWTO USE EGG_PALETTIZE</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#groupingegg-files">GROUPINGEGG FILES</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#controllingtexture-parameters">CONTROLLINGTEXTURE PARAMETERS</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#runningegg-palettize">RUNNINGEGG-PALETTIZE</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#whenthings-go-wrong">WHENTHINGS GO WRONG</a></li>
-</ul>
-</li>
-<li class="toctree-l2"><a class="reference internal" href="other.html#thephilosophy-of-egg-files">THEPHILOSOPHY OF EGG FILES</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="other.html#generalegg-syntax">GENERALEGG SYNTAX</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#localinformation-entries">LOCALINFORMATION ENTRIES</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#globalinformation-entries">GLOBALINFORMATION ENTRIES</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#geometryentries">GEOMETRYENTRIES</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#parametricdescription-entries">PARAMETRICDESCRIPTION ENTRIES</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#morphdescription-entries">MORPHDESCRIPTION ENTRIES</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#groupingentries">GROUPINGENTRIES</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#groupbinary-attributes">GROUPBINARY ATTRIBUTES</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#groupscalars">GROUPSCALARS</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#othergroup-attributes">OTHERGROUP ATTRIBUTES</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#collide-name-type-flags"><Collide>name { type [flags] }</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#objecttype-type"><ObjectType>{type}</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#miscellaneous">MISCELLANEOUS</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#animationstructure">ANIMATIONSTRUCTURE</a></li>
-</ul>
-</li>
-<li class="toctree-l2"><a class="reference internal" href="other.html#howto-control-render-order">HOWTO CONTROL RENDER ORDER</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="other.html#cullbins">CULLBINS</a></li>
-</ul>
-</li>
-<li class="toctree-l2"><a class="reference internal" href="other.html#howto-make-multipart-actor">Howto make multipart actor</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="other.html#multipartactors-vs-half-body-animation">MULTIPARTACTORS vs. HALF-BODY ANIMATION</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#broadoverview">BROADOVERVIEW</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#moredetails">MOREDETAILS</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#nuts-and-bolts">NUTS AND BOLTS</a></li>
-</ul>
-</li>
-<li class="toctree-l2"><a class="reference internal" href="other.html#multigenmodel-flags">MULTIGENMODEL FLAGS</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="other.html#handles">HANDLES</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#behaviors">BEHAVIORS</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#properties">PROPERTIES</a></li>
-</ul>
-</li>
-<li class="toctree-l2"><a class="reference internal" href="other.html#multi-texturing-in-maya">Multi-Texturing in Maya</a></li>
-<li class="toctree-l2"><a class="reference internal" href="other.html#config">Config</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="other.html#using-the-prc-files">Using the prc files</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#defining-config-variables">Defining config variables</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#directly-assigning-config-variables">Directly assigning config variables</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#querying-config-variables">Querying config variables</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#re-reading-prc-files">Re-reading prc files</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#runtime-prc-file-management">Runtime prc file management</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#compile-time-options-for-finding-prc-files">Compile-time options for finding prc files</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#executable-prc-files">Executable prc files</a></li>
-<li class="toctree-l3"><a class="reference internal" href="other.html#signed-prc-files">Signed prc files</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="misc and FAQ.html">Miscellaneous and F.A.Q.</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Appendix.html">Appendix</a></li>
 </ul>
 </div>
+<div class="toctree-wrapper compound" id="subsystemstoc">
+<p class="caption" role="heading"><span class="caption-text">Engine subsystems</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/index.html">Engine subsystems</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/index.html#the-subsystems">The subsystems</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/dtool.html">dtool / interrogate / config</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/dtool.html#dtoolbase">dtoolbase</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/dtool.html#dtoolutil">dtoolutil</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/dtool.html#prc">prc</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/dtool.html#interrogatedb">interrogatedb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/dtool.html#parser-inc">parser-inc</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/dtool.html#prckeys">prckeys</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/dtool.html#dconfig">dconfig</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/dtool.html#where-to-start-this-cluster">Where to start (this cluster)</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/scene-graph.html">Scene graph (pgraph)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/scene-graph.html#pgraph">pgraph</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/scene-graph.html#pgraphnodes">pgraphnodes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/scene-graph.html#cull">cull</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/scene-graph.html#known-shortcomings-footguns">Known shortcomings &amp; footguns</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/graphics-objects.html">Graphics objects (gobj)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/graphics-objects.html#gobj">gobj</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/graphics-objects.html#gsgbase">gsgbase</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/graphics-objects.html#where-to-start-this-cluster">Where to start (this cluster)</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/display-and-gsg.html">Display &amp; GSG backends</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/display-and-gsg.html#display">display</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/display-and-gsg.html#gsgbase">gsgbase</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/display-and-gsg.html#glstuff">glstuff</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/display-and-gsg.html#glgsg">glgsg</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/display-and-gsg.html#cocoadisplay">cocoadisplay</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/display-and-gsg.html#x11display">x11display</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/display-and-gsg.html#windisplay">windisplay</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/display-and-gsg.html#egldisplay">egldisplay</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/display-and-gsg.html#tinydisplay">tinydisplay</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/display-and-gsg.html#known-shortcomings-footguns">Known shortcomings &amp; footguns</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/characters-and-animation.html">Characters &amp; animation</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/characters-and-animation.html#char">char</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/characters-and-animation.html#chan">chan</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/characters-and-animation.html#parametrics">parametrics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/characters-and-animation.html#known-shortcomings-footguns">Known shortcomings &amp; footguns</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/egg.html">Egg library &amp; loader</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/egg.html#egg">egg</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/egg.html#egg2pg">egg2pg</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/egg.html#pnmimage">pnmimage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/egg.html#pnmimagetypes">pnmimagetypes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/egg.html#where-to-start-this-cluster">Where to start (this cluster)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/egg.html#known-shortcomings-footguns">Known shortcomings &amp; footguns</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/collision-and-physics.html">Collision &amp; physics</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/collision-and-physics.html#collide">collide</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/collision-and-physics.html#physics">physics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/collision-and-physics.html#bullet">bullet</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/collision-and-physics.html#ode">ode</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/collision-and-physics.html#known-shortcomings-footguns">Known shortcomings &amp; footguns</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/core-utilities.html">Core utilities, events &amp; pipeline</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/core-utilities.html#putil">putil</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/core-utilities.html#event">event</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/core-utilities.html#pipeline">pipeline</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/core-utilities.html#express">express</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/core-utilities.html#linmath">linmath</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/core-utilities.html#mathutil">mathutil</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/core-utilities.html#where-to-start-this-cluster">Where to start (this cluster)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/core-utilities.html#known-shortcomings-footguns">Known shortcomings &amp; footguns</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/text-gui-grutil.html">Text, GUI, grutil &amp; particles</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/text-gui-grutil.html#text">text</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/text-gui-grutil.html#pnmtext">pnmtext</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/text-gui-grutil.html#pgui">pgui</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/text-gui-grutil.html#grutil">grutil</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/text-gui-grutil.html#particlesystem">particlesystem</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/text-gui-grutil.html#distort">distort</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/text-gui-grutil.html#where-to-start-this-cluster">Where to start (this cluster)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/text-gui-grutil.html#known-shortcomings-footguns">Known shortcomings &amp; footguns</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/devices-and-networking.html">Devices, data graph &amp; networking</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/devices-and-networking.html#device">device</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/devices-and-networking.html#dgraph">dgraph</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/devices-and-networking.html#tform">tform</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/devices-and-networking.html#net">net</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/devices-and-networking.html#nativenet">nativenet</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/devices-and-networking.html#downloader">downloader</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/devices-and-networking.html#vrpn">vrpn</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/devices-and-networking.html#known-shortcomings-footguns">Known shortcomings &amp; footguns</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/audio.html">Audio</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/audio.html#id1">audio</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/audio.html#audiotraits">audiotraits</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/audio.html#movies">movies</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/audio.html#where-to-start-this-cluster">Where to start (this cluster)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/audio.html#known-shortcomings-footguns">Known shortcomings &amp; footguns</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/direct-python-framework.html">direct (Python show framework)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/direct-python-framework.html#showbase">showbase</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/direct-python-framework.html#actor">actor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/direct-python-framework.html#interval">interval</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/direct-python-framework.html#task">task</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/direct-python-framework.html#fsm">fsm</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/direct-python-framework.html#gui">gui</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/direct-python-framework.html#distributed">distributed</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/direct-python-framework.html#stdpy">stdpy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/direct-python-framework.html#directnotify">directnotify</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/direct-python-framework.html#controls">controls</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/direct-python-framework.html#known-shortcomings-footguns">Known shortcomings &amp; footguns</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/pandatool.html">pandatool (asset pipeline tools)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/pandatool.html#egg-palettize">egg-palettize</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/pandatool.html#palettizer">palettizer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/pandatool.html#converter">converter</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/pandatool.html#ptloader">ptloader</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/pandatool.html#bam">bam</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/pandatool.html#eggbase">eggbase</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/pandatool.html#flt">flt</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/pandatool.html#lwo">lwo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/pandatool.html#xfile">xfile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/pandatool.html#fltegg-lwoegg-xfileegg-formategg-converters">fltegg / lwoegg / xfileegg (format→egg converters)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/pandatool.html#assimp">assimp</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/pandatool.html#pstatserver">pstatserver</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/pandatool.html#gtk-stats">gtk-stats</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subsystems/pandatool.html#known-shortcomings-footguns">Known shortcomings &amp; footguns</a></li>
+</ul>
+</li>
+</ul>
 </div>
+<div class="toctree-wrapper compound" id="referencetoc">
+<p class="caption" role="heading"><span class="caption-text">Reference &amp; FAQ</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="reference/index.html">File formats &amp; reference</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reference/index.html#contents">Contents</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="reference/graphics-engine.html">The GraphicsEngine</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reference/graphics-engine.html#graphicspipe">GraphicsPipe</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/graphics-engine.html#graphicswindow-and-graphicsbuffer">GraphicsWindow and GraphicsBuffer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/graphics-engine.html#graphicsstateguardian">GraphicsStateGuardian</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/graphics-engine.html#rendering-a-frame">Rendering a frame</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/graphics-engine.html#using-a-graphicsengine-to-create-windows-and-buffers">Using a GraphicsEngine to create windows and buffers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/graphics-engine.html#sharing-graphics-contexts">Sharing graphics contexts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/graphics-engine.html#closing-windows">Closing windows</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/graphics-engine.html#more-about-graphicsengine">More about GraphicsEngine</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="reference/ppython.html">ppython</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/audio-api.html">Panda Audio Documentation</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reference/audio-api.html#audiomanager-and-audiosound">AudioManager and AudioSound</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/audio-api.html#example-usage">Example usage</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="reference/coding-style.html">Coding Style</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reference/coding-style.html#spacing">Spacing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/coding-style.html#curly-braces">Curly braces</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/coding-style.html#naming">Naming</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/coding-style.html#language-constructs">Language constructs</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="reference/collision-flags.html">Collision Flags</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reference/collision-flags.html#notes">Notes</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="reference/egg-palettize.html">egg-palettize</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reference/egg-palettize.html#how-to-use-egg-palettize">How to use egg-palettize</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/egg-palettize.html#grouping-egg-files">Grouping egg files</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/egg-palettize.html#controlling-texture-parameters">Controlling texture parameters</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/egg-palettize.html#running-egg-palettize">Running egg-palettize</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/egg-palettize.html#when-things-go-wrong">When things go wrong</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="reference/egg-syntax.html">The Egg File Format</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reference/egg-syntax.html#the-philosophy-of-egg-files-vs-bam-files">The philosophy of egg files (vs. bam files)</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="reference/render-order.html">How to Control Render Order</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reference/render-order.html#cull-bins">Cull bins</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="reference/multipart-actors.html">How to Make a Multipart Actor</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reference/multipart-actors.html#multipart-actors-vs-half-body-animation">Multipart Actors vs. Half-Body Animation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/multipart-actors.html#broad-overview">Broad Overview</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/multipart-actors.html#more-details">More Details</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/multipart-actors.html#nuts-and-bolts">Nuts and Bolts</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="reference/multigen-flags.html">MultiGen Model Flags</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reference/multigen-flags.html#quick-reference">Quick reference</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/multigen-flags.html#details">Details</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/multigen-flags.html#notes">Notes</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="reference/maya-multitexturing.html">Multi-Texturing in Maya</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/config-prc.html">The Config (PRC) System</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reference/config-prc.html#using-the-prc-files">Using the prc files</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/config-prc.html#defining-config-variables">Defining config variables</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/config-prc.html#directly-assigning-config-variables">Directly assigning config variables</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/config-prc.html#querying-config-variables">Querying config variables</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/config-prc.html#re-reading-prc-files">Re-reading prc files</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/config-prc.html#runtime-prc-file-management">Runtime prc file management</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/config-prc.html#compile-time-options-for-finding-prc-files">Compile-time options for finding prc files</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/config-prc.html#executable-prc-files">Executable prc files</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/config-prc.html#signed-prc-files">Signed prc files</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="misc-and-faq.html">Miscellaneous &amp; developer FAQ</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="misc-and-faq.html#building-setup">Building &amp; setup</a></li>
+<li class="toctree-l2"><a class="reference internal" href="misc-and-faq.html#the-c-python-binding-layer">The C++/Python binding layer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="misc-and-faq.html#working-in-the-code">Working in the code</a></li>
+<li class="toctree-l2"><a class="reference internal" href="misc-and-faq.html#debugging-the-engine">Debugging the engine</a></li>
+<li class="toctree-l2"><a class="reference internal" href="misc-and-faq.html#navigating-the-source">Navigating the source</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="Appendix.html">Appendix</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="Appendix.html#glossary">Glossary</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Appendix.html#key-configuration-variables">Key configuration variables</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Appendix.html#external-resources">External resources</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Appendix.html#maintainer-notes">Maintainer notes</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</section>
 
 
            </div>
           </div>
-          <footer>
-  
-    <div class="rst-footer-buttons" role="navigation" aria-label="footer navigation">
-      
-        <a href="preface.html" class="btn btn-neutral float-right" title="Preface" accesskey="n">Next <span class="fa fa-arrow-circle-right"></span></a>
-      
-      
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="preface.html" class="btn btn-neutral float-right" title="Preface" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
-  
 
   <hr/>
 
   <div role="contentinfo">
-    <p>
-        &copy; Copyright 2016, Public Domain.
-
-    </p>
+    <p>&#169; Copyright Public Domain (Unlicense).</p>
   </div>
-  Built with <a href="http://sphinx-doc.org/">Sphinx</a> using a <a href="https://github.com/snide/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>. 
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
 
 </footer>
-
         </div>
       </div>
-
     </section>
-
   </div>
-  
-
-
-  
-
-    <script type="text/javascript">
-        var DOCUMENTATION_OPTIONS = {
-            URL_ROOT:'./',
-            VERSION:'0.0.1',
-            COLLAPSE_INDEX:false,
-            FILE_SUFFIX:'.html',
-            HAS_SOURCE:  true
-        };
-    </script>
-      <script type="text/javascript" src="_static/jquery.js"></script>
-      <script type="text/javascript" src="_static/underscore.js"></script>
-      <script type="text/javascript" src="_static/doctools.js"></script>
-
-  
-
-  
-  
-    <script type="text/javascript" src="_static/js/theme.js"></script>
-  
-
-  
-  
-  <script type="text/javascript">
+  <script>
       jQuery(function () {
-          SphinxRtdTheme.StickyNav.enable();
+          SphinxRtdTheme.Navigation.enable(true);
       });
-  </script>
-   
+  </script> 
 
 </body>
 </html>

@@ -1,205 +1,522 @@
 
 
 <!DOCTYPE html>
-<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
-<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<html class="writer-html5" lang="en" data-content_root="./">
 <head>
-  <meta charset="utf-8">
-  
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <title>Appendix &mdash; Panda3D unofficial dev Manual 0.0.1 documentation</title>
-  
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Appendix &mdash; Panda3D Engine Developer Manual (Unofficial) 1.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
-  
-
-  
-
-  
-  
-    
-
-  
-
-  
-  
-    <link rel="stylesheet" href="_static/css/theme.css" type="text/css" />
-  
-
-  
-
-  
-    <link rel="top" title="Panda3D unofficial dev Manual 0.0.1 documentation" href="index.html"/>
-        <link rel="prev" title="Miscellaneous and F.A.Q." href="misc and FAQ.html"/> 
-
-  
-  <script src="_static/js/modernizr.min.js"></script>
-
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=f2a433a1"></script>
+      <script src="_static/doctools.js?v=9bcbadda"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="prev" title="Miscellaneous &amp; developer FAQ" href="misc-and-faq.html" /> 
 </head>
 
-<body class="wy-body-for-nav" role="document">
-
+<body class="wy-body-for-nav"> 
   <div class="wy-grid-for-nav">
-
-    
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search">
-          
+        <div class="wy-side-nav-search" >
 
           
-            <a href="index.html" class="icon icon-home"> Panda3D unofficial dev Manual
           
-
-          
+          <a href="index.html" class="icon icon-home">
+            Panda3D Engine Developer Manual (Unofficial)
           </a>
-
-          
-            
-            
-              <div class="version">
-                0.0.1
-              </div>
-            
-          
-
-          
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" />
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
     <input type="hidden" name="check_keywords" value="yes" />
     <input type="hidden" name="area" value="default" />
   </form>
 </div>
-
-          
-        </div>
-
-        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
-          
-            
-            
-                <p class="caption"><span class="caption-text">Table of Contents</span></p>
-<ul class="current">
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Getting oriented</span></p>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="preface.html">Preface</a></li>
-<li class="toctree-l1"><a class="reference internal" href="source tree.html">Source tree</a></li>
-<li class="toctree-l1"><a class="reference internal" href="other.html">File formats, specifications and similar</a></li>
-<li class="toctree-l1"><a class="reference internal" href="misc and FAQ.html">Miscellaneous and F.A.Q.</a></li>
-<li class="toctree-l1 current"><a class="current reference internal" href="#">Appendix</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html">Source tree</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#panda-src-directories">panda/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#dtool-src-directories">dtool/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#direct-src-directories">direct/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#pandatool-src-directories">pandatool/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cross-cutting-concepts.html">Cross-cutting concepts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="project-and-ecosystem.html">Project health, ecosystem &amp; deployment</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Engine subsystems</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/index.html">Engine subsystems</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/dtool.html">dtool / interrogate / config</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/scene-graph.html">Scene graph (pgraph)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/graphics-objects.html">Graphics objects (gobj)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/display-and-gsg.html">Display &amp; GSG backends</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/characters-and-animation.html">Characters &amp; animation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/egg.html">Egg library &amp; loader</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/collision-and-physics.html">Collision &amp; physics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/core-utilities.html">Core utilities, events &amp; pipeline</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/text-gui-grutil.html">Text, GUI, grutil &amp; particles</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/devices-and-networking.html">Devices, data graph &amp; networking</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/audio.html">Audio</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/direct-python-framework.html">direct (Python show framework)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/pandatool.html">pandatool (asset pipeline tools)</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference &amp; FAQ</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="reference/index.html">File formats &amp; reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/graphics-engine.html">The GraphicsEngine</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/ppython.html">ppython</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/audio-api.html">Panda Audio Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/coding-style.html">Coding Style</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/collision-flags.html">Collision Flags</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/egg-palettize.html">egg-palettize</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/egg-syntax.html">The Egg File Format</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/render-order.html">How to Control Render Order</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/multipart-actors.html">How to Make a Multipart Actor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/multigen-flags.html">MultiGen Model Flags</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/maya-multitexturing.html">Multi-Texturing in Maya</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/config-prc.html">The Config (PRC) System</a></li>
+<li class="toctree-l1"><a class="reference internal" href="misc-and-faq.html">Miscellaneous &amp; developer FAQ</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Appendix</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#glossary">Glossary</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#key-configuration-variables">Key configuration variables</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#external-resources">External resources</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#maintainer-notes">Maintainer notes</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#the-decade-update">2026 - the decade update</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#extracted-from-now-deleted-old-odt">2014 - extracted from now deleted old/….odt</a></li>
+</ul>
+</li>
+</ul>
+</li>
 </ul>
 
-            
-          
         </div>
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
-
-      
-      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
-        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-        <a href="index.html">Panda3D unofficial dev Manual</a>
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Panda3D Engine Developer Manual (Unofficial)</a>
       </nav>
 
-
-      
       <div class="wy-nav-content">
         <div class="rst-content">
-          
-
- 
-
-
-
-<div role="navigation" aria-label="breadcrumbs navigation">
+          <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
-    <li><a href="index.html">Docs</a> &raquo;</li>
-      
-    <li>Appendix</li>
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Appendix</li>
       <li class="wy-breadcrumbs-aside">
-        
-          
-            <a href="_sources/Appendix.txt" rel="nofollow"> View page source</a>
-          
-        
+            <a href="_sources/Appendix.md.txt" rel="nofollow"> View page source</a>
       </li>
   </ul>
   <hr/>
 </div>
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
            <div itemprop="articleBody">
-            
-  <div class="section" id="appendix">
-<span id="appendix"></span><h1>Appendix<a class="headerlink" href="#appendix" title="Permalink to this headline">¶</a></h1>
-<p>lorem ipsum</p>
+             
+  <section id="appendix">
+<h1>Appendix<a class="headerlink" href="#appendix" title="Link to this heading"></a></h1>
+<p>Reference material for the rest of the manual: a glossary of the internal terms
+every Panda3D engine developer must know, a table of the most useful PRC config
+variables for development and debugging, and a curated set of external
+resources. Definitions are deliberately short and link to the page that covers
+each concept in depth.</p>
+<section id="glossary">
+<h2>Glossary<a class="headerlink" href="#glossary" title="Link to this heading"></a></h2>
+<dl class="simple myst">
+<dt><strong>GSG (GraphicsStateGuardian)</strong></dt><dd><p>The abstraction over a single rendering API context (OpenGL, GLES, etc.).
+The GSG translates Panda’s <code class="docutils literal notranslate"><span class="pre">RenderState</span></code>/<code class="docutils literal notranslate"><span class="pre">Geom</span></code> into actual API calls and
+owns all per-context resources. See
+<a class="reference internal" href="subsystems/display-and-gsg.html"><span class="std std-doc">Display &amp; GSG</span></a>.</p>
+</dd>
+<dt><strong>BAM / <code class="docutils literal notranslate"><span class="pre">.bam</span></code></strong></dt><dd><p>Panda’s native <strong>B</strong>inary <strong>A</strong>rchive format — a serialized graph of
+<code class="docutils literal notranslate"><span class="pre">TypedWritable</span></code> objects (models, textures, whole scene graphs) written by
+<code class="docutils literal notranslate"><span class="pre">BamWriter</span></code> and read by <code class="docutils literal notranslate"><span class="pre">BamReader</span></code>. The on-disk format is versioned
+(major.minor; constants in <code class="docutils literal notranslate"><span class="pre">panda/src/putil/bam.h</span></code>). See
+<a class="reference internal" href="cross-cutting-concepts.html"><span class="std std-doc">Cross-cutting concepts §3</span></a>.</p>
+</dd>
+<dt><strong>PandaNode</strong></dt><dd><p>The base class of every node in the scene graph. It holds children,
+a transform, a <code class="docutils literal notranslate"><span class="pre">RenderState</span></code>, and bounds, but is itself drawable-agnostic
+(geometry lives in <code class="docutils literal notranslate"><span class="pre">GeomNode</span></code>, a subclass). See
+<a class="reference internal" href="subsystems/scene-graph.html"><span class="std std-doc">Scene graph</span></a>.</p>
+</dd>
+<dt><strong>NodePath</strong></dt><dd><p>A lightweight, copyable <em>handle</em> identifying a specific path from a root down
+to a <code class="docutils literal notranslate"><span class="pre">PandaNode</span></code>. Because the same node can appear under multiple parents
+(instancing), most operations (<code class="docutils literal notranslate"><span class="pre">set_pos</span></code>, <code class="docutils literal notranslate"><span class="pre">reparent_to</span></code>, …) are methods on a
+<code class="docutils literal notranslate"><span class="pre">NodePath</span></code>, not the node. See <a class="reference internal" href="subsystems/scene-graph.html"><span class="std std-doc">Scene graph</span></a>.</p>
+</dd>
+<dt><strong>RenderState / TransformState</strong></dt><dd><p>Immutable, reference-counted, globally-deduplicated objects describing <em>how</em>
+(state) and <em>where</em> (transform) to render. Because they are immutable and
+interned, identical states share one object, which is what the
+<code class="docutils literal notranslate"><span class="pre">state-cache</span></code> / <code class="docutils literal notranslate"><span class="pre">transform-cache</span></code> config vars manage. See
+<a class="reference internal" href="subsystems/scene-graph.html"><span class="std std-doc">Scene graph</span></a>.</p>
+</dd>
+<dt><strong>RenderAttrib / RenderEffect</strong></dt><dd><p>A <code class="docutils literal notranslate"><span class="pre">RenderState</span></code> is a set of <code class="docutils literal notranslate"><span class="pre">RenderAttrib</span></code>s — one per renderable property
+(<code class="docutils literal notranslate"><span class="pre">ColorAttrib</span></code>, <code class="docutils literal notranslate"><span class="pre">TextureAttrib</span></code>, <code class="docutils literal notranslate"><span class="pre">DepthTestAttrib</span></code>, …). A <code class="docutils literal notranslate"><span class="pre">RenderEffect</span></code> is a
+per-node effect computed at cull time (e.g. <code class="docutils literal notranslate"><span class="pre">BillboardEffect</span></code>,
+<code class="docutils literal notranslate"><span class="pre">CompassEffect</span></code>) rather than a composable render property. See
+<a class="reference internal" href="subsystems/scene-graph.html"><span class="std std-doc">Scene graph</span></a>.</p>
+</dd>
+<dt><strong>CullBin</strong></dt><dd><p>A bucket that collects cullable objects and defines their draw order within a
+frame (opaque, transparent, fixed, etc.). Bins are how Panda controls render
+ordering. See <a class="reference internal" href="subsystems/scene-graph.html"><span class="std std-doc">Scene graph</span></a> and the
+<a class="reference internal" href="reference/render-order.html"><span class="std std-doc">render-order reference</span></a>.</p>
+</dd>
+<dt><strong>GeomVertexData</strong></dt><dd><p>The container of actual vertex data (positions, normals, texcoords, …) laid
+out per a <code class="docutils literal notranslate"><span class="pre">GeomVertexFormat</span></code>. A <code class="docutils literal notranslate"><span class="pre">Geom</span></code> references one <code class="docutils literal notranslate"><span class="pre">GeomVertexData</span></code> plus
+<code class="docutils literal notranslate"><span class="pre">GeomPrimitive</span></code>s that index into it. See
+<a class="reference internal" href="subsystems/graphics-objects.html"><span class="std std-doc">Graphics objects</span></a>.</p>
+</dd>
+<dt><strong><code class="docutils literal notranslate"><span class="pre">PT()</span></code> / <code class="docutils literal notranslate"><span class="pre">CPT()</span></code> (PointerTo / ConstPointerTo)</strong></dt><dd><p>Panda’s intrusive smart pointers. <code class="docutils literal notranslate"><span class="pre">PT(Texture)</span></code> is <code class="docutils literal notranslate"><span class="pre">PointerTo&lt;Texture&gt;</span></code>;
+<code class="docutils literal notranslate"><span class="pre">CPT(...)</span></code> is the const variant. They increment/decrement the object’s own
+<code class="docutils literal notranslate"><span class="pre">ReferenceCount</span></code> so heap objects are freed when the last pointer drops. See
+<a class="reference internal" href="cross-cutting-concepts.html"><span class="std std-doc">Cross-cutting concepts §2</span></a>.</p>
+</dd>
+<dt><strong>TypeHandle / TypedObject</strong></dt><dd><p>Panda’s hand-rolled RTTI. <code class="docutils literal notranslate"><span class="pre">TypedObject</span></code> is the base that knows its own
+<code class="docutils literal notranslate"><span class="pre">TypeHandle</span></code>; <code class="docutils literal notranslate"><span class="pre">TypeHandle</span></code> is a registered, comparable type token used for
+safe downcasts (<code class="docutils literal notranslate"><span class="pre">DCAST</span></code>), BAM factories, and interrogate — instead of C++
+<code class="docutils literal notranslate"><span class="pre">dynamic_cast</span></code>. See <a class="reference internal" href="cross-cutting-concepts.html"><span class="std std-doc">Cross-cutting concepts §1</span></a>.</p>
+</dd>
+<dt><strong>TypedWritable</strong></dt><dd><p>The base class for any object that can be serialized to BAM. It declares the
+<code class="docutils literal notranslate"><span class="pre">write_datagram</span></code> / <code class="docutils literal notranslate"><span class="pre">fillin</span></code> / read-factory protocol. See
+<a class="reference internal" href="cross-cutting-concepts.html"><span class="std std-doc">Cross-cutting concepts §3</span></a>.</p>
+</dd>
+<dt><strong>ReferenceCount</strong></dt><dd><p>The mix-in base that gives an object an atomic reference count so it can be
+managed by <code class="docutils literal notranslate"><span class="pre">PointerTo</span></code>. See <a class="reference internal" href="cross-cutting-concepts.html"><span class="std std-doc">Cross-cutting concepts §2</span></a>.</p>
+</dd>
+<dt><strong>Scene graph vs. data graph</strong></dt><dd><p>The <strong>scene graph</strong> (<code class="docutils literal notranslate"><span class="pre">PandaNode</span></code> tree) describes what to render. The <strong>data
+graph</strong> is a separate graph of <code class="docutils literal notranslate"><span class="pre">DataNode</span></code>s that pumps input data (mouse,
+keyboard, trackers) each frame via the same traversal machinery. See
+<a class="reference internal" href="subsystems/devices-and-networking.html"><span class="std std-doc">Devices &amp; networking</span></a>.</p>
+</dd>
+<dt><strong>PRC</strong></dt><dd><p><strong>P</strong>anda <strong>R</strong>untime <strong>C</strong>onfiguration — the <code class="docutils literal notranslate"><span class="pre">.prc</span></code> text files (and
+environment overrides) that set <code class="docutils literal notranslate"><span class="pre">ConfigVariable*</span></code> values at runtime. See
+<a class="reference internal" href="subsystems/dtool.html"><span class="std std-doc">dtool</span></a> and the
+<a class="reference internal" href="reference/config-prc.html"><span class="std std-doc">config-prc reference</span></a>.</p>
+</dd>
+<dt><strong>interrogate</strong></dt><dd><p>The build-time tool that scans C++ headers and auto-generates the Python
+bindings. The <em>generator</em> now lives in the separate
+<a class="reference external" href="https://github.com/panda3d/panda3d-interrogate"><code class="docutils literal notranslate"><span class="pre">panda3d-interrogate</span></code></a> repo;
+the runtime support stays in <code class="docutils literal notranslate"><span class="pre">dtool/src/interrogatedb</span></code>. See
+<a class="reference internal" href="cross-cutting-concepts.html"><span class="std std-doc">Cross-cutting concepts §5</span></a>.</p>
+</dd>
+<dt><strong><code class="docutils literal notranslate"><span class="pre">PUBLISHED:</span></code></strong></dt><dd><p>A custom access specifier (alongside <code class="docutils literal notranslate"><span class="pre">public:</span></code>/<code class="docutils literal notranslate"><span class="pre">private:</span></code>) that marks a
+member as <em>both</em> public to C++ <em>and</em> to be wrapped for Python by interrogate.
+See <a class="reference internal" href="cross-cutting-concepts.html"><span class="std std-doc">Cross-cutting concepts §5</span></a> and the
+<a class="reference internal" href="misc-and-faq.html"><span class="std std-doc">misc &amp; FAQ</span></a>.</p>
+</dd>
+<dt><strong>Pipeline cycler / CycleData / COW</strong></dt><dd><p>The mechanism that lets the App, Cull, and Draw stages run on different
+threads safely. Mutable per-stage object data lives in a <code class="docutils literal notranslate"><span class="pre">CycleData</span></code> block
+managed by a <code class="docutils literal notranslate"><span class="pre">PipelineCycler</span></code>; readers/writers get a copy-on-write view per
+pipeline stage. See <a class="reference internal" href="cross-cutting-concepts.html"><span class="std std-doc">Cross-cutting concepts §4</span></a>.</p>
+</dd>
+<dt><strong>AsyncTask</strong></dt><dd><p>A unit of work scheduled by the <code class="docutils literal notranslate"><span class="pre">AsyncTaskManager</span></code> (the C++ side of the task
+system that Python’s <code class="docutils literal notranslate"><span class="pre">taskMgr</span></code> wraps). Tasks run once per frame or on a
+schedule. See <a class="reference internal" href="subsystems/core-utilities.html"><span class="std std-doc">Core utilities</span></a> and the
+<a class="reference internal" href="subsystems/direct-python-framework.html"><span class="std std-doc">direct framework</span></a>.</p>
+</dd>
+<dt><strong>Messenger</strong></dt><dd><p>The Python-side global event bus (<code class="docutils literal notranslate"><span class="pre">base.messenger</span></code>) for publish/subscribe
+events; it sits on top of the C++ <code class="docutils literal notranslate"><span class="pre">EventQueue</span></code>/<code class="docutils literal notranslate"><span class="pre">EventHandler</span></code>. See the
+<a class="reference internal" href="subsystems/direct-python-framework.html"><span class="std std-doc">direct framework</span></a>.</p>
+</dd>
+<dt><strong>ShowBase</strong></dt><dd><p>The Python class that wires up a running application — the window, the default
+<code class="docutils literal notranslate"><span class="pre">render</span></code>/<code class="docutils literal notranslate"><span class="pre">render2d</span></code> graphs, camera, task manager, and messenger. It is the
+entry point most Panda apps start from. See the
+<a class="reference internal" href="subsystems/direct-python-framework.html"><span class="std std-doc">direct framework</span></a>.</p>
+</dd>
+<dt><strong>Actor</strong></dt><dd><p>The Python class wrapping an animated character: it loads a model plus its
+animations and exposes playback (<code class="docutils literal notranslate"><span class="pre">loop</span></code>, <code class="docutils literal notranslate"><span class="pre">play</span></code>, control via joints). The C++
+machinery beneath it is the <code class="docutils literal notranslate"><span class="pre">char</span></code>/<code class="docutils literal notranslate"><span class="pre">chan</span></code> subsystem. See
+<a class="reference internal" href="subsystems/characters-and-animation.html"><span class="std std-doc">Characters &amp; animation</span></a>.</p>
+</dd>
+<dt><strong>Interval</strong></dt><dd><p>A time-parameterized animation primitive (e.g. <code class="docutils literal notranslate"><span class="pre">LerpPosInterval</span></code>) that can be
+sequenced/parallelized to script motion over time. See the
+<a class="reference internal" href="subsystems/direct-python-framework.html"><span class="std std-doc">direct framework</span></a>.</p>
+</dd>
+<dt><strong>egg format</strong></dt><dd><p>Panda’s human-readable text interchange format for models/animations, parsed
+by the <code class="docutils literal notranslate"><span class="pre">egg</span></code> library and converted to a scene graph by <code class="docutils literal notranslate"><span class="pre">egg2pg</span></code>; the
+<code class="docutils literal notranslate"><span class="pre">pandatool</span></code> converters import/export it. See <a class="reference internal" href="subsystems/egg.html"><span class="std std-doc">Egg</span></a> and the
+<a class="reference internal" href="reference/egg-syntax.html"><span class="std std-doc">egg-syntax reference</span></a>.</p>
+</dd>
+<dt><strong>Multifile / VFS</strong></dt><dd><p>A <strong>Multifile</strong> is Panda’s archive container (<code class="docutils literal notranslate"><span class="pre">.mf</span></code>); the <strong>Virtual File
+System</strong> (<code class="docutils literal notranslate"><span class="pre">VirtualFileSystem</span></code>) mounts multifiles and directories into one
+searchable namespace so <code class="docutils literal notranslate"><span class="pre">load_model(&quot;foo&quot;)</span></code> works whether <code class="docutils literal notranslate"><span class="pre">foo</span></code> is on disk or
+inside an archive. See <a class="reference internal" href="subsystems/core-utilities.html"><span class="std std-doc">Core utilities</span></a>.</p>
+</dd>
+<dt><strong>DCAST</strong></dt><dd><p>The safe, RTTI-checked downcast macro, <code class="docutils literal notranslate"><span class="pre">DCAST(Type,</span> <span class="pre">ptr)</span></code> (defined in
+<code class="docutils literal notranslate"><span class="pre">panda/src/express/dcast.h</span></code>). It returns <code class="docutils literal notranslate"><span class="pre">nullptr</span></code> (or asserts) on a type
+mismatch instead of giving you a bad pointer. See
+<a class="reference internal" href="cross-cutting-concepts.html"><span class="std std-doc">Cross-cutting concepts §1</span></a>.</p>
+</dd>
+</dl>
+</section>
+<section id="key-configuration-variables">
+<h2>Key configuration variables<a class="headerlink" href="#key-configuration-variables" title="Link to this heading"></a></h2>
+<p>The PRC variables a developer reaches for most. Names and defaults below were
+checked against the <code class="docutils literal notranslate"><span class="pre">config_*.cxx</span></code> declarations in the source tree; for the full
+catalog and PRC file syntax see the
+<a class="reference internal" href="reference/config-prc.html"><span class="std std-doc">config-prc reference</span></a>. Set these in a <code class="docutils literal notranslate"><span class="pre">.prc</span></code> file, in
+<code class="docutils literal notranslate"><span class="pre">PRC_PATH</span></code>, or via <code class="docutils literal notranslate"><span class="pre">load_prc_file_data()</span></code>.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Variable</p></th>
+<th class="head"><p>Default</p></th>
+<th class="head"><p>What it does</p></th>
+<th class="head"><p>Declared in / see</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">notify-level-&lt;category&gt;</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">info</span></code> (inherited)</p></td>
+<td><p>Per-subsystem log verbosity: <code class="docutils literal notranslate"><span class="pre">spam</span></code>/<code class="docutils literal notranslate"><span class="pre">debug</span></code>/<code class="docutils literal notranslate"><span class="pre">info</span></code>/<code class="docutils literal notranslate"><span class="pre">warning</span></code>/<code class="docutils literal notranslate"><span class="pre">error</span></code>/<code class="docutils literal notranslate"><span class="pre">fatal</span></code>. <code class="docutils literal notranslate"><span class="pre">notify-level-&lt;cat&gt;</span></code> for one category, <code class="docutils literal notranslate"><span class="pre">notify-level</span></code> for the global default.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">dtool/src/prc/notifyCategory.cxx</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">assert-abort</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">false</span></code></p></td>
+<td><p>On the first failed <code class="docutils literal notranslate"><span class="pre">nassert*</span></code>, abort with a core dump / stack trace instead of continuing.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">dtool/src/prc/config_prc.cxx</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">want-pstats</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">false</span></code></p></td>
+<td><p>Auto-connect to the PStats profiler server at startup.</p></td>
+<td><p>read at call sites (e.g. <code class="docutils literal notranslate"><span class="pre">ShowBase.py</span></code>); see <a class="reference internal" href="subsystems/core-utilities.html"><span class="std std-doc">Core utilities</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">pstats-host</span></code> / <code class="docutils literal notranslate"><span class="pre">pstats-port</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">localhost</span></code> / <code class="docutils literal notranslate"><span class="pre">5185</span></code></p></td>
+<td><p>Where the PStats client connects.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/pstatclient/config_pstatclient.cxx</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">threading-model</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">&quot;&quot;</span></code> (single-threaded)</p></td>
+<td><p>Render pipeline threading, e.g. <code class="docutils literal notranslate"><span class="pre">&quot;Cull/Draw&quot;</span></code> to run cull and draw on separate threads.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/display/config_display.cxx</span></code>; see <a class="reference internal" href="cross-cutting-concepts.html"><span class="std std-doc">Cross-cutting concepts §4</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">support-threads</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">true</span></code></p></td>
+<td><p>Master switch: if false, Panda refuses to spawn threads even when compiled with thread support.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/pipeline/config_pipeline.cxx</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">sync-video</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">true</span></code></p></td>
+<td><p>Sync presentation to the display refresh (vsync). Set <code class="docutils literal notranslate"><span class="pre">false</span></code> to let frame rate run unbounded for benchmarking.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/display/config_display.cxx</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">load-display</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">*</span></code></p></td>
+<td><p>Which graphics pipe (display module) to load, e.g. <code class="docutils literal notranslate"><span class="pre">pandagl</span></code>. <code class="docutils literal notranslate"><span class="pre">*</span></code> tries each in <code class="docutils literal notranslate"><span class="pre">aux-display</span></code>.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/display/graphicsPipeSelection.cxx</span></code>; see <a class="reference internal" href="subsystems/display-and-gsg.html"><span class="std std-doc">Display &amp; GSG</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">aux-display</span></code></p></td>
+<td><p>(list)</p></td>
+<td><p>The candidate display modules to try when <code class="docutils literal notranslate"><span class="pre">load-display</span></code> is <code class="docutils literal notranslate"><span class="pre">*</span></code>.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/display/graphicsPipeSelection.cxx</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">win-size</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">800</span> <span class="pre">600</span></code></p></td>
+<td><p>Default new-window size (width height).</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/display/config_display.cxx</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">fullscreen</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">false</span></code></p></td>
+<td><p>Open windows fullscreen by default.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/display/config_display.cxx</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">framebuffer-multisample</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">false</span></code></p></td>
+<td><p>Request a multisample-capable framebuffer.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/display/config_display.cxx</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">multisamples</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">0</span></code></p></td>
+<td><p>Number of MSAA samples to request (<code class="docutils literal notranslate"><span class="pre">1</span></code> = max available).</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/display/config_display.cxx</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">gl-version</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">&quot;&quot;</span></code> (any)</p></td>
+<td><p>Request a specific OpenGL context version; empty means no constraint.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/glstuff/glmisc_src.cxx</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">gl-debug</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">false</span></code></p></td>
+<td><p>Enable the GL debug-message callback (more diagnostics via <code class="docutils literal notranslate"><span class="pre">notify-level-glgsg</span></code>, slight cost).</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/glstuff/glmisc_src.cxx</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">basic-shaders-only</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">false</span></code></p></td>
+<td><p>Disable shader features beyond ~SM3 that are historically unreliable on some drivers.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/gobj/config_gobj.cxx</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">audio-library-name</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">null</span></code></p></td>
+<td><p>Which audio backend to load, e.g. <code class="docutils literal notranslate"><span class="pre">p3openal_audio</span></code> or <code class="docutils literal notranslate"><span class="pre">p3fmod_audio</span></code>; <code class="docutils literal notranslate"><span class="pre">null</span></code> disables audio.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/audio/config_audio.cxx</span></code>; see <a class="reference internal" href="subsystems/audio.html"><span class="std std-doc">Audio</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">model-path</span></code></p></td>
+<td><p>(empty search path)</p></td>
+<td><p>Directories searched by <code class="docutils literal notranslate"><span class="pre">load_model()</span></code> and friends.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/putil/config_putil.cxx</span></code>; see <a class="reference internal" href="subsystems/core-utilities.html"><span class="std std-doc">Core utilities</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">default-model-extension</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">&quot;&quot;</span></code></p></td>
+<td><p>Extension assumed when a model filename has none (e.g. <code class="docutils literal notranslate"><span class="pre">.egg</span></code> or <code class="docutils literal notranslate"><span class="pre">.bam</span></code>).</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/pgraph/config_pgraph.cxx</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">transform-cache</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">true</span></code></p></td>
+<td><p>Cache deduplicated <code class="docutils literal notranslate"><span class="pre">TransformState</span></code> objects (and inverses).</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/pgraph/config_pgraph.cxx</span></code>; see <a class="reference internal" href="subsystems/scene-graph.html"><span class="std std-doc">Scene graph</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">state-cache</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">true</span></code></p></td>
+<td><p>Cache deduplicated <code class="docutils literal notranslate"><span class="pre">RenderState</span></code> objects.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/pgraph/config_pgraph.cxx</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">garbage-collect-states</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">true</span></code></p></td>
+<td><p>Defer freeing unused <code class="docutils literal notranslate"><span class="pre">RenderState</span></code>/<code class="docutils literal notranslate"><span class="pre">TransformState</span></code> to end-of-frame instead of immediately.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/pgraph/config_pgraph.cxx</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">text-flatten</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">true</span></code></p></td>
+<td><p>Flatten generated text geometry rather than keeping a deep node hierarchy.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/text/config_text.cxx</span></code>; see <a class="reference internal" href="subsystems/text-gui-grutil.html"><span class="std std-doc">Text, GUI &amp; grutil</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">show-frame-rate-meter</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">false</span></code></p></td>
+<td><p>Display the on-screen frame-rate meter.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/framework/config_framework.cxx</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">vfs-mount</span></code></p></td>
+<td><p>(list)</p></td>
+<td><p>Mount a directory/multifile into the VFS: <code class="docutils literal notranslate"><span class="pre">vfs-mount</span> <span class="pre">&lt;file&gt;</span> <span class="pre">&lt;mount-point&gt;</span> <span class="pre">[options]</span></code>.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/express/virtualFileSystem.cxx</span></code>; see <a class="reference internal" href="subsystems/core-utilities.html"><span class="std std-doc">Core utilities</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">vfs-case-sensitive</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">true</span></code> (debug) / <code class="docutils literal notranslate"><span class="pre">false</span></code> (release)</p></td>
+<td><p>Whether VFS path lookups are case-sensitive (helps catch case bugs in dev).</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">panda/src/express/virtualFileSystem.cxx</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="external-resources">
+<h2>External resources<a class="headerlink" href="#external-resources" title="Link to this heading"></a></h2>
+<p>Current, authoritative links. The official, <em>user-facing</em> documentation
+complements this developer manual: when this manual says “how the engine does
+X”, the official docs say “how to use X”.</p>
+<ul class="simple">
+<li><p><strong>Official documentation</strong> — <a class="reference external" href="https://docs.panda3d.org">https://docs.panda3d.org</a> — The official manual
+and tutorials. Versioned; pick the version matching your checkout.</p></li>
+<li><p><strong>API reference</strong> — <a class="reference external" href="https://docs.panda3d.org/1.10/python/reference/index">https://docs.panda3d.org/1.10/python/reference/index</a> —
+The full, interrogate-generated class/method reference (Python and C++). The
+single most useful lookup when reading the engine.</p></li>
+<li><p><strong>Main GitHub repository</strong> — <a class="reference external" href="https://github.com/panda3d/panda3d">https://github.com/panda3d/panda3d</a> — The engine
+source (this manual’s <code class="docutils literal notranslate"><span class="pre">dtool</span></code> / <code class="docutils literal notranslate"><span class="pre">panda</span></code> / <code class="docutils literal notranslate"><span class="pre">direct</span></code> / <code class="docutils literal notranslate"><span class="pre">pandatool</span></code> trees),
+issues, and pull requests. Where to file bugs and submit patches.</p></li>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">panda3d-interrogate</span></code></strong> — <a class="reference external" href="https://github.com/panda3d/panda3d-interrogate">https://github.com/panda3d/panda3d-interrogate</a> —
+The standalone binding generator, split out of the main repo. Where to look if
+you are changing <em>how</em> the Python bindings are produced (the runtime support
+stays in <code class="docutils literal notranslate"><span class="pre">dtool/src/interrogatedb</span></code>).</p></li>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">panda3d-gltf</span></code></strong> — <a class="reference external" href="https://github.com/panda3d/panda3d-gltf">https://github.com/panda3d/panda3d-gltf</a> — The
+separately-maintained glTF importer / runtime loader, distributed as its own
+package rather than in the engine tree.</p></li>
+<li><p><strong>Building from source (official guide)</strong> —
+<a class="reference external" href="https://docs.panda3d.org/1.10/python/introduction/installation-windows">https://docs.panda3d.org/1.10/python/introduction/installation-windows</a> —
+The platform build instructions that match <code class="docutils literal notranslate"><span class="pre">makepanda</span></code>; cross-reference with
+this manual’s <a class="reference internal" href="misc-and-faq.html"><span class="std std-doc">misc &amp; FAQ</span></a> build section.</p></li>
+<li><p><strong>Discourse forum</strong> — <a class="reference external" href="https://discourse.panda3d.org">https://discourse.panda3d.org</a> — The long-form
+community forum; ~20 years of archived design discussion, much of it cited
+throughout this manual’s subsystem pages.</p></li>
+<li><p><strong>Discord</strong> — <a class="reference external" href="https://discord.gg/UyepkAv">https://discord.gg/UyepkAv</a> (linked from the website) — Real-time
+community chat, including a developers channel; the fastest way to reach
+maintainers about engine internals.</p></li>
+<li><p><strong>Contributing guide</strong> — <a class="reference external" href="https://github.com/panda3d/panda3d/blob/master/CONTRIBUTING.md">https://github.com/panda3d/panda3d/blob/master/CONTRIBUTING.md</a>
+and the <a class="reference internal" href="reference/coding-style.html"><span class="std std-doc">coding-style reference</span></a> — Conventions for
+patches: coding style, commit hygiene, and the CLA.</p></li>
+</ul>
+</section>
+<section id="maintainer-notes">
+<h2>Maintainer notes<a class="headerlink" href="#maintainer-notes" title="Link to this heading"></a></h2>
+<section id="the-decade-update">
+<h3>2026 - the decade update<a class="headerlink" href="#the-decade-update" title="Link to this heading"></a></h3>
+<p>It’s been 10 years and 27 days since I last updated this manual. Lately I’ve been
+working intensely with Panda’s source code, so I decided to revamp it with the help of LLMs.</p>
+<p>The original content was a best-effort collection from the source code, the forums, and IRC.
+Today’s update isn’t all that different in spirit, except that now we have LLMs to help with
+gathering and referencing the material.</p>
+<p>Over the years I got a few pings that this manual was a step in the right direction but too
+unfinished. I hope these new efforts close the gap to something genuinely usable, and that you
+find the material helpful. As always, all of this content is CC0, public domain, so you can use
+it however you like.</p>
+<p>Please don’t hesitate to submit corrections, critiques, or any other comments.</p>
+<p>Best,
+Tom</p>
+</section>
+<section id="extracted-from-now-deleted-old-odt">
+<h3>2014 - extracted from now deleted old/….odt<a class="headerlink" href="#extracted-from-now-deleted-old-odt" title="Link to this heading"></a></h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Hi</span><span class="p">,</span> <span class="n">I</span><span class="s1">&#39;m frainfreeze.</span>
+<span class="n">This</span> <span class="n">manual</span> <span class="n">was</span> <span class="n">made</span> <span class="n">so</span> <span class="n">I</span> <span class="n">don</span><span class="s1">&#39;t forget all the useful info other Panda3D developers told me.</span>
+<span class="n">I</span> <span class="n">hope</span> <span class="n">it</span> <span class="n">will</span> <span class="n">scale</span> <span class="ow">and</span> <span class="n">eventually</span> <span class="n">become</span> <span class="n">big</span> <span class="n">enough</span> <span class="n">to</span> <span class="n">be</span> <span class="n">called</span> <span class="n">official</span> <span class="ow">and</span> <span class="n">to</span> <span class="n">actually</span> <span class="n">help</span> <span class="n">someone</span><span class="o">.</span> 
+<span class="n">I</span> <span class="n">want</span> <span class="n">to</span> <span class="n">excuse</span> <span class="k">for</span> <span class="n">my</span> <span class="n">poor</span> <span class="n">English</span><span class="o">.</span>
+<span class="n">Huge</span><span class="p">,</span> <span class="n">tera</span><span class="p">,</span> <span class="n">extra</span> <span class="p">,</span> <span class="nb">super</span> <span class="s1">&#39;thank you&#39;</span> <span class="n">to</span> <span class="n">Panda</span> <span class="n">community</span> <span class="n">especially</span> <span class="n">rdb</span> <span class="n">who</span> <span class="n">actively</span> <span class="n">maintains</span> <span class="n">Panda</span> <span class="ow">and</span> <span class="n">of</span> <span class="n">course</span> <span class="n">others</span> <span class="n">behind</span> <span class="n">the</span> <span class="n">scenes</span><span class="o">.</span>
+
+<span class="n">Preface</span>
+<span class="n">Book</span> <span class="ow">is</span> <span class="n">organized</span> <span class="ow">in</span> <span class="n">tree</span> <span class="n">structure</span> <span class="n">that</span> <span class="n">follows</span> <span class="n">panda</span> <span class="mf">1.9</span> <span class="n">source</span> <span class="n">tree</span><span class="o">.</span>
+<span class="n">It</span><span class="s1">&#39;s bad, messy, confusing.</span>
+<span class="n">It</span> <span class="n">also</span> <span class="n">contains</span> <span class="n">doc</span> <span class="n">strings</span> <span class="ow">and</span> <span class="n">comments</span> <span class="kn">from</span><span class="w"> </span><span class="nn">scripts.</span>
+<span class="n">Manual</span> <span class="ow">is</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="nn">several</span> <span class="n">parts</span><span class="o">.</span>
+<span class="mf">1.</span> 	<span class="n">Source</span> <span class="n">structured</span><span class="o">.</span> <span class="n">It</span> <span class="n">follows</span> <span class="n">structure</span> <span class="n">of</span> <span class="n">panda</span> <span class="n">source</span> <span class="ow">and</span> <span class="n">notes</span> <span class="n">are</span> <span class="nb">sorted</span> <span class="ow">in</span> <span class="n">same</span> <span class="n">way</span><span class="p">,</span> 	<span class="n">under</span> <span class="n">each</span> <span class="n">item</span> <span class="ow">in</span> <span class="n">tree</span><span class="o">.</span>
+<span class="mf">2.</span>	<span class="n">File</span> <span class="n">formats</span><span class="p">,</span> <span class="n">specifications</span> <span class="ow">and</span> <span class="n">similar</span>
+<span class="mf">3.</span> 	<span class="n">Miscellaneous</span> <span class="ow">and</span> <span class="n">F</span><span class="o">.</span><span class="n">A</span><span class="o">.</span><span class="n">Q</span><span class="o">.</span>
+<span class="mf">4.</span>	<span class="n">Appendix</span> <span class="p">(</span><span class="n">Can</span> <span class="n">contain</span> <span class="n">code</span> <span class="n">snippets</span> <span class="ow">or</span> <span class="n">even</span> <span class="n">whole</span> <span class="n">scripts</span><span class="p">)</span>
+
+
+<span class="n">Note</span><span class="p">:</span>
+<span class="n">Maunal</span> <span class="n">may</span> <span class="n">be</span> <span class="kn">from</span><span class="w"> </span><span class="mi">2014</span> <span class="n">but</span> <span class="n">contents</span> <span class="n">are</span> <span class="n">much</span> <span class="n">older</span><span class="o">.</span> <span class="n">Some</span> <span class="n">parts</span> <span class="n">date</span> <span class="kn">from</span><span class="w"> </span><span class="mi">2002</span> <span class="ow">and</span> <span class="n">loots</span> <span class="n">of</span> <span class="n">information</span> <span class="n">might</span> <span class="n">be</span> <span class="n">deprecated</span><span class="o">.</span> <span class="n">However</span> <span class="n">most</span> <span class="n">of</span> <span class="n">Part</span> <span class="mi">1</span> <span class="n">should</span> <span class="n">be</span> <span class="n">up</span> <span class="n">to</span> <span class="n">date</span> <span class="n">at</span> <span class="n">moment</span> <span class="n">of</span> <span class="n">writing</span><span class="o">.</span>
+</pre></div>
 </div>
+<hr class="docutils" />
+<p>Ok, bye now!</p>
+</section>
+</section>
+</section>
 
 
            </div>
           </div>
-          <footer>
-  
-    <div class="rst-footer-buttons" role="navigation" aria-label="footer navigation">
-      
-      
-        <a href="misc and FAQ.html" class="btn btn-neutral" title="Miscellaneous and F.A.Q." accesskey="p"><span class="fa fa-arrow-circle-left"></span> Previous</a>
-      
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="misc-and-faq.html" class="btn btn-neutral float-left" title="Miscellaneous &amp; developer FAQ" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
     </div>
-  
 
   <hr/>
 
   <div role="contentinfo">
-    <p>
-        &copy; Copyright 2016, Public Domain.
-
-    </p>
+    <p>&#169; Copyright Public Domain (Unlicense).</p>
   </div>
-  Built with <a href="http://sphinx-doc.org/">Sphinx</a> using a <a href="https://github.com/snide/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>. 
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
 
 </footer>
-
         </div>
       </div>
-
     </section>
-
   </div>
-  
-
-
-  
-
-    <script type="text/javascript">
-        var DOCUMENTATION_OPTIONS = {
-            URL_ROOT:'./',
-            VERSION:'0.0.1',
-            COLLAPSE_INDEX:false,
-            FILE_SUFFIX:'.html',
-            HAS_SOURCE:  true
-        };
-    </script>
-      <script type="text/javascript" src="_static/jquery.js"></script>
-      <script type="text/javascript" src="_static/underscore.js"></script>
-      <script type="text/javascript" src="_static/doctools.js"></script>
-
-  
-
-  
-  
-    <script type="text/javascript" src="_static/js/theme.js"></script>
-  
-
-  
-  
-  <script type="text/javascript">
+  <script>
       jQuery(function () {
-          SphinxRtdTheme.StickyNav.enable();
+          SphinxRtdTheme.Navigation.enable(true);
       });
-  </script>
-   
+  </script> 
 
 </body>
 </html>

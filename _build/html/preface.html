@@ -1,218 +1,181 @@
 
 
 <!DOCTYPE html>
-<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
-<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<html class="writer-html5" lang="en" data-content_root="./">
 <head>
-  <meta charset="utf-8">
-  
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <title>Preface &mdash; Panda3D unofficial dev Manual 0.0.1 documentation</title>
-  
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preface &mdash; Panda3D Engine Developer Manual (Unofficial) 1.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
-  
-
-  
-
-  
-  
-    
-
-  
-
-  
-  
-    <link rel="stylesheet" href="_static/css/theme.css" type="text/css" />
-  
-
-  
-
-  
-    <link rel="top" title="Panda3D unofficial dev Manual 0.0.1 documentation" href="index.html"/>
-        <link rel="next" title="Source tree" href="source tree.html"/>
-        <link rel="prev" title="Welcome to unofficial Panda3D developer Manual!" href="index.html"/> 
-
-  
-  <script src="_static/js/modernizr.min.js"></script>
-
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=f2a433a1"></script>
+      <script src="_static/doctools.js?v=9bcbadda"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Source tree" href="source-tree.html" />
+    <link rel="prev" title="Welcome to the Panda3D Engine Developer Manual (Unofficial)!" href="index.html" /> 
 </head>
 
-<body class="wy-body-for-nav" role="document">
-
+<body class="wy-body-for-nav"> 
   <div class="wy-grid-for-nav">
-
-    
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search">
-          
+        <div class="wy-side-nav-search" >
 
           
-            <a href="index.html" class="icon icon-home"> Panda3D unofficial dev Manual
           
-
-          
+          <a href="index.html" class="icon icon-home">
+            Panda3D Engine Developer Manual (Unofficial)
           </a>
-
-          
-            
-            
-              <div class="version">
-                0.0.1
-              </div>
-            
-          
-
-          
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" />
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
     <input type="hidden" name="check_keywords" value="yes" />
     <input type="hidden" name="area" value="default" />
   </form>
 </div>
-
-          
-        </div>
-
-        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
-          
-            
-            
-                <p class="caption"><span class="caption-text">Table of Contents</span></p>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Getting oriented</span></p>
 <ul class="current">
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Preface</a></li>
-<li class="toctree-l1"><a class="reference internal" href="source tree.html">Source tree</a></li>
-<li class="toctree-l1"><a class="reference internal" href="other.html">File formats, specifications and similar</a></li>
-<li class="toctree-l1"><a class="reference internal" href="misc and FAQ.html">Miscellaneous and F.A.Q.</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html">Source tree</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#panda-src-directories">panda/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#dtool-src-directories">dtool/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#direct-src-directories">direct/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source-tree.html#pandatool-src-directories">pandatool/src directories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cross-cutting-concepts.html">Cross-cutting concepts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="project-and-ecosystem.html">Project health, ecosystem &amp; deployment</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Engine subsystems</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/index.html">Engine subsystems</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/dtool.html">dtool / interrogate / config</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/scene-graph.html">Scene graph (pgraph)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/graphics-objects.html">Graphics objects (gobj)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/display-and-gsg.html">Display &amp; GSG backends</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/characters-and-animation.html">Characters &amp; animation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/egg.html">Egg library &amp; loader</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/collision-and-physics.html">Collision &amp; physics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/core-utilities.html">Core utilities, events &amp; pipeline</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/text-gui-grutil.html">Text, GUI, grutil &amp; particles</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/devices-and-networking.html">Devices, data graph &amp; networking</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/audio.html">Audio</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/direct-python-framework.html">direct (Python show framework)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="subsystems/pandatool.html">pandatool (asset pipeline tools)</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference &amp; FAQ</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="reference/index.html">File formats &amp; reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/graphics-engine.html">The GraphicsEngine</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/ppython.html">ppython</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/audio-api.html">Panda Audio Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/coding-style.html">Coding Style</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/collision-flags.html">Collision Flags</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/egg-palettize.html">egg-palettize</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/egg-syntax.html">The Egg File Format</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/render-order.html">How to Control Render Order</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/multipart-actors.html">How to Make a Multipart Actor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/multigen-flags.html">MultiGen Model Flags</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/maya-multitexturing.html">Multi-Texturing in Maya</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/config-prc.html">The Config (PRC) System</a></li>
+<li class="toctree-l1"><a class="reference internal" href="misc-and-faq.html">Miscellaneous &amp; developer FAQ</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Appendix.html">Appendix</a></li>
 </ul>
 
-            
-          
         </div>
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
-
-      
-      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
-        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-        <a href="index.html">Panda3D unofficial dev Manual</a>
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Panda3D Engine Developer Manual (Unofficial)</a>
       </nav>
 
-
-      
       <div class="wy-nav-content">
         <div class="rst-content">
-          
-
- 
-
-
-
-<div role="navigation" aria-label="breadcrumbs navigation">
+          <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
-    <li><a href="index.html">Docs</a> &raquo;</li>
-      
-    <li>Preface</li>
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Preface</li>
       <li class="wy-breadcrumbs-aside">
-        
-          
-            <a href="_sources/preface.txt" rel="nofollow"> View page source</a>
-          
-        
+            <a href="_sources/preface.md.txt" rel="nofollow"> View page source</a>
       </li>
   </ul>
   <hr/>
 </div>
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
            <div itemprop="articleBody">
-            
-  <div class="section" id="preface">
-<span id="preface"></span><h1>Preface<a class="headerlink" href="#preface" title="Permalink to this headline">¶</a></h1>
-<p>Book is organized in tree structure that follows panda 1.9 source tree.
-It might also contain doc strings and comments from the source code.</p>
-<p>Manual is built from several parts:</p>
-<ol class="simple">
-<li>Source tree structured.</li>
-<li>File formats, specifications and similar</li>
-<li>Miscellaneous and F.A.Q.</li>
-<li>Appendix</li>
+             
+  <section id="preface">
+<h1>Preface<a class="headerlink" href="#preface" title="Link to this heading"></a></h1>
+<p>This is an <strong>unofficial engine developer manual</strong> for Panda3D, for those who
+want to understand, debug, and modify the <strong>engine internals</strong>, not just use it
+to make games. (For the user-facing manual, see the official docs at
+<a class="reference external" href="https://docs.panda3d.org">https://docs.panda3d.org</a>.)</p>
+<p>The manual is organized in several parts:</p>
+<ol class="arabic simple">
+<li><p><strong><a class="reference internal" href="source-tree.html"><span class="std std-doc">Source tree</span></a></strong> — a developer’s map of the codebase: one
+entry per directory, saying what it is and where to start reading.</p></li>
+<li><p><strong><a class="reference internal" href="subsystems/index.html"><span class="std std-doc">Engine subsystems</span></a></strong> — source-grounded deep-dives into
+each major subsystem (audio, dtool, the scene graph, characters &amp;
+animation, collision &amp; physics, …): the central classes, inheritance,
+entry points, and gotchas, with cited community context.</p></li>
+<li><p><strong><a class="reference internal" href="cross-cutting-concepts.html"><span class="std std-doc">Cross-cutting concepts</span></a></strong> — the foundational
+patterns every subsystem relies on: the <code class="docutils literal notranslate"><span class="pre">TypeHandle</span></code> type system, reference
+counting &amp; <code class="docutils literal notranslate"><span class="pre">PointerTo</span></code>, BAM serialization, the threaded pipeline cycler, and
+interrogate Python bindings. <strong>Read this first.</strong></p></li>
+<li><p><strong><a class="reference internal" href="reference/index.html"><span class="std std-doc">File formats &amp; reference</span></a></strong> — egg-file syntax, the config (PRC)
+system, render-order/cull bins, the GraphicsEngine, and other reference
+material. Some of this is older legacy documentation.</p></li>
+<li><p><strong>Miscellaneous &amp; F.A.Q.</strong>, and the <strong>Appendix</strong>.</p></li>
 </ol>
-<p><strong>Note:</strong>
-Maunal may be from 2014-2016 however most of the content is much older. Some parts date from 2002 and lots of information might be deprecated.</p>
-</div>
+<p><strong>On currency.</strong> Parts 1–3 were re-derived from the Panda3D <code class="docutils literal notranslate"><span class="pre">master</span></code> branch
+(the 1.11 development line, post-<code class="docutils literal notranslate"><span class="pre">v1.10.16</span></code>) and verified against the actual
+source code. Part 4 retains older material — some of it dates back to the
+Disney/CMU era (2002 onward) and may describe deprecated APIs; it is kept for
+its still-useful reference content (egg syntax, PRC, etc.), but treat specific
+API details there with appropriate suspicion and check against the source.</p>
+<p><strong>Primary source of truth.</strong> Throughout, the C++/Python source code is the
+authority. File paths are given relative to the repository root (e.g.
+<code class="docutils literal notranslate"><span class="pre">panda/src/audio/audioManager.h</span></code>). When in doubt, read the code.</p>
+</section>
 
 
            </div>
           </div>
-          <footer>
-  
-    <div class="rst-footer-buttons" role="navigation" aria-label="footer navigation">
-      
-        <a href="source tree.html" class="btn btn-neutral float-right" title="Source tree" accesskey="n">Next <span class="fa fa-arrow-circle-right"></span></a>
-      
-      
-        <a href="index.html" class="btn btn-neutral" title="Welcome to unofficial Panda3D developer Manual!" accesskey="p"><span class="fa fa-arrow-circle-left"></span> Previous</a>
-      
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="Welcome to the Panda3D Engine Developer Manual (Unofficial)!" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="source-tree.html" class="btn btn-neutral float-right" title="Source tree" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
-  
 
   <hr/>
 
   <div role="contentinfo">
-    <p>
-        &copy; Copyright 2016, Public Domain.
-
-    </p>
+    <p>&#169; Copyright Public Domain (Unlicense).</p>
   </div>
-  Built with <a href="http://sphinx-doc.org/">Sphinx</a> using a <a href="https://github.com/snide/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>. 
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
 
 </footer>
-
         </div>
       </div>
-
     </section>
-
   </div>
-  
-
-
-  
-
-    <script type="text/javascript">
-        var DOCUMENTATION_OPTIONS = {
-            URL_ROOT:'./',
-            VERSION:'0.0.1',
-            COLLAPSE_INDEX:false,
-            FILE_SUFFIX:'.html',
-            HAS_SOURCE:  true
-        };
-    </script>
-      <script type="text/javascript" src="_static/jquery.js"></script>
-      <script type="text/javascript" src="_static/underscore.js"></script>
-      <script type="text/javascript" src="_static/doctools.js"></script>
-
-  
-
-  
-  
-    <script type="text/javascript" src="_static/js/theme.js"></script>
-  
-
-  
-  
-  <script type="text/javascript">
+  <script>
       jQuery(function () {
-          SphinxRtdTheme.StickyNav.enable();
+          SphinxRtdTheme.Navigation.enable(true);
       });
-  </script>
-   
+  </script> 
 
 </body>
 </html>
